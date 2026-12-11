@@ -1,0 +1,20 @@
+[
+  {
+    "city": "warszawa",
+    "date": "2026-12-11",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-11T01:13:05.344776",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "kraków",
+    "date": "2026-12-11",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-11T01:13:09.111337",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  }
+]
