@@ -1,12 +1,12 @@
 {
   "date": "2026-12-11",
   "source": "kino.coigdzie.pl",
-  "status": "incomplete",
-  "requests": 2,
+  "status": "ok",
+  "requests": 20,
   "errors": 0,
-  "movies": 0,
-  "screenings": 0,
-  "cities_scraped": 2,
-  "cities_empty": 2,
-  "generated_at": "2026-12-11T01:13:09"
+  "movies": 649,
+  "screenings": 2878,
+  "cities_scraped": 20,
+  "cities_empty": 0,
+  "generated_at": "2026-12-11T10:04:20"
 }
