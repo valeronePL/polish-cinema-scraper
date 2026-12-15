@@ -4,9 +4,9 @@
   "status": "ok",
   "requests": 20,
   "errors": 0,
-  "movies": 654,
-  "screenings": 2905,
+  "movies": 655,
+  "screenings": 2902,
   "cities_scraped": 20,
   "cities_empty": 0,
-  "generated_at": "2026-12-15T04:38:13"
+  "generated_at": "2026-12-15T14:57:21"
 }
