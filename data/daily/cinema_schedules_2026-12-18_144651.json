@@ -1,0 +1,223 @@
+[
+  {
+    "city": "warszawa",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:45:34.726186",
+    "movies": [
+      {
+        "title": "Fiord",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "16:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "thriller",
+        "duration": null
+      },
+      {
+        "title": "Natura miłości",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "19:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dramat",
+        "duration": null
+      }
+    ],
+    "cinema_count": 1,
+    "screening_count": 2
+  },
+  {
+    "city": "kraków",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:45:38.410127",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "wrocław",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:45:41.623950",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "poznań",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:45:44.383907",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdańsk",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:45:48.147719",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "łódź",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:15.651538",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "szczecin",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:18.478167",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "bydgoszcz",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:20.463855",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "lublin",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:24.166813",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "katowice",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:26.885716",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "białystok",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:29.866254",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdynia",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:33.298018",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "częstochowa",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:35.345013",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "radom",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:38.352709",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "sosnowiec",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:40.887629",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "kielce",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:42.937710",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gliwice",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:45.937801",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "zielona-góra",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:47.713426",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "rzeszów",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:49.792664",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "toruń",
+    "date": "2026-12-18",
+    "day_name": "piatek",
+    "scraped_at": "2026-12-18T14:46:51.950214",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  }
+]

@@ -1,0 +1,844 @@
+date,day_name,city,movie_title,cinema_name,time,format,language,event_type,scraped_at
+2026-12-18,piatek,warszawa,Fiord,Kino Muranów w Warszawie,16:00,,,regular,2026-12-18T14:45:34.726186
+2026-12-18,piatek,warszawa,Natura miłości,Kino Muranów w Warszawie,19:00,,,regular,2026-12-18T14:45:34.726186
+2026-12-18,,podlaska,Asteriks i Obeliks: Królestwo Nubii,Biała Podlaska,15:45,2D,,regular,2026-12-18T14:46:55.736608
+2026-12-18,,podlaska,Diuna: Część trzecia,Biała Podlaska,16:45,2D,,regular,2026-12-18T14:46:55.736638
+2026-12-18,,podlaska,Avengers: Doomsday,Biała Podlaska,17:15,2D,,regular,2026-12-18T14:46:55.736646
+2026-12-18,,podlaska,Avengers: Doomsday,Biała Podlaska,17:50,2D,,regular,2026-12-18T14:46:55.736653
+2026-12-18,,podlaska,Diuna: Część trzecia,Biała Podlaska,18:10,2D,,regular,2026-12-18T14:46:55.736660
+2026-12-18,,podlaska,Diuna: Część trzecia,Biała Podlaska,20:00,2D,,regular,2026-12-18T14:46:55.736667
+2026-12-18,,podlaska,Avengers: Doomsday,Biała Podlaska,20:50,2D,,regular,2026-12-18T14:46:55.736673
+2026-12-18,,podlaska,Diuna - maraton,Biała Podlaska,21:00,2D,,regular,2026-12-18T14:46:55.736684
+2026-12-18,,podlaska,Diuna: Część trzecia,Biała Podlaska,21:20,2D,,regular,2026-12-18T14:46:55.736693
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,16:00,2D,,regular,2026-12-18T14:46:57.153308
+2026-12-18,,bielsko-biała,Ebenezer Scrooge. Opowieść wigilijna,Bielsko-Biała,16:00,2D,,regular,2026-12-18T14:46:57.153336
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,16:40,2D,,regular,2026-12-18T14:46:57.153350
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,17:20,2D,,regular,2026-12-18T14:46:57.153356
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,17:30,2D,,regular,2026-12-18T14:46:57.153362
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,18:00,2D,,regular,2026-12-18T14:46:57.153367
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,18:15,2D,,regular,2026-12-18T14:46:57.153372
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,18:30,3D,,regular,2026-12-18T14:46:57.153377
+2026-12-18,,bielsko-biała,Wiklinowy mąż,Bielsko-Biała,18:40,2D,,regular,2026-12-18T14:46:57.153384
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,18:45,2D,,regular,2026-12-18T14:46:57.153390
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,19:20,2D,,regular,2026-12-18T14:46:57.153395
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,19:40,2D,,regular,2026-12-18T14:46:57.153400
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,20:20,2D,,regular,2026-12-18T14:46:57.153406
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,20:40,2D,,regular,2026-12-18T14:46:57.153411
+2026-12-18,,bielsko-biała,Diuna - maraton,Bielsko-Biała,21:00,2D,,regular,2026-12-18T14:46:57.153417
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,21:15,2D,,regular,2026-12-18T14:46:57.153422
+2026-12-18,,bielsko-biała,Wiklinowy mąż,Bielsko-Biała,21:15,2D,,regular,2026-12-18T14:46:57.153428
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,21:30,2D,,regular,2026-12-18T14:46:57.153433
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,21:50,3D,,regular,2026-12-18T14:46:57.153438
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,22:00,2D,,regular,2026-12-18T14:46:57.153443
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,22:40,2D,,regular,2026-12-18T14:46:57.153448
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,23:00,2D,,regular,2026-12-18T14:46:57.153454
+2026-12-18,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,23:40,2D,,regular,2026-12-18T14:46:57.153459
+2026-12-18,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,23:50,2D,,regular,2026-12-18T14:46:57.153465
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,15:50,2D,,regular,2026-12-18T14:46:58.491844
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,16:00,2D,,regular,2026-12-18T14:46:58.491870
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,16:20,2D,,regular,2026-12-18T14:46:58.491877
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,16:30,2D,,regular,2026-12-18T14:46:58.491883
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,17:00,2D,,regular,2026-12-18T14:46:58.491889
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,17:10,2D,,regular,2026-12-18T14:46:58.491894
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,17:20,2D,,regular,2026-12-18T14:46:58.491900
+2026-12-18,,bydgoszcz,Wiklinowy mąż,Bydgoszcz,17:30,2D,,regular,2026-12-18T14:46:58.491907
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,17:50,2D,,regular,2026-12-18T14:46:58.491912
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,18:00,4DX,,regular,2026-12-18T14:46:58.491917
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,18:45,2D,,regular,2026-12-18T14:46:58.491924
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,19:00,2D,,regular,2026-12-18T14:46:58.491930
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,19:10,2D,,regular,2026-12-18T14:46:58.491936
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,19:15,2D,,regular,2026-12-18T14:46:58.491942
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,19:45,2D,,regular,2026-12-18T14:46:58.491947
+2026-12-18,,bydgoszcz,Behemot!,Bydgoszcz,19:50,2D,,regular,2026-12-18T14:46:58.491953
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,20:00,2D,,regular,2026-12-18T14:46:58.491959
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,20:20,2D,,regular,2026-12-18T14:46:58.491965
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,20:30,2D,,regular,2026-12-18T14:46:58.491970
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,20:40,2D,,regular,2026-12-18T14:46:58.491976
+2026-12-18,,bydgoszcz,Diuna - maraton,Bydgoszcz,21:00,2D,,regular,2026-12-18T14:46:58.491982
+2026-12-18,,bydgoszcz,Diuna - maraton,Bydgoszcz,21:10,2D,,regular,2026-12-18T14:46:58.491987
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,21:40,4DX,,regular,2026-12-18T14:46:58.491992
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,22:00,2D,,regular,2026-12-18T14:46:58.491998
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,22:15,2D,,regular,2026-12-18T14:46:58.492004
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,22:30,2D,,regular,2026-12-18T14:46:58.492009
+2026-12-18,,bydgoszcz,Wiklinowy mąż,Bydgoszcz,22:30,2D,,regular,2026-12-18T14:46:58.492015
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,22:30,3D,,regular,2026-12-18T14:46:58.492020
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,23:15,2D,,regular,2026-12-18T14:46:58.492025
+2026-12-18,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,23:40,2D,,regular,2026-12-18T14:46:58.492030
+2026-12-18,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,23:50,2D,,regular,2026-12-18T14:46:58.492036
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,15:40,2D,,regular,2026-12-18T14:46:59.742089
+2026-12-18,,bytom,Wiklinowy mąż,Bytom,15:50,2D,,regular,2026-12-18T14:46:59.742144
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,16:00,2D,,regular,2026-12-18T14:46:59.742152
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,16:40,2D,,regular,2026-12-18T14:46:59.742159
+2026-12-18,,bytom,Diuna: Część trzecia,Bytom,17:20,2D,,regular,2026-12-18T14:46:59.742167
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,17:45,2D,,regular,2026-12-18T14:46:59.742173
+2026-12-18,,bytom,Diuna: Część trzecia,Bytom,18:15,2D,,regular,2026-12-18T14:46:59.742179
+2026-12-18,,bytom,Ebenezer Scrooge. Opowieść wigilijna,Bytom,18:20,2D,,regular,2026-12-18T14:46:59.742186
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,18:30,3D,,regular,2026-12-18T14:46:59.742191
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,19:10,2D,,regular,2026-12-18T14:46:59.742197
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,19:40,2D,,regular,2026-12-18T14:46:59.742202
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,20:20,2D,,regular,2026-12-18T14:46:59.742207
+2026-12-18,,bytom,Diuna: Część trzecia,Bytom,20:40,2D,,regular,2026-12-18T14:46:59.742213
+2026-12-18,,bytom,Diuna - maraton,Bytom,21:00,2D,,regular,2026-12-18T14:46:59.742219
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,21:15,2D,,regular,2026-12-18T14:46:59.742224
+2026-12-18,,bytom,Diuna: Część trzecia,Bytom,21:30,2D,,regular,2026-12-18T14:46:59.742230
+2026-12-18,,bytom,Avengers: Doomsday,Bytom,22:00,2D,,regular,2026-12-18T14:46:59.742238
+2026-12-18,,bytom,Buddy,Bytom,22:20,2D,,regular,2026-12-18T14:46:59.742244
+2026-12-18,,cieszyn,Ebenezer Scrooge. Opowieść wigilijna,Cieszyn,16:30,2D,,regular,2026-12-18T14:47:01.661725
+2026-12-18,,cieszyn,Diuna: Część trzecia,Cieszyn,16:45,2D,,regular,2026-12-18T14:47:01.661750
+2026-12-18,,cieszyn,Avengers: Doomsday,Cieszyn,17:15,2D,,regular,2026-12-18T14:47:01.661758
+2026-12-18,,cieszyn,Avengers: Doomsday,Cieszyn,17:40,2D,,regular,2026-12-18T14:47:01.661764
+2026-12-18,,cieszyn,Diuna: Część trzecia,Cieszyn,19:15,2D,,regular,2026-12-18T14:47:01.661770
+2026-12-18,,cieszyn,Diuna: Część trzecia,Cieszyn,20:00,2D,,regular,2026-12-18T14:47:01.661777
+2026-12-18,,cieszyn,Avengers: Doomsday,Cieszyn,20:50,2D,,regular,2026-12-18T14:47:01.661782
+2026-12-18,,cieszyn,Diuna - maraton,Cieszyn,21:00,2D,,regular,2026-12-18T14:47:01.661789
+2026-12-18,,cieszyn,Avengers: Doomsday,Cieszyn,22:40,2D,,regular,2026-12-18T14:47:01.661794
+2026-12-18,,cieszyn,Diuna: Część trzecia,Cieszyn,23:20,2D,,regular,2026-12-18T14:47:01.661800
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,16:20,2D,,regular,2026-12-18T14:47:03.395120
+2026-12-18,,częstochowa,Wiklinowy mąż,Częstochowa - Galeria Jurajska,16:25,2D,,regular,2026-12-18T14:47:03.395148
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,17:00,2D,,regular,2026-12-18T14:47:03.395155
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,17:15,2D,,regular,2026-12-18T14:47:03.395163
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,17:40,2D,,regular,2026-12-18T14:47:03.395169
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,18:10,3D,,regular,2026-12-18T14:47:03.395173
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,18:45,2D,,regular,2026-12-18T14:47:03.395179
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,18:50,2D,,regular,2026-12-18T14:47:03.395185
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,19:00,2D,,regular,2026-12-18T14:47:03.395190
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,20:00,2D,,regular,2026-12-18T14:47:03.395195
+2026-12-18,,częstochowa,Igrzyska śmierci: Wschód słońca w dniu dożynek,Częstochowa - Galeria Jurajska,20:15,2D,,regular,2026-12-18T14:47:03.395202
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,20:30,2D,,regular,2026-12-18T14:47:03.395207
+2026-12-18,,częstochowa,Diuna - maraton,Częstochowa - Galeria Jurajska,21:00,2D,,regular,2026-12-18T14:47:03.395212
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,21:30,3D,,regular,2026-12-18T14:47:03.395217
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,22:00,2D,,regular,2026-12-18T14:47:03.395223
+2026-12-18,,częstochowa,Buddy,Częstochowa - Galeria Jurajska,22:00,2D,,regular,2026-12-18T14:47:03.395228
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,22:20,2D,,regular,2026-12-18T14:47:03.395234
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,16:00,2D,,regular,2026-12-18T14:47:04.910057
+2026-12-18,,częstochowa,Wiklinowy mąż,Częstochowa - Wolność,16:10,2D,,regular,2026-12-18T14:47:04.910084
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,16:40,2D,,regular,2026-12-18T14:47:04.910090
+2026-12-18,,częstochowa,Asteriks i Obeliks: Królestwo Nubii,Częstochowa - Wolność,17:00,2D,,regular,2026-12-18T14:47:04.910111
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,17:20,2D,,regular,2026-12-18T14:47:04.910118
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,17:45,2D,,regular,2026-12-18T14:47:04.910123
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,18:15,2D,,regular,2026-12-18T14:47:04.910129
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,18:30,3D,,regular,2026-12-18T14:47:04.910135
+2026-12-18,,częstochowa,Ebenezer Scrooge. Opowieść wigilijna,Częstochowa - Wolność,18:40,2D,,regular,2026-12-18T14:47:04.910141
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,19:15,2D,,regular,2026-12-18T14:47:04.910146
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,19:40,2D,,regular,2026-12-18T14:47:04.910151
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,20:20,2D,,regular,2026-12-18T14:47:04.910156
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,20:40,2D,,regular,2026-12-18T14:47:04.910162
+2026-12-18,,częstochowa,Diuna - maraton,Częstochowa - Wolność,21:00,2D,,regular,2026-12-18T14:47:04.910167
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,21:20,2D,,regular,2026-12-18T14:47:04.910172
+2026-12-18,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,21:30,2D,,regular,2026-12-18T14:47:04.910178
+2026-12-18,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,22:00,3D,,regular,2026-12-18T14:47:04.910183
+2026-12-18,,częstochowa,Poznaj swojego teścia,Częstochowa - Wolność,22:30,2D,,regular,2026-12-18T14:47:04.910189
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,15:45,2D,,regular,2026-12-18T14:47:06.046873
+2026-12-18,,elbląg,Ebenezer Scrooge. Opowieść wigilijna,Elbląg,16:00,2D,,regular,2026-12-18T14:47:06.046902
+2026-12-18,,elbląg,Diuna: Część trzecia,Elbląg,16:45,2D,,regular,2026-12-18T14:47:06.046910
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,17:15,2D,,regular,2026-12-18T14:47:06.046916
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,17:50,2D,,regular,2026-12-18T14:47:06.046922
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,18:30,3D,,regular,2026-12-18T14:47:06.046926
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,18:45,2D,,regular,2026-12-18T14:47:06.046931
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,19:00,2D,,regular,2026-12-18T14:47:06.046936
+2026-12-18,,elbląg,Diuna: Część trzecia,Elbląg,20:00,2D,,regular,2026-12-18T14:47:06.046942
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,20:50,2D,,regular,2026-12-18T14:47:06.046946
+2026-12-18,,elbląg,Diuna - maraton,Elbląg,21:00,2D,,regular,2026-12-18T14:47:06.046952
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,21:40,3D,,regular,2026-12-18T14:47:06.046957
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,22:00,2D,,regular,2026-12-18T14:47:06.046961
+2026-12-18,,elbląg,Avengers: Doomsday,Elbląg,22:15,2D,,regular,2026-12-18T14:47:06.046966
+2026-12-18,,gliwice,Asteriks i Obeliks: Królestwo Nubii,Gliwice,15:40,2D,,regular,2026-12-18T14:47:07.461344
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,16:00,2D,,regular,2026-12-18T14:47:07.461371
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,16:00,2D,,regular,2026-12-18T14:47:07.461379
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,16:15,2D,,regular,2026-12-18T14:47:07.461384
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,16:20,2D,,regular,2026-12-18T14:47:07.461391
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,16:50,2D,,regular,2026-12-18T14:47:07.461397
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,17:15,2D,,regular,2026-12-18T14:47:07.461403
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,17:30,2D,,regular,2026-12-18T14:47:07.461409
+2026-12-18,,gliwice,Wiklinowy mąż,Gliwice,17:40,2D,,regular,2026-12-18T14:47:07.461415
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,18:00,2D,,regular,2026-12-18T14:47:07.461421
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,18:10,3D,,regular,2026-12-18T14:47:07.461425
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,18:15,2D,,regular,2026-12-18T14:47:07.461431
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,18:45,2D,,regular,2026-12-18T14:47:07.461436
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,19:00,2D,,regular,2026-12-18T14:47:07.461441
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,19:10,2D,,regular,2026-12-18T14:47:07.461446
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,19:15,2D,,regular,2026-12-18T14:47:07.461452
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,19:20,2D,,regular,2026-12-18T14:47:07.461456
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,20:00,2D,,regular,2026-12-18T14:47:07.461462
+2026-12-18,,gliwice,Ebenezer Scrooge. Opowieść wigilijna,Gliwice,20:00,2D,,regular,2026-12-18T14:47:07.461468
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,20:15,2D,,regular,2026-12-18T14:47:07.461473
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,20:30,2D,,regular,2026-12-18T14:47:07.461479
+2026-12-18,,gliwice,Diuna - maraton,Gliwice,21:00,2D,,regular,2026-12-18T14:47:07.461485
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,21:15,2D,,regular,2026-12-18T14:47:07.461490
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,21:30,3D,,regular,2026-12-18T14:47:07.461495
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,21:30,2D,,regular,2026-12-18T14:47:07.461501
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,22:00,2D,,regular,2026-12-18T14:47:07.461507
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,22:10,2D,,regular,2026-12-18T14:47:07.461512
+2026-12-18,,gliwice,Buddy,Gliwice,22:20,2D,,regular,2026-12-18T14:47:07.461517
+2026-12-18,,gliwice,Diuna: Część trzecia,Gliwice,22:25,2D,,regular,2026-12-18T14:47:07.461523
+2026-12-18,,gliwice,Ebenezer Scrooge. Opowieść wigilijna,Gliwice,22:30,2D,,regular,2026-12-18T14:47:07.461528
+2026-12-18,,gliwice,Avengers: Doomsday,Gliwice,22:30,2D,,regular,2026-12-18T14:47:07.461533
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,15:40,2D,,regular,2026-12-18T14:47:08.775373
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,16:00,2D,,regular,2026-12-18T14:47:08.775398
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,16:30,IMAX,,regular,2026-12-18T14:47:08.775407
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,16:40,2D,,regular,2026-12-18T14:47:08.775414
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,16:50,2D,,regular,2026-12-18T14:47:08.775420
+2026-12-18,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Punkt 44,17:00,2D,,regular,2026-12-18T14:47:08.775427
+2026-12-18,,katowice,Behemot!,Katowice - Punkt 44,17:10,2D,,regular,2026-12-18T14:47:08.775433
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,17:20,2D,,regular,2026-12-18T14:47:08.775439
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,17:30,2D,,regular,2026-12-18T14:47:08.775445
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,17:45,2D,,regular,2026-12-18T14:47:08.775450
+2026-12-18,,katowice,Wiklinowy mąż,Katowice - Punkt 44,18:00,2D,,regular,2026-12-18T14:47:08.775456
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,18:15,2D,,regular,2026-12-18T14:47:08.775462
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,18:30,3D,,regular,2026-12-18T14:47:08.775467
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,18:45,2D,,regular,2026-12-18T14:47:08.775473
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,19:00,2D,,regular,2026-12-18T14:47:08.775478
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,19:30,2D,,regular,2026-12-18T14:47:08.775484
+2026-12-18,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Punkt 44,19:40,2D,,regular,2026-12-18T14:47:08.775489
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,19:45,IMAX,,regular,2026-12-18T14:47:08.775493
+2026-12-18,,katowice,Igrzyska śmierci: Wschód słońca w dniu dożynek,Katowice - Punkt 44,20:00,2D,,regular,2026-12-18T14:47:08.775500
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,20:10,2D,,regular,2026-12-18T14:47:08.775505
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,20:20,2D,,regular,2026-12-18T14:47:08.775510
+2026-12-18,,katowice,Dzika noc 2,Katowice - Punkt 44,20:30,2D,,regular,2026-12-18T14:47:08.775516
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,20:40,2D,,regular,2026-12-18T14:47:08.775522
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,20:50,2D,,regular,2026-12-18T14:47:08.775527
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,21:00,2D,,regular,2026-12-18T14:47:08.775532
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,21:30,2D,,regular,2026-12-18T14:47:08.775537
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,21:50,3D,,regular,2026-12-18T14:47:08.775542
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,22:00,2D,,regular,2026-12-18T14:47:08.775547
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,22:20,2D,,regular,2026-12-18T14:47:08.775553
+2026-12-18,,katowice,Poznaj swojego teścia,Katowice - Punkt 44,22:20,2D,,regular,2026-12-18T14:47:08.775559
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Punkt 44,22:50,2D,,regular,2026-12-18T14:47:08.775564
+2026-12-18,,katowice,Diuna - maraton,Katowice - Punkt 44,23:00,IMAX,,regular,2026-12-18T14:47:08.775568
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,16:00,2D,,regular,2026-12-18T14:47:10.350893
+2026-12-18,,katowice,Asteriks i Obeliks: Królestwo Nubii,Katowice - Silesia,16:00,2D,,regular,2026-12-18T14:47:10.350919
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,16:10,2D,,regular,2026-12-18T14:47:10.350927
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,16:20,2D,,regular,2026-12-18T14:47:10.350933
+2026-12-18,,katowice,Buddy,Katowice - Silesia,16:30,2D,,regular,2026-12-18T14:47:10.350939
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,16:30,2D,,regular,2026-12-18T14:47:10.350945
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,17:00,2D,,regular,2026-12-18T14:47:10.350950
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,17:15,2D,,regular,2026-12-18T14:47:10.350956
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,17:40,2D,,regular,2026-12-18T14:47:10.350961
+2026-12-18,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Silesia,18:00,2D,,regular,2026-12-18T14:47:10.350968
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,18:10,3D,,regular,2026-12-18T14:47:10.350972
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,18:30,2D,,regular,2026-12-18T14:47:10.350977
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,18:45,2D,,regular,2026-12-18T14:47:10.350984
+2026-12-18,,katowice,Wiklinowy mąż,Katowice - Silesia,18:50,2D,,regular,2026-12-18T14:47:10.350991
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,19:00,2D,,regular,2026-12-18T14:47:10.350996
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,19:15,2D,,regular,2026-12-18T14:47:10.351001
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,19:30,2D,,regular,2026-12-18T14:47:10.351006
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,19:50,2D,,regular,2026-12-18T14:47:10.351011
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,20:00,2D,,regular,2026-12-18T14:47:10.351017
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,20:20,2D,,regular,2026-12-18T14:47:10.351022
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,20:30,2D,,regular,2026-12-18T14:47:10.351027
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,21:00,2D,,regular,2026-12-18T14:47:10.351032
+2026-12-18,,katowice,Diuna - maraton,Katowice - Silesia,21:00,2D,,regular,2026-12-18T14:47:10.351038
+2026-12-18,,katowice,Wiklinowy mąż,Katowice - Silesia,21:20,2D,,regular,2026-12-18T14:47:10.351043
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,21:30,3D,,regular,2026-12-18T14:47:10.351048
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,21:50,2D,,regular,2026-12-18T14:47:10.351053
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,22:00,2D,,regular,2026-12-18T14:47:10.351058
+2026-12-18,,katowice,Avengers: Doomsday,Katowice - Silesia,22:10,2D,,regular,2026-12-18T14:47:10.351063
+2026-12-18,,katowice,Diuna: Część trzecia,Katowice - Silesia,22:25,2D,,regular,2026-12-18T14:47:10.351069
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,15:45,2D,,regular,2026-12-18T14:47:11.626572
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,16:00,2D,,regular,2026-12-18T14:47:11.626598
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,16:00,2D,,regular,2026-12-18T14:47:11.626605
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,16:20,2D,,regular,2026-12-18T14:47:11.626611
+2026-12-18,,kraków,Asteriks i Obeliks: Królestwo Nubii,Kraków - Bonarka,16:20,2D,,regular,2026-12-18T14:47:11.626618
+2026-12-18,,kraków,Hokus: Królestwo magii,Kraków - Bonarka,16:40,2D,,regular,2026-12-18T14:47:11.626625
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,17:10,2D,,regular,2026-12-18T14:47:11.626630
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,17:20,2D,,regular,2026-12-18T14:47:11.626637
+2026-12-18,,kraków,Wiklinowy mąż,Kraków - Bonarka,17:20,2D,,regular,2026-12-18T14:47:11.626644
+2026-12-18,,kraków,Avengers: Doomsday ukraiński dubbing,Kraków - Bonarka,17:30,2D,dubbing,regular,2026-12-18T14:47:11.626650
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,17:40,2D,,regular,2026-12-18T14:47:11.626657
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,17:45,3D,,regular,2026-12-18T14:47:11.626661
+2026-12-18,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Bonarka,17:50,2D,,regular,2026-12-18T14:47:11.626668
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,18:00,4DX,,regular,2026-12-18T14:47:11.626673
+2026-12-18,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Bonarka,18:00,2D,dubbing,regular,2026-12-18T14:47:11.626680
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,18:10,2D,,regular,2026-12-18T14:47:11.626685
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,18:20,2D,,regular,2026-12-18T14:47:11.626690
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,18:30,2D,,regular,2026-12-18T14:47:11.626696
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,18:40,2D,,regular,2026-12-18T14:47:11.626701
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,18:45,2D,,regular,2026-12-18T14:47:11.626707
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:00,2D,,regular,2026-12-18T14:47:11.626712
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,19:00,2D,,regular,2026-12-18T14:47:11.626718
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:10,2D,,regular,2026-12-18T14:47:11.626724
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,19:15,2D,,regular,2026-12-18T14:47:11.626729
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:40,2D,,regular,2026-12-18T14:47:11.626735
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:50,2D,,regular,2026-12-18T14:47:11.626740
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,20:00,2D,,regular,2026-12-18T14:47:11.626745
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,20:30,2D,,regular,2026-12-18T14:47:11.626750
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,20:40,2D,,regular,2026-12-18T14:47:11.626755
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,20:50,2D,,regular,2026-12-18T14:47:11.626761
+2026-12-18,,kraków,Avengers: Doomsday ukraiński dubbing,Kraków - Bonarka,20:50,2D,dubbing,regular,2026-12-18T14:47:11.626766
+2026-12-18,,kraków,Diuna - maraton,Kraków - Bonarka,21:00,2D,,regular,2026-12-18T14:47:11.626772
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:00,3D,,regular,2026-12-18T14:47:11.626776
+2026-12-18,,kraków,Diuna - maraton,Kraków - Bonarka,21:20,2D,,regular,2026-12-18T14:47:11.626781
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:20,2D,,regular,2026-12-18T14:47:11.626786
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:30,2D,,regular,2026-12-18T14:47:11.626792
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:40,4DX,,regular,2026-12-18T14:47:11.626797
+2026-12-18,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Bonarka,21:40,2D,dubbing,regular,2026-12-18T14:47:11.626802
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,22:00,2D,,regular,2026-12-18T14:47:11.626807
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,22:00,2D,,regular,2026-12-18T14:47:11.626812
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,22:15,2D,,regular,2026-12-18T14:47:11.626818
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Bonarka,22:20,2D,,regular,2026-12-18T14:47:11.626823
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Bonarka,22:30,2D,,regular,2026-12-18T14:47:11.626828
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,16:00,2D,,regular,2026-12-18T14:47:13.453567
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,16:40,2D,,regular,2026-12-18T14:47:13.453592
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,17:00,2D,,regular,2026-12-18T14:47:13.453599
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,17:20,2D,,regular,2026-12-18T14:47:13.453608
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,17:30,2D,,regular,2026-12-18T14:47:13.453614
+2026-12-18,,kraków,Avengers: Doomsday ukraiński dubbing,Kraków - Galeria Kazimierz,18:00,2D,dubbing,regular,2026-12-18T14:47:13.453621
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,18:15,2D,,regular,2026-12-18T14:47:13.453627
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,18:30,3D,,regular,2026-12-18T14:47:13.453631
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,18:45,2D,,regular,2026-12-18T14:47:13.453637
+2026-12-18,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Galeria Kazimierz,18:50,2D,dubbing,regular,2026-12-18T14:47:13.453644
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,19:40,2D,,regular,2026-12-18T14:47:13.453649
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,20:20,2D,,regular,2026-12-18T14:47:13.453654
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,20:40,2D,,regular,2026-12-18T14:47:13.453660
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,20:50,2D,,regular,2026-12-18T14:47:13.453666
+2026-12-18,,kraków,Diuna - maraton,Kraków - Galeria Kazimierz,21:00,2D,,regular,2026-12-18T14:47:13.453671
+2026-12-18,,kraków,Diuna - maraton,Kraków - Galeria Kazimierz,21:10,2D,,regular,2026-12-18T14:47:13.453676
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,21:30,2D,,regular,2026-12-18T14:47:13.453682
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,21:50,2D,,regular,2026-12-18T14:47:13.453686
+2026-12-18,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Galeria Kazimierz,22:00,2D,dubbing,regular,2026-12-18T14:47:13.453692
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,22:00,2D,,regular,2026-12-18T14:47:13.453697
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,16:00,2D,,regular,2026-12-18T14:47:15.340429
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,16:10,2D,,regular,2026-12-18T14:47:15.340452
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,16:30,IMAX,,regular,2026-12-18T14:47:15.340462
+2026-12-18,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Zakopianka,16:30,2D,,regular,2026-12-18T14:47:15.340469
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,16:40,2D,,regular,2026-12-18T14:47:15.340475
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,17:20,2D,,regular,2026-12-18T14:47:15.340481
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,17:30,2D,,regular,2026-12-18T14:47:15.340486
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,18:15,2D,,regular,2026-12-18T14:47:15.340492
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,18:30,3D,,regular,2026-12-18T14:47:15.340496
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,18:50,2D,,regular,2026-12-18T14:47:15.340502
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,19:10,2D,,regular,2026-12-18T14:47:15.340507
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,19:30,2D,,regular,2026-12-18T14:47:15.340511
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,19:40,2D,,regular,2026-12-18T14:47:15.340518
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,19:45,IMAX,,regular,2026-12-18T14:47:15.340522
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,20:20,2D,,regular,2026-12-18T14:47:15.340527
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,20:40,2D,,regular,2026-12-18T14:47:15.340533
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,20:50,2D,,regular,2026-12-18T14:47:15.340538
+2026-12-18,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,21:30,2D,,regular,2026-12-18T14:47:15.340543
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,21:50,3D,,regular,2026-12-18T14:47:15.340547
+2026-12-18,,kraków,Igrzyska śmierci: Wschód słońca w dniu dożynek,Kraków - Zakopianka,22:10,2D,,regular,2026-12-18T14:47:15.340554
+2026-12-18,,kraków,Avengers: Doomsday,Kraków - Zakopianka,22:30,2D,,regular,2026-12-18T14:47:15.340558
+2026-12-18,,kraków,Diuna - maraton,Kraków - Zakopianka,23:00,IMAX,,regular,2026-12-18T14:47:15.340563
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,15:40,2D,,regular,2026-12-18T14:47:16.894677
+2026-12-18,,lublin,Hokus: Królestwo magii,Lublin - Felicity,15:50,2D,,regular,2026-12-18T14:47:16.894703
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,16:00,2D,,regular,2026-12-18T14:47:16.894710
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,16:20,2D,,regular,2026-12-18T14:47:16.894716
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Felicity,17:15,2D,,regular,2026-12-18T14:47:16.894724
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,17:30,2D,,regular,2026-12-18T14:47:16.894729
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,18:00,4DX,,regular,2026-12-18T14:47:16.894734
+2026-12-18,,lublin,Ebenezer Scrooge. Opowieść wigilijna,Lublin - Felicity,18:20,2D,,regular,2026-12-18T14:47:16.894741
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,18:40,3D,,regular,2026-12-18T14:47:16.894745
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Felicity,18:45,2D,,regular,2026-12-18T14:47:16.894751
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,19:00,2D,,regular,2026-12-18T14:47:16.894756
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,19:15,2D,,regular,2026-12-18T14:47:16.894761
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,20:00,2D,,regular,2026-12-18T14:47:16.894766
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Felicity,20:30,2D,,regular,2026-12-18T14:47:16.894771
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,20:50,2D,,regular,2026-12-18T14:47:16.894776
+2026-12-18,,lublin,Diuna - maraton,Lublin - Felicity,21:00,2D,,regular,2026-12-18T14:47:16.894781
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,21:40,4DX,,regular,2026-12-18T14:47:16.894786
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,21:50,3D,,regular,2026-12-18T14:47:16.894791
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Felicity,22:00,2D,,regular,2026-12-18T14:47:16.894796
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Felicity,22:20,2D,,regular,2026-12-18T14:47:16.894801
+2026-12-18,,lublin,Buddy,Lublin - Felicity,22:30,2D,,regular,2026-12-18T14:47:16.894806
+2026-12-18,,lublin,Asteriks i Obeliks: Królestwo Nubii,Lublin - Plaza,15:50,2D,,regular,2026-12-18T14:47:18.286624
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,16:00,2D,,regular,2026-12-18T14:47:18.286647
+2026-12-18,,lublin,Ebenezer Scrooge. Opowieść wigilijna,Lublin - Plaza,16:30,2D,,regular,2026-12-18T14:47:18.286656
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,16:40,2D,,regular,2026-12-18T14:47:18.286662
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Plaza,17:20,2D,,regular,2026-12-18T14:47:18.286669
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,17:40,2D,,regular,2026-12-18T14:47:18.286674
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,18:00,2D,,regular,2026-12-18T14:47:18.286679
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Plaza,18:15,2D,,regular,2026-12-18T14:47:18.286685
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,18:30,2D,,regular,2026-12-18T14:47:18.286690
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,19:10,2D,,regular,2026-12-18T14:47:18.286695
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,19:40,2D,,regular,2026-12-18T14:47:18.286700
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,20:20,2D,,regular,2026-12-18T14:47:18.286705
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Plaza,20:40,2D,,regular,2026-12-18T14:47:18.286710
+2026-12-18,,lublin,Diuna - maraton,Lublin - Plaza,21:00,2D,,regular,2026-12-18T14:47:18.286717
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,21:15,2D,,regular,2026-12-18T14:47:18.286722
+2026-12-18,,lublin,Diuna: Część trzecia,Lublin - Plaza,21:30,2D,,regular,2026-12-18T14:47:18.286727
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,21:50,3D,,regular,2026-12-18T14:47:18.286732
+2026-12-18,,lublin,Avengers: Doomsday,Lublin - Plaza,22:30,2D,,regular,2026-12-18T14:47:18.286736
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,16:00,2D,,regular,2026-12-18T14:47:19.542251
+2026-12-18,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,16:10,2D,dubbing,regular,2026-12-18T14:47:19.542274
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,16:30,IMAX,,regular,2026-12-18T14:47:19.542280
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,16:40,2D,,regular,2026-12-18T14:47:19.542287
+2026-12-18,,łódź,Diuna: Część trzecia ukraiński dubbing,Łódź Manufaktura,16:50,2D,dubbing,regular,2026-12-18T14:47:19.542300
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,17:20,2D,,regular,2026-12-18T14:47:19.542306
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,17:20,3D,,regular,2026-12-18T14:47:19.542311
+2026-12-18,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,17:30,2D,dubbing,regular,2026-12-18T14:47:19.542317
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,17:40,2D,,regular,2026-12-18T14:47:19.542322
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,18:00,4DX,,regular,2026-12-18T14:47:19.542327
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,18:15,2D,,regular,2026-12-18T14:47:19.542338
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,18:30,2D,,regular,2026-12-18T14:47:19.542344
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,18:45,2D,,regular,2026-12-18T14:47:19.542350
+2026-12-18,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,19:30,2D,dubbing,regular,2026-12-18T14:47:19.542356
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,19:40,2D,,regular,2026-12-18T14:47:19.542362
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,19:45,IMAX,,regular,2026-12-18T14:47:19.542366
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,19:50,2D,,regular,2026-12-18T14:47:19.542371
+2026-12-18,,łódź,Diuna: Część trzecia ukraiński dubbing,Łódź Manufaktura,20:00,2D,dubbing,regular,2026-12-18T14:47:19.542377
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,20:20,2D,,regular,2026-12-18T14:47:19.542383
+2026-12-18,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,20:35,2D,dubbing,regular,2026-12-18T14:47:19.542388
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,20:40,2D,,regular,2026-12-18T14:47:19.542394
+2026-12-18,,łódź,Wiklinowy mąż,Łódź Manufaktura,20:40,2D,,regular,2026-12-18T14:47:19.542401
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:00,2D,,regular,2026-12-18T14:47:19.542406
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:20,2D,,regular,2026-12-18T14:47:19.542412
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,21:30,2D,,regular,2026-12-18T14:47:19.542418
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:40,4DX,,regular,2026-12-18T14:47:19.542423
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:50,2D,,regular,2026-12-18T14:47:19.542428
+2026-12-18,,łódź,Diuna: Część trzecia,Łódź Manufaktura,22:00,2D,,regular,2026-12-18T14:47:19.542434
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,22:40,2D,,regular,2026-12-18T14:47:19.542440
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,22:45,2D,,regular,2026-12-18T14:47:19.542446
+2026-12-18,,łódź,Diuna - maraton,Łódź Manufaktura,23:00,IMAX,,regular,2026-12-18T14:47:19.542450
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,23:00,2D,,regular,2026-12-18T14:47:19.542456
+2026-12-18,,łódź,Avengers: Doomsday,Łódź Manufaktura,23:20,2D,,regular,2026-12-18T14:47:19.542462
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,15:50,2D,,regular,2026-12-18T14:47:21.453825
+2026-12-18,,poznań,Wiklinowy mąż,Poznań - Kinepolis,15:50,2D,,regular,2026-12-18T14:47:21.453853
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,16:00,2D,,regular,2026-12-18T14:47:21.453863
+2026-12-18,,poznań,Asteriks i Obeliks: Królestwo Nubii,Poznań - Kinepolis,16:00,2D,,regular,2026-12-18T14:47:21.453871
+2026-12-18,,poznań,Hokus: Królestwo magii,Poznań - Kinepolis,16:10,2D,,regular,2026-12-18T14:47:21.453878
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,16:20,2D,,regular,2026-12-18T14:47:21.453884
+2026-12-18,,poznań,Ebenezer Scrooge. Opowieść wigilijna,Poznań - Kinepolis,16:30,2D,,regular,2026-12-18T14:47:21.453891
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,16:45,2D,,regular,2026-12-18T14:47:21.453898
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,17:00,3D,,regular,2026-12-18T14:47:21.453904
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,17:15,2D,,regular,2026-12-18T14:47:21.453911
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,17:20,2D,,regular,2026-12-18T14:47:21.453917
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,17:40,2D,,regular,2026-12-18T14:47:21.453922
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,17:50,2D,,regular,2026-12-18T14:47:21.453928
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,18:00,2D,,regular,2026-12-18T14:47:21.453933
+2026-12-18,,poznań,Warsztat Świętego Mikołaja,Poznań - Kinepolis,18:00,2D,,regular,2026-12-18T14:47:21.453940
+2026-12-18,,poznań,Wiklinowy mąż,Poznań - Kinepolis,18:20,2D,,regular,2026-12-18T14:47:21.453946
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,18:30,2D,,regular,2026-12-18T14:47:21.453952
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,18:30,2D,,regular,2026-12-18T14:47:21.453957
+2026-12-18,,poznań,Igrzyska śmierci: Wschód słońca w dniu dożynek,Poznań - Kinepolis,18:40,2D,,regular,2026-12-18T14:47:21.453963
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,18:50,2D,,regular,2026-12-18T14:47:21.453968
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,19:10,2D,,regular,2026-12-18T14:47:21.453974
+2026-12-18,,poznań,Ebenezer Scrooge. Opowieść wigilijna,Poznań - Kinepolis,19:10,2D,,regular,2026-12-18T14:47:21.453979
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,19:15,2D,,regular,2026-12-18T14:47:21.453985
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,19:30,2D,,regular,2026-12-18T14:47:21.453991
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,20:00,2D,,regular,2026-12-18T14:47:21.453997
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,20:00,2D,,regular,2026-12-18T14:47:21.454003
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,20:30,2D,,regular,2026-12-18T14:47:21.454009
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,20:40,2D,,regular,2026-12-18T14:47:21.454014
+2026-12-18,,poznań,Buddy,Poznań - Kinepolis,20:40,2D,,regular,2026-12-18T14:47:21.454020
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,20:45,3D,,regular,2026-12-18T14:47:21.454024
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,20:50,2D,,regular,2026-12-18T14:47:21.454030
+2026-12-18,,poznań,Diuna - maraton,Poznań - Kinepolis,21:00,2D,,regular,2026-12-18T14:47:21.454036
+2026-12-18,,poznań,Diuna - maraton,Poznań - Kinepolis,21:10,2D,,regular,2026-12-18T14:47:21.454047
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,21:45,2D,,regular,2026-12-18T14:47:21.454053
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,21:50,2D,,regular,2026-12-18T14:47:21.454058
+2026-12-18,,poznań,Violetta Villas,Poznań - Kinepolis,21:50,2D,original,regular,2026-12-18T14:47:21.454064
+2026-12-18,,poznań,Igrzyska śmierci: Wschód słońca w dniu dożynek,Poznań - Kinepolis,22:00,2D,,regular,2026-12-18T14:47:21.454069
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,22:10,2D,,regular,2026-12-18T14:47:21.454074
+2026-12-18,,poznań,Dzika noc 2,Poznań - Kinepolis,22:30,2D,,regular,2026-12-18T14:47:21.454080
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Kinepolis,22:30,2D,,regular,2026-12-18T14:47:21.454086
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,15:45,2D,,regular,2026-12-18T14:47:23.173566
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,16:00,2D,,regular,2026-12-18T14:47:23.173591
+2026-12-18,,poznań,Wiklinowy mąż,Poznań - Plaza,16:10,2D,,regular,2026-12-18T14:47:23.173602
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,16:30,IMAX,,regular,2026-12-18T14:47:23.173608
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,16:40,2D,,regular,2026-12-18T14:47:23.173614
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,17:20,2D,,regular,2026-12-18T14:47:23.173621
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,17:40,2D,,regular,2026-12-18T14:47:23.173627
+2026-12-18,,poznań,Avengers: Doomsday ukraiński dubbing,Poznań - Plaza,18:00,2D,dubbing,regular,2026-12-18T14:47:23.173633
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,18:15,2D,,regular,2026-12-18T14:47:23.173639
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,18:30,3D,,regular,2026-12-18T14:47:23.173644
+2026-12-18,,poznań,Diuna: Część trzecia ukraiński dubbing,Poznań - Plaza,18:40,2D,dubbing,regular,2026-12-18T14:47:23.173651
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,19:00,2D,,regular,2026-12-18T14:47:23.173656
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,19:40,2D,,regular,2026-12-18T14:47:23.173662
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,19:45,IMAX,,regular,2026-12-18T14:47:23.173666
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,20:20,2D,,regular,2026-12-18T14:47:23.173672
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,20:40,2D,,regular,2026-12-18T14:47:23.173678
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,21:00,2D,,regular,2026-12-18T14:47:23.173683
+2026-12-18,,poznań,Avengers: Doomsday ukraiński dubbing,Poznań - Plaza,21:20,2D,dubbing,regular,2026-12-18T14:47:23.173688
+2026-12-18,,poznań,Diuna: Część trzecia,Poznań - Plaza,21:30,2D,,regular,2026-12-18T14:47:23.173694
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,21:50,3D,,regular,2026-12-18T14:47:23.173698
+2026-12-18,,poznań,Diuna: Część trzecia ukraiński dubbing,Poznań - Plaza,21:50,2D,dubbing,regular,2026-12-18T14:47:23.173704
+2026-12-18,,poznań,Avengers: Doomsday,Poznań - Plaza,22:10,2D,,regular,2026-12-18T14:47:23.173709
+2026-12-18,,poznań,Diuna - maraton,Poznań - Plaza,23:00,IMAX,,regular,2026-12-18T14:47:23.173714
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,16:00,2D,,regular,2026-12-18T14:47:24.422651
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,16:40,2D,,regular,2026-12-18T14:47:24.422673
+2026-12-18,,ruda-śląska,Wiklinowy mąż,Ruda Śląska,16:50,2D,,regular,2026-12-18T14:47:24.422682
+2026-12-18,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,17:20,2D,,regular,2026-12-18T14:47:24.422690
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,17:40,2D,,regular,2026-12-18T14:47:24.422695
+2026-12-18,,ruda-śląska,Igrzyska śmierci: Wschód słońca w dniu dożynek,Ruda Śląska,17:50,2D,,regular,2026-12-18T14:47:24.422702
+2026-12-18,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,18:15,2D,,regular,2026-12-18T14:47:24.422708
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,18:30,3D,,regular,2026-12-18T14:47:24.422713
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,19:40,2D,,regular,2026-12-18T14:47:24.422718
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,20:20,2D,,regular,2026-12-18T14:47:24.422728
+2026-12-18,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,20:40,2D,,regular,2026-12-18T14:47:24.422733
+2026-12-18,,ruda-śląska,Diuna - maraton,Ruda Śląska,21:00,2D,,regular,2026-12-18T14:47:24.422739
+2026-12-18,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,21:15,2D,,regular,2026-12-18T14:47:24.422744
+2026-12-18,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,21:30,2D,,regular,2026-12-18T14:47:24.422749
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,16:00,2D,,regular,2026-12-18T14:47:26.226833
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,16:40,2D,,regular,2026-12-18T14:47:26.226857
+2026-12-18,,rybnik,Asteriks i Obeliks: Królestwo Nubii,Rybnik,16:50,2D,,regular,2026-12-18T14:47:26.226868
+2026-12-18,,rybnik,Diuna: Część trzecia,Rybnik,17:20,2D,,regular,2026-12-18T14:47:26.226876
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,17:40,2D,,regular,2026-12-18T14:47:26.226882
+2026-12-18,,rybnik,Ebenezer Scrooge. Opowieść wigilijna,Rybnik,18:00,2D,,regular,2026-12-18T14:47:26.226888
+2026-12-18,,rybnik,Diuna: Część trzecia,Rybnik,18:15,2D,,regular,2026-12-18T14:47:26.226894
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,18:30,3D,,regular,2026-12-18T14:47:26.226899
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,19:15,2D,,regular,2026-12-18T14:47:26.226904
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,19:40,2D,,regular,2026-12-18T14:47:26.226909
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,20:20,2D,,regular,2026-12-18T14:47:26.226915
+2026-12-18,,rybnik,Diuna: Część trzecia,Rybnik,20:40,2D,,regular,2026-12-18T14:47:26.226920
+2026-12-18,,rybnik,Diuna - maraton,Rybnik,21:00,2D,,regular,2026-12-18T14:47:26.226926
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,21:10,2D,,regular,2026-12-18T14:47:26.226931
+2026-12-18,,rybnik,Diuna: Część trzecia,Rybnik,21:30,2D,,regular,2026-12-18T14:47:26.226936
+2026-12-18,,rybnik,Avengers: Doomsday,Rybnik,21:50,3D,,regular,2026-12-18T14:47:26.226940
+2026-12-18,,rybnik,Buddy,Rybnik,22:30,2D,,regular,2026-12-18T14:47:26.226946
+2026-12-18,,sosnowiec,Diuna: Część trzecia,Sosnowiec,16:45,2D,,regular,2026-12-18T14:47:28.016983
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,17:00,2D,,regular,2026-12-18T14:47:28.017010
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,17:30,2D,,regular,2026-12-18T14:47:28.017017
+2026-12-18,,sosnowiec,Diuna: Część trzecia,Sosnowiec,17:40,2D,,regular,2026-12-18T14:47:28.017023
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,18:00,2D,,regular,2026-12-18T14:47:28.017029
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,19:00,2D,,regular,2026-12-18T14:47:28.017035
+2026-12-18,,sosnowiec,Diuna: Część trzecia,Sosnowiec,20:00,2D,,regular,2026-12-18T14:47:28.017041
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,20:20,2D,,regular,2026-12-18T14:47:28.017046
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,20:50,2D,,regular,2026-12-18T14:47:28.017051
+2026-12-18,,sosnowiec,Diuna - maraton,Sosnowiec,21:00,2D,,regular,2026-12-18T14:47:28.017057
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,21:20,3D,,regular,2026-12-18T14:47:28.017062
+2026-12-18,,sosnowiec,Avengers: Doomsday,Sosnowiec,22:20,2D,,regular,2026-12-18T14:47:28.017067
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,16:20,2D,,regular,2026-12-18T14:47:29.909683
+2026-12-18,,gdańsk,Diuna: Część trzecia,Starogard Gdański,16:45,2D,,regular,2026-12-18T14:47:29.909710
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,17:15,2D,,regular,2026-12-18T14:47:29.909717
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,17:40,2D,,regular,2026-12-18T14:47:29.909722
+2026-12-18,,gdańsk,Diuna: Część trzecia,Starogard Gdański,18:00,2D,,regular,2026-12-18T14:47:29.909728
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,18:30,3D,,regular,2026-12-18T14:47:29.909734
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,19:40,2D,,regular,2026-12-18T14:47:29.909739
+2026-12-18,,gdańsk,Diuna: Część trzecia,Starogard Gdański,20:00,2D,,regular,2026-12-18T14:47:29.909745
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,20:50,2D,,regular,2026-12-18T14:47:29.909750
+2026-12-18,,gdańsk,Diuna - maraton,Starogard Gdański,21:00,2D,,regular,2026-12-18T14:47:29.909756
+2026-12-18,,gdańsk,Igrzyska śmierci: Wschód słońca w dniu dożynek,Starogard Gdański,21:20,2D,,regular,2026-12-18T14:47:29.909763
+2026-12-18,,gdańsk,Avengers: Doomsday,Starogard Gdański,21:40,3D,,regular,2026-12-18T14:47:29.909768
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,16:00,2D,,regular,2026-12-18T14:47:31.890200
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,16:20,2D,,regular,2026-12-18T14:47:31.890226
+2026-12-18,,toruń,Igrzyska śmierci: Wschód słońca w dniu dożynek,Toruń - Czerwona Droga,16:20,2D,,regular,2026-12-18T14:47:31.890235
+2026-12-18,,toruń,Przepis na święta,Toruń - Czerwona Droga,16:40,2D,original,regular,2026-12-18T14:47:31.890243
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,17:00,2D,,regular,2026-12-18T14:47:31.890249
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,17:10,2D,,regular,2026-12-18T14:47:31.890255
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,17:15,2D,,regular,2026-12-18T14:47:31.890261
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,17:45,2D,,regular,2026-12-18T14:47:31.890267
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,18:00,2D,,regular,2026-12-18T14:47:31.890273
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,18:30,3D,,regular,2026-12-18T14:47:31.890278
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,18:45,2D,,regular,2026-12-18T14:47:31.890284
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,19:00,2D,,regular,2026-12-18T14:47:31.890290
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,19:15,2D,,regular,2026-12-18T14:47:31.890296
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,19:45,2D,,regular,2026-12-18T14:47:31.890302
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,20:00,2D,,regular,2026-12-18T14:47:31.890308
+2026-12-18,,toruń,Buddy,Toruń - Czerwona Droga,20:10,2D,,regular,2026-12-18T14:47:31.890314
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,20:30,2D,,regular,2026-12-18T14:47:31.890320
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,20:30,2D,,regular,2026-12-18T14:47:31.890326
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,20:45,2D,,regular,2026-12-18T14:47:31.890331
+2026-12-18,,toruń,Diuna - maraton,Toruń - Czerwona Droga,21:00,2D,,regular,2026-12-18T14:47:31.890337
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,21:20,2D,,regular,2026-12-18T14:47:31.890342
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,21:50,3D,,regular,2026-12-18T14:47:31.890348
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,22:00,2D,,regular,2026-12-18T14:47:31.890354
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,22:20,2D,,regular,2026-12-18T14:47:31.890360
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,22:30,2D,,regular,2026-12-18T14:47:31.890366
+2026-12-18,,toruń,Poznaj swojego teścia,Toruń - Czerwona Droga,22:30,2D,,regular,2026-12-18T14:47:31.890372
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,16:00,2D,,regular,2026-12-18T14:47:33.043709
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,16:40,2D,,regular,2026-12-18T14:47:33.043733
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Plaza,17:20,2D,,regular,2026-12-18T14:47:33.043744
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,17:45,2D,,regular,2026-12-18T14:47:33.043750
+2026-12-18,,toruń,Violetta Villas,Toruń - Plaza,18:00,2D,original,regular,2026-12-18T14:47:33.043757
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Plaza,18:15,2D,,regular,2026-12-18T14:47:33.043763
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,18:30,3D,,regular,2026-12-18T14:47:33.043768
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Plaza,18:45,2D,,regular,2026-12-18T14:47:33.043774
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,19:40,2D,,regular,2026-12-18T14:47:33.043779
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,20:20,2D,,regular,2026-12-18T14:47:33.043785
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Plaza,20:40,2D,,regular,2026-12-18T14:47:33.043790
+2026-12-18,,toruń,Diuna - maraton,Toruń - Plaza,21:00,2D,,regular,2026-12-18T14:47:33.043796
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,21:00,2D,,regular,2026-12-18T14:47:33.043802
+2026-12-18,,toruń,Diuna: Część trzecia,Toruń - Plaza,21:30,2D,,regular,2026-12-18T14:47:33.043808
+2026-12-18,,toruń,Avengers: Doomsday,Toruń - Plaza,21:40,3D,,regular,2026-12-18T14:47:33.043812
+2026-12-18,,toruń,Wiklinowy mąż,Toruń - Plaza,22:00,2D,,regular,2026-12-18T14:47:33.043819
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,16:10,2D,,regular,2026-12-18T14:47:34.664662
+2026-12-18,,wałbrzych,Diuna: Część trzecia,Wałbrzych,16:45,2D,,regular,2026-12-18T14:47:34.664689
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,17:15,2D,,regular,2026-12-18T14:47:34.664696
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,17:30,2D,,regular,2026-12-18T14:47:34.664702
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,18:00,3D,,regular,2026-12-18T14:47:34.664707
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,18:30,2D,,regular,2026-12-18T14:47:34.664712
+2026-12-18,,wałbrzych,Diuna: Część trzecia,Wałbrzych,18:45,2D,,regular,2026-12-18T14:47:34.664718
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,19:30,2D,,regular,2026-12-18T14:47:34.664723
+2026-12-18,,wałbrzych,Diuna: Część trzecia,Wałbrzych,20:00,2D,,regular,2026-12-18T14:47:34.664728
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,20:50,2D,,regular,2026-12-18T14:47:34.664733
+2026-12-18,,wałbrzych,Diuna - maraton,Wałbrzych,21:00,2D,,regular,2026-12-18T14:47:34.664739
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,21:15,3D,,regular,2026-12-18T14:47:34.664744
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,21:45,2D,,regular,2026-12-18T14:47:34.664749
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,22:00,2D,,regular,2026-12-18T14:47:34.664754
+2026-12-18,,wałbrzych,Avengers: Doomsday,Wałbrzych,23:00,2D,,regular,2026-12-18T14:47:34.664759
+2026-12-18,,wałbrzych,Diuna: Część trzecia,Wałbrzych,23:10,2D,,regular,2026-12-18T14:47:34.664765
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,16:00,2D,,regular,2026-12-18T14:47:36.442313
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,16:10,2D,,regular,2026-12-18T14:47:36.442338
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,16:20,2D,,regular,2026-12-18T14:47:36.442346
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,16:50,2D,,regular,2026-12-18T14:47:36.442352
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,17:00,2D,,regular,2026-12-18T14:47:36.442357
+2026-12-18,,warszawa,Wiklinowy mąż,Warszawa -  Arkadia,17:10,2D,,regular,2026-12-18T14:47:36.442364
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,17:15,2D,,regular,2026-12-18T14:47:36.442371
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa -  Arkadia,17:30,2D,dubbing,regular,2026-12-18T14:47:36.442377
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,17:40,2D,,regular,2026-12-18T14:47:36.442384
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,18:00,4DX,,regular,2026-12-18T14:47:36.442396
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,18:30,2D,,regular,2026-12-18T14:47:36.442401
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,18:45,2D,,regular,2026-12-18T14:47:36.442407
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,18:45,3D,,regular,2026-12-18T14:47:36.442412
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,19:00,2D,,regular,2026-12-18T14:47:36.442418
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,19:15,2D,,regular,2026-12-18T14:47:36.442424
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,19:30,2D,,regular,2026-12-18T14:47:36.442430
+2026-12-18,,warszawa,Diuna: Część trzecia ukraiński dubbing,Warszawa -  Arkadia,19:40,2D,dubbing,regular,2026-12-18T14:47:36.442436
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,20:00,2D,,regular,2026-12-18T14:47:36.442442
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,20:10,2D,,regular,2026-12-18T14:47:36.442447
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,20:30,2D,,regular,2026-12-18T14:47:36.442452
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,20:45,2D,,regular,2026-12-18T14:47:36.442458
+2026-12-18,,warszawa,Diuna - maraton,Warszawa -  Arkadia,21:00,2D,,regular,2026-12-18T14:47:36.442465
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,21:00,2D,,regular,2026-12-18T14:47:36.442470
+2026-12-18,,warszawa,Diuna - maraton,Warszawa -  Arkadia,21:10,2D,,regular,2026-12-18T14:47:36.442476
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,21:40,4DX,,regular,2026-12-18T14:47:36.442481
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,21:50,2D,,regular,2026-12-18T14:47:36.442487
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,22:00,2D,,regular,2026-12-18T14:47:36.442493
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,22:00,3D,,regular,2026-12-18T14:47:36.442497
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,22:20,2D,,regular,2026-12-18T14:47:36.442504
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,22:20,2D,,regular,2026-12-18T14:47:36.442509
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,23:10,2D,,regular,2026-12-18T14:47:36.442515
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,23:40,2D,,regular,2026-12-18T14:47:36.442521
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,15:45,2D,,regular,2026-12-18T14:47:38.314972
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,16:00,2D,,regular,2026-12-18T14:47:38.314997
+2026-12-18,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Bemowo,16:30,2D,,regular,2026-12-18T14:47:38.315007
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,16:40,2D,,regular,2026-12-18T14:47:38.315014
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,16:50,2D,,regular,2026-12-18T14:47:38.315020
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,17:20,2D,,regular,2026-12-18T14:47:38.315028
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,18:00,2D,,regular,2026-12-18T14:47:38.315033
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,18:15,2D,,regular,2026-12-18T14:47:38.315040
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,18:30,3D,,regular,2026-12-18T14:47:38.315045
+2026-12-18,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Bemowo,18:30,2D,,regular,2026-12-18T14:47:38.315052
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,18:45,2D,,regular,2026-12-18T14:47:38.315058
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,19:00,2D,,regular,2026-12-18T14:47:38.315063
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,19:30,2D,,regular,2026-12-18T14:47:38.315068
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,19:40,2D,,regular,2026-12-18T14:47:38.315073
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,20:10,2D,,regular,2026-12-18T14:47:38.315078
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,20:30,2D,,regular,2026-12-18T14:47:38.315083
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,20:40,2D,,regular,2026-12-18T14:47:38.315089
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Bemowo,21:00,2D,,regular,2026-12-18T14:47:38.315110
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,21:30,2D,,regular,2026-12-18T14:47:38.315116
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,21:30,2D,,regular,2026-12-18T14:47:38.315121
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,21:50,3D,,regular,2026-12-18T14:47:38.315125
+2026-12-18,,warszawa,Dzika noc 2,Warszawa - Bemowo,22:15,2D,,regular,2026-12-18T14:47:38.315131
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,16:00,2D,,regular,2026-12-18T14:47:39.478409
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,16:20,Dolby Atmos,,regular,2026-12-18T14:47:39.478434
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,16:25,2D,,regular,2026-12-18T14:47:39.478441
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,17:00,3D,,regular,2026-12-18T14:47:39.478447
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,17:15,2D,,regular,2026-12-18T14:47:39.478453
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,17:30,2D,,regular,2026-12-18T14:47:39.478459
+2026-12-18,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Białołęka Galeria Północna,17:40,2D,,regular,2026-12-18T14:47:39.478465
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,17:45,2D,,regular,2026-12-18T14:47:39.478471
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Białołęka Galeria Północna,18:00,2D,dubbing,regular,2026-12-18T14:47:39.478477
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,18:45,2D,,regular,2026-12-18T14:47:39.478482
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,19:00,2D,,regular,2026-12-18T14:47:39.478487
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,19:15,2D,,regular,2026-12-18T14:47:39.478493
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,19:40,2D,,regular,2026-12-18T14:47:39.478498
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,20:00,Dolby Atmos,,regular,2026-12-18T14:47:39.478505
+2026-12-18,,warszawa,Diuna: Część trzecia ukraiński dubbing,Warszawa - Białołęka Galeria Północna,20:20,2D,dubbing,regular,2026-12-18T14:47:39.478511
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,20:30,2D,,regular,2026-12-18T14:47:39.478516
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,20:45,3D,,regular,2026-12-18T14:47:39.478521
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Białołęka Galeria Północna,21:00,2D,,regular,2026-12-18T14:47:39.478526
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,21:00,2D,,regular,2026-12-18T14:47:39.478531
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Białołęka Galeria Północna,21:10,2D,dubbing,regular,2026-12-18T14:47:39.478536
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,22:00,2D,,regular,2026-12-18T14:47:39.478542
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,22:20,2D,,regular,2026-12-18T14:47:39.478547
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,22:25,2D,,regular,2026-12-18T14:47:39.478552
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,15:40,2D,,regular,2026-12-18T14:47:41.332049
+2026-12-18,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Janki,15:40,2D,,regular,2026-12-18T14:47:41.332075
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,16:00,2D,,regular,2026-12-18T14:47:41.332083
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,16:40,2D,,regular,2026-12-18T14:47:41.332090
+2026-12-18,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Janki,16:50,2D,,regular,2026-12-18T14:47:41.332116
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,17:00,2D,,regular,2026-12-18T14:47:41.332122
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,17:20,2D,,regular,2026-12-18T14:47:41.332129
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,17:50,2D,,regular,2026-12-18T14:47:41.332134
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,18:15,2D,,regular,2026-12-18T14:47:41.332139
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,18:30,3D,,regular,2026-12-18T14:47:41.332144
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,18:45,2D,,regular,2026-12-18T14:47:41.332150
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,19:00,2D,,regular,2026-12-18T14:47:41.332155
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,19:30,2D,,regular,2026-12-18T14:47:41.332160
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,19:40,2D,,regular,2026-12-18T14:47:41.332165
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,20:20,2D,,regular,2026-12-18T14:47:41.332171
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,20:30,2D,,regular,2026-12-18T14:47:41.332176
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,20:40,2D,,regular,2026-12-18T14:47:41.332181
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Janki,21:00,2D,,regular,2026-12-18T14:47:41.332187
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,21:30,2D,,regular,2026-12-18T14:47:41.332193
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Janki,21:50,3D,,regular,2026-12-18T14:47:41.332198
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Janki,22:00,2D,,regular,2026-12-18T14:47:41.332203
+2026-12-18,,warszawa,Dzika noc 2,Warszawa - Janki,22:15,2D,,regular,2026-12-18T14:47:41.332210
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,15:50,2D,,regular,2026-12-18T14:47:43.090084
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,15:50,2D,,regular,2026-12-18T14:47:43.090122
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,16:00,2D,,regular,2026-12-18T14:47:43.090130
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,16:20,2D,,regular,2026-12-18T14:47:43.090137
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,17:00,3D,,regular,2026-12-18T14:47:43.090142
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,17:15,2D,,regular,2026-12-18T14:47:43.090149
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Mokotów,17:30,2D,dubbing,regular,2026-12-18T14:47:43.090155
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,17:40,2D,,regular,2026-12-18T14:47:43.090161
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Mokotów,17:50,2D,dubbing,regular,2026-12-18T14:47:43.090166
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,18:00,ScreenX,,regular,2026-12-18T14:47:43.090172
+2026-12-18,,warszawa,Diuna: Część trzecia ukraiński dubbing,Warszawa - Mokotów,18:10,2D,dubbing,regular,2026-12-18T14:47:43.090184
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,18:45,2D,,regular,2026-12-18T14:47:43.090190
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,19:00,2D,,regular,2026-12-18T14:47:43.090196
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,19:15,2D,,regular,2026-12-18T14:47:43.090201
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,19:30,2D,,regular,2026-12-18T14:47:43.090207
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,20:00,2D,,regular,2026-12-18T14:47:43.090213
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,20:30,2D,,regular,2026-12-18T14:47:43.090218
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,20:40,3D,,regular,2026-12-18T14:47:43.090223
+2026-12-18,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Mokotów,20:45,2D,dubbing,regular,2026-12-18T14:47:43.090228
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,20:50,2D,,regular,2026-12-18T14:47:43.090233
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Mokotów,21:00,2D,,regular,2026-12-18T14:47:43.090239
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,21:15,2D,,regular,2026-12-18T14:47:43.090244
+2026-12-18,,warszawa,Diuna: Część trzecia ukraiński dubbing,Warszawa - Mokotów,21:30,2D,dubbing,regular,2026-12-18T14:47:43.090250
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,21:40,ScreenX,,regular,2026-12-18T14:47:43.090256
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,22:00,2D,,regular,2026-12-18T14:47:43.090262
+2026-12-18,,warszawa,Wiklinowy mąż,Warszawa - Mokotów,22:15,2D,,regular,2026-12-18T14:47:43.090268
+2026-12-18,,warszawa,Igrzyska śmierci: Wschód słońca w dniu dożynek,Warszawa - Mokotów,22:15,2D,,regular,2026-12-18T14:47:43.090275
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,22:30,2D,,regular,2026-12-18T14:47:43.090281
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,22:50,2D,,regular,2026-12-18T14:47:43.090286
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,23:20,2D,,regular,2026-12-18T14:47:43.090292
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,23:40,2D,,regular,2026-12-18T14:47:43.090298
+2026-12-18,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Mokotów,23:45,2D,,regular,2026-12-18T14:47:43.090304
+2026-12-18,,warszawa,Buddy,Warszawa - Mokotów,23:50,2D,,regular,2026-12-18T14:47:43.090310
+2026-12-18,,warszawa,Violetta Villas,Warszawa - Mokotów,23:55,2D,original,regular,2026-12-18T14:47:43.090316
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,16:00,2D,,regular,2026-12-18T14:47:44.526300
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,16:15,2D,,regular,2026-12-18T14:47:44.526327
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,16:20,2D,,regular,2026-12-18T14:47:44.526334
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,16:50,2D,,regular,2026-12-18T14:47:44.526342
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,17:00,2D,,regular,2026-12-18T14:47:44.526348
+2026-12-18,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Promenada,17:10,2D,,regular,2026-12-18T14:47:44.526355
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,17:10,2D,,regular,2026-12-18T14:47:44.526361
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,17:15,2D,,regular,2026-12-18T14:47:44.526367
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,17:30,2D,,regular,2026-12-18T14:47:44.526374
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,17:40,2D,,regular,2026-12-18T14:47:44.526379
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,18:10,3D,,regular,2026-12-18T14:47:44.526384
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,18:45,2D,,regular,2026-12-18T14:47:44.526390
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,19:00,2D,,regular,2026-12-18T14:47:44.526395
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,19:15,2D,,regular,2026-12-18T14:47:44.526401
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,19:40,2D,,regular,2026-12-18T14:47:44.526407
+2026-12-18,,warszawa,Igrzyska śmierci: Wschód słońca w dniu dożynek,Warszawa - Promenada,19:50,2D,,regular,2026-12-18T14:47:44.526415
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,20:00,2D,,regular,2026-12-18T14:47:44.526421
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,20:10,2D,,regular,2026-12-18T14:47:44.526428
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,20:15,2D,,regular,2026-12-18T14:47:44.526434
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,20:30,2D,,regular,2026-12-18T14:47:44.526439
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,20:40,2D,,regular,2026-12-18T14:47:44.526445
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Promenada,21:00,2D,,regular,2026-12-18T14:47:44.526451
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,21:00,2D,,regular,2026-12-18T14:47:44.526457
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,21:30,2D,,regular,2026-12-18T14:47:44.526463
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,22:00,2D,,regular,2026-12-18T14:47:44.526469
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Promenada,22:20,2D,,regular,2026-12-18T14:47:44.526476
+2026-12-18,,warszawa,Dzika noc 2,Warszawa - Promenada,22:30,2D,,regular,2026-12-18T14:47:44.526482
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,15:40,2D,,regular,2026-12-18T14:47:45.866684
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,16:00,2D,,regular,2026-12-18T14:47:45.866707
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,16:30,IMAX,,regular,2026-12-18T14:47:45.866716
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,16:30,2D,,regular,2026-12-18T14:47:45.866722
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,16:40,2D,,regular,2026-12-18T14:47:45.866729
+2026-12-18,,warszawa,Hokus: Królestwo magii,Warszawa - Sadyba,16:50,2D,,regular,2026-12-18T14:47:45.866735
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,17:10,2D,,regular,2026-12-18T14:47:45.866740
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,17:20,2D,,regular,2026-12-18T14:47:45.866747
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,17:30,2D,,regular,2026-12-18T14:47:45.866752
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,17:40,2D,,regular,2026-12-18T14:47:45.866758
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,18:15,2D,,regular,2026-12-18T14:47:45.866765
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,18:30,3D,,regular,2026-12-18T14:47:45.866770
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,18:45,2D,,regular,2026-12-18T14:47:45.866776
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,19:00,2D,,regular,2026-12-18T14:47:45.866780
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,19:20,2D,,regular,2026-12-18T14:47:45.866785
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,19:40,2D,,regular,2026-12-18T14:47:45.866791
+2026-12-18,,warszawa,Wiklinowy mąż,Warszawa - Sadyba,19:40,2D,,regular,2026-12-18T14:47:45.866797
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,19:45,IMAX,,regular,2026-12-18T14:47:45.866802
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,20:20,2D,,regular,2026-12-18T14:47:45.866807
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,20:30,2D,,regular,2026-12-18T14:47:45.866812
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,20:40,2D,,regular,2026-12-18T14:47:45.866818
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,20:50,2D,,regular,2026-12-18T14:47:45.866823
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,21:00,2D,,regular,2026-12-18T14:47:45.866827
+2026-12-18,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,21:30,2D,,regular,2026-12-18T14:47:45.866833
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,21:50,3D,,regular,2026-12-18T14:47:45.866838
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,22:00,2D,,regular,2026-12-18T14:47:45.866843
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,22:10,2D,,regular,2026-12-18T14:47:45.866848
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,22:15,2D,,regular,2026-12-18T14:47:45.866852
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,22:30,2D,,regular,2026-12-18T14:47:45.866857
+2026-12-18,,warszawa,Diuna - maraton,Warszawa - Sadyba,23:00,IMAX,,regular,2026-12-18T14:47:45.866862
+2026-12-18,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,23:00,2D,,regular,2026-12-18T14:47:45.866867
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,16:00,2D,,regular,2026-12-18T14:47:47.793631
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,16:20,Dolby Atmos,,regular,2026-12-18T14:47:47.793657
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,17:00,3D,,regular,2026-12-18T14:47:47.793663
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Korona,17:15,2D,,regular,2026-12-18T14:47:47.793673
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,17:40,2D,,regular,2026-12-18T14:47:47.793679
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,17:50,2D,,regular,2026-12-18T14:47:47.793684
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,18:00,ScreenX,,regular,2026-12-18T14:47:47.793689
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Korona,18:45,2D,,regular,2026-12-18T14:47:47.793695
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,19:00,2D,,regular,2026-12-18T14:47:47.793700
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,19:15,2D,,regular,2026-12-18T14:47:47.793705
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,20:00,Dolby Atmos,,regular,2026-12-18T14:47:47.793711
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Korona,20:30,2D,,regular,2026-12-18T14:47:47.793716
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,20:45,3D,,regular,2026-12-18T14:47:47.793720
+2026-12-18,,wrocław,Diuna - maraton,Wrocław - Korona,21:00,2D,,regular,2026-12-18T14:47:47.793726
+2026-12-18,,wrocław,Diuna - maraton,Wrocław - Korona,21:10,2D,,regular,2026-12-18T14:47:47.793731
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,21:40,ScreenX,,regular,2026-12-18T14:47:47.793736
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Korona,22:00,2D,,regular,2026-12-18T14:47:47.793741
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Korona,22:20,2D,,regular,2026-12-18T14:47:47.793746
+2026-12-18,,wrocław,Buddy,Wrocław - Korona,22:30,2D,,regular,2026-12-18T14:47:47.793752
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,15:45,2D,,regular,2026-12-18T14:47:49.139684
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,15:45,2D,,regular,2026-12-18T14:47:49.139712
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:00,Dolby Atmos,,regular,2026-12-18T14:47:49.139721
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:10,2D,,regular,2026-12-18T14:47:49.139727
+2026-12-18,,wrocław,Wiklinowy mąż,Wrocław - Wroclavia,16:10,2D,,regular,2026-12-18T14:47:49.139735
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:20,2D,,regular,2026-12-18T14:47:49.139742
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,16:30,IMAX,,regular,2026-12-18T14:47:49.139748
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:40,Dolby Atmos,,regular,2026-12-18T14:47:49.139755
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,17:00,2D,,regular,2026-12-18T14:47:49.139761
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,17:20,2D,,regular,2026-12-18T14:47:49.139768
+2026-12-18,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,17:30,2D,dubbing,regular,2026-12-18T14:47:49.139775
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,17:30,2D,,regular,2026-12-18T14:47:49.139782
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,17:40,2D,,regular,2026-12-18T14:47:49.139789
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,18:00,4DX,,regular,2026-12-18T14:47:49.139795
+2026-12-18,,wrocław,Diuna: Część trzecia ukraiński dubbing,Wrocław - Wroclavia,18:05,2D,dubbing,regular,2026-12-18T14:47:49.139803
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,18:15,3D,,regular,2026-12-18T14:47:49.139808
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,18:30,2D,,regular,2026-12-18T14:47:49.139813
+2026-12-18,,wrocław,Ebenezer Scrooge. Opowieść wigilijna,Wrocław - Wroclavia,18:40,2D,,regular,2026-12-18T14:47:49.139821
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,18:45,2D,,regular,2026-12-18T14:47:49.139827
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,19:00,2D,,regular,2026-12-18T14:47:49.139833
+2026-12-18,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,19:00,2D,dubbing,regular,2026-12-18T14:47:49.139839
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:00,2D,,regular,2026-12-18T14:47:49.139845
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:20,2D,,regular,2026-12-18T14:47:49.139851
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:40,Dolby Atmos,,regular,2026-12-18T14:47:49.139858
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,19:45,IMAX,,regular,2026-12-18T14:47:49.139862
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,20:00,2D,,regular,2026-12-18T14:47:49.139868
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,20:20,Dolby Atmos,,regular,2026-12-18T14:47:49.139874
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,20:40,2D,,regular,2026-12-18T14:47:49.139887
+2026-12-18,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,20:45,2D,dubbing,regular,2026-12-18T14:47:49.139894
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,20:50,2D,,regular,2026-12-18T14:47:49.139900
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:00,2D,,regular,2026-12-18T14:47:49.139906
+2026-12-18,,wrocław,Diuna: Część trzecia ukraiński dubbing,Wrocław - Wroclavia,21:15,2D,dubbing,regular,2026-12-18T14:47:49.139913
+2026-12-18,,wrocław,Wiklinowy mąż,Wrocław - Wroclavia,21:15,2D,,regular,2026-12-18T14:47:49.139919
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:25,3D,,regular,2026-12-18T14:47:49.139925
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,21:30,Dolby Atmos,,regular,2026-12-18T14:47:49.139932
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:40,4DX,,regular,2026-12-18T14:47:49.139936
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:50,2D,,regular,2026-12-18T14:47:49.139942
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:55,2D,,regular,2026-12-18T14:47:49.139947
+2026-12-18,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,22:10,2D,,regular,2026-12-18T14:47:49.139953
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:15,2D,,regular,2026-12-18T14:47:49.139959
+2026-12-18,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,22:20,2D,dubbing,regular,2026-12-18T14:47:49.139964
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:40,2D,,regular,2026-12-18T14:47:49.139970
+2026-12-18,,wrocław,Diuna - maraton,Wrocław - Wroclavia,23:00,IMAX,,regular,2026-12-18T14:47:49.139974
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,23:00,Dolby Atmos,,regular,2026-12-18T14:47:49.139981
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,23:05,2D,,regular,2026-12-18T14:47:49.139986
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,23:30,Dolby Atmos,,regular,2026-12-18T14:47:49.139992
+2026-12-18,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,23:50,2D,,regular,2026-12-18T14:47:49.139998
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,16:00,2D,,regular,2026-12-18T14:47:50.301210
+2026-12-18,,zielona-góra,Ebenezer Scrooge. Opowieść wigilijna,Zielona Góra,16:10,2D,,regular,2026-12-18T14:47:50.301238
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,16:40,2D,,regular,2026-12-18T14:47:50.301245
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,17:00,2D,,regular,2026-12-18T14:47:50.301256
+2026-12-18,,zielona-góra,Diuna: Część trzecia,Zielona Góra,17:20,2D,,regular,2026-12-18T14:47:50.301263
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,17:40,2D,,regular,2026-12-18T14:47:50.301268
+2026-12-18,,zielona-góra,Diuna: Część trzecia,Zielona Góra,18:15,2D,,regular,2026-12-18T14:47:50.301273
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,18:30,3D,,regular,2026-12-18T14:47:50.301278
+2026-12-18,,zielona-góra,Wiklinowy mąż,Zielona Góra,18:50,2D,,regular,2026-12-18T14:47:50.301284
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,19:40,2D,,regular,2026-12-18T14:47:50.301289
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,20:10,2D,,regular,2026-12-18T14:47:50.301294
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,20:20,2D,,regular,2026-12-18T14:47:50.301299
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,20:30,2D,,regular,2026-12-18T14:47:50.301304
+2026-12-18,,zielona-góra,Diuna: Część trzecia,Zielona Góra,20:40,2D,,regular,2026-12-18T14:47:50.301309
+2026-12-18,,zielona-góra,Diuna - maraton,Zielona Góra,21:00,2D,,regular,2026-12-18T14:47:50.301315
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,21:20,2D,,regular,2026-12-18T14:47:50.301320
+2026-12-18,,zielona-góra,Diuna: Część trzecia,Zielona Góra,21:30,2D,,regular,2026-12-18T14:47:50.301326
+2026-12-18,,zielona-góra,Avengers: Doomsday,Zielona Góra,21:45,3D,,regular,2026-12-18T14:47:50.301331
