@@ -1,0 +1,223 @@
+[
+  {
+    "city": "warszawa",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:03.581923",
+    "movies": [
+      {
+        "title": "Fiord",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "16:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "thriller",
+        "duration": null
+      },
+      {
+        "title": "Natura miłości",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "19:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dramat",
+        "duration": null
+      }
+    ],
+    "cinema_count": 1,
+    "screening_count": 2
+  },
+  {
+    "city": "kraków",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:06.600384",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "wrocław",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:09.430401",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "poznań",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:11.176551",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdańsk",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:13.570618",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "łódź",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:15.518313",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "szczecin",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:18.572167",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "bydgoszcz",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:21.287502",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "lublin",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:24.183125",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "katowice",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:27.177960",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "białystok",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:29.819052",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdynia",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:33.153853",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "częstochowa",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:36.473090",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "radom",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:38.168378",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "sosnowiec",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:41.801453",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "kielce",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:44.867665",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gliwice",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:47.985450",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "zielona-góra",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:51.351975",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "rzeszów",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:54.635178",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "toruń",
+    "date": "2026-12-22",
+    "day_name": "wtorek",
+    "scraped_at": "2026-12-22T02:01:57.958703",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  }
+]
