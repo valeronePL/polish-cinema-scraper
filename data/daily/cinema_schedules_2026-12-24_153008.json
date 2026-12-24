@@ -1,0 +1,387 @@
+[
+  {
+    "city": "warszawa",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:13.522104",
+    "movies": [
+      {
+        "title": "Córki góry",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "13:30",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              },
+              {
+                "time": "19:35",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dokumentalny",
+        "duration": null
+      },
+      {
+        "title": "Dziki Koń Dziewięć",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "19:45",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "thriller",
+        "duration": null
+      },
+      {
+        "title": "Exotic",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "16:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              },
+              {
+                "time": "19:35",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dramat",
+        "duration": null
+      },
+      {
+        "title": "Fiord",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "16:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "thriller",
+        "duration": null
+      },
+      {
+        "title": "Kicia Kocia pod choinkę (dubbing)",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "13:30",
+                "ticket_url": null,
+                "format": null,
+                "language": "dubbing"
+              }
+            ]
+          }
+        ],
+        "year": "2023",
+        "genre": "animowany",
+        "duration": null
+      },
+      {
+        "title": "Najlepsza owsianka na świecie",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "14:30",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              },
+              {
+                "time": "18:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2025",
+        "genre": "dokumentalny",
+        "duration": null
+      },
+      {
+        "title": "Natura miłości",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "19:00",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dramat",
+        "duration": null
+      },
+      {
+        "title": "Niesamowite przygody skarpetek 4. Do roboty!",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "14:30",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "animowany",
+        "duration": null
+      },
+      {
+        "title": "Zobaczysz wszystko",
+        "cinemas": [
+          {
+            "cinema_name": "Kino Muranów w Warszawie",
+            "cinema_url": "https://kino.coigdzie.pl/kino/kino-muranow-w-warszawie-8359",
+            "screenings": [
+              {
+                "time": "13:15",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              },
+              {
+                "time": "16:30",
+                "ticket_url": null,
+                "format": null,
+                "language": null
+              }
+            ]
+          }
+        ],
+        "year": "2026",
+        "genre": "dokumentalny",
+        "duration": null
+      }
+    ],
+    "cinema_count": 1,
+    "screening_count": 13
+  },
+  {
+    "city": "kraków",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:17.048585",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "wrocław",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:19.614886",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "poznań",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:21.380196",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdańsk",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:24.327648",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "łódź",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:27.749041",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "szczecin",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:30.242662",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "bydgoszcz",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:32.494985",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "lublin",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:35.376976",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "katowice",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:37.205392",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "białystok",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:40.875947",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gdynia",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:44.129952",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "częstochowa",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:46.792371",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "radom",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:49.251876",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "sosnowiec",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:52.765654",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "kielce",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:56.043024",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "gliwice",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:29:59.241638",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "zielona-góra",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:30:01.677834",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "rzeszów",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:30:04.678804",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  },
+  {
+    "city": "toruń",
+    "date": "2026-12-24",
+    "day_name": "czwartek",
+    "scraped_at": "2026-12-24T15:30:08.259170",
+    "movies": [],
+    "cinema_count": 0,
+    "screening_count": 0
+  }
+]
