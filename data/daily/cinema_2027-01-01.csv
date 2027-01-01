@@ -1,0 +1,1423 @@
+date,day_name,city,movie_title,cinema_name,time,format,language,event_type,scraped_at
+2027-01-01,,podlaska,Król Królów,Biała Podlaska,13:10,2D,,regular,2027-01-01T01:18:22.841420
+2027-01-01,,podlaska,Jumanji: Wielka ucieczka,Biała Podlaska,13:20,2D,,regular,2027-01-01T01:18:22.841452
+2027-01-01,,podlaska,Piesiul,Biała Podlaska,13:30,2D,,regular,2027-01-01T01:18:22.841466
+2027-01-01,,podlaska,Angry Birds 3 Film,Biała Podlaska,13:50,2D,,regular,2027-01-01T01:18:22.841478
+2027-01-01,,podlaska,Kroniki lasu. Wildwood,Biała Podlaska,15:25,2D,,regular,2027-01-01T01:18:22.841489
+2027-01-01,,podlaska,Avengers: Doomsday,Biała Podlaska,15:40,2D,,regular,2027-01-01T01:18:22.841500
+2027-01-01,,podlaska,Natura miłości,Biała Podlaska,16:00,2D,,regular,2027-01-01T01:18:22.841513
+2027-01-01,,podlaska,Angry Birds 3 Film,Biała Podlaska,16:10,2D,,regular,2027-01-01T01:18:22.841530
+2027-01-01,,podlaska,Diuna: Część trzecia,Biała Podlaska,18:15,2D,,regular,2027-01-01T01:18:22.841545
+2027-01-01,,podlaska,Werwulf,Biała Podlaska,18:30,2D,,regular,2027-01-01T01:18:22.841556
+2027-01-01,,podlaska,Ópi,Biała Podlaska,18:50,2D,original,regular,2027-01-01T01:18:22.841566
+2027-01-01,,podlaska,Jumanji: Wielka ucieczka,Biała Podlaska,19:00,2D,,regular,2027-01-01T01:18:22.841576
+2027-01-01,,podlaska,Przez ścianę,Biała Podlaska,21:10,2D,original,regular,2027-01-01T01:18:22.841586
+2027-01-01,,podlaska,Jumanji: Wielka ucieczka,Biała Podlaska,21:15,2D,,regular,2027-01-01T01:18:22.841595
+2027-01-01,,podlaska,Debiut,Biała Podlaska,21:30,2D,,regular,2027-01-01T01:18:22.841604
+2027-01-01,,podlaska,Avengers: Doomsday,Biała Podlaska,21:45,2D,,regular,2027-01-01T01:18:22.841613
+2027-01-01,,bielsko-biała,Club Kid,Bielsko-Biała,13:00,2D,,regular,2027-01-01T01:18:24.733638
+2027-01-01,,bielsko-biała,Kroniki lasu. Wildwood,Bielsko-Biała,13:00,2D,,regular,2027-01-01T01:18:24.733665
+2027-01-01,,bielsko-biała,Król Królów,Bielsko-Biała,13:10,2D,,regular,2027-01-01T01:18:24.733681
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,13:20,2D,,regular,2027-01-01T01:18:24.733694
+2027-01-01,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,13:30,2D,,regular,2027-01-01T01:18:24.733708
+2027-01-01,,bielsko-biała,Jumanji: Wielka ucieczka,Bielsko-Biała,13:45,2D,,regular,2027-01-01T01:18:24.733720
+2027-01-01,,bielsko-biała,Angry Birds 3 Film,Bielsko-Biała,13:50,2D,,regular,2027-01-01T01:18:24.733732
+2027-01-01,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,14:00,2D,,regular,2027-01-01T01:18:24.733744
+2027-01-01,,bielsko-biała,Ebenezer Scrooge. Opowieść wigilijna,Bielsko-Biała,14:20,2D,,regular,2027-01-01T01:18:24.733756
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,14:30,2D,,regular,2027-01-01T01:18:24.733767
+2027-01-01,,bielsko-biała,Kroniki lasu. Wildwood,Bielsko-Biała,15:30,2D,,regular,2027-01-01T01:18:24.733778
+2027-01-01,,bielsko-biała,Club Kid,Bielsko-Biała,15:50,2D,,regular,2027-01-01T01:18:24.733789
+2027-01-01,,bielsko-biała,Piesiul,Bielsko-Biała,16:00,2D,,regular,2027-01-01T01:18:24.733800
+2027-01-01,,bielsko-biała,Angry Birds 3 Film,Bielsko-Biała,16:10,2D,,regular,2027-01-01T01:18:24.733811
+2027-01-01,,bielsko-biała,Jumanji: Wielka ucieczka,Bielsko-Biała,16:30,2D,,regular,2027-01-01T01:18:24.733822
+2027-01-01,,bielsko-biała,Ópi,Bielsko-Biała,16:40,2D,original,regular,2027-01-01T01:18:24.733833
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,16:40,2D,,regular,2027-01-01T01:18:24.733844
+2027-01-01,,bielsko-biała,Natura miłości,Bielsko-Biała,16:50,2D,,regular,2027-01-01T01:18:24.733856
+2027-01-01,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,17:20,2D,,regular,2027-01-01T01:18:24.733869
+2027-01-01,,bielsko-biała,Adam,Bielsko-Biała,18:00,2D,original,regular,2027-01-01T01:18:24.733880
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,18:00,2D,,regular,2027-01-01T01:18:24.733893
+2027-01-01,,bielsko-biała,Werwulf,Bielsko-Biała,18:30,2D,,regular,2027-01-01T01:18:24.733902
+2027-01-01,,bielsko-biała,Kroniki lasu. Wildwood,Bielsko-Biała,18:40,2D,,regular,2027-01-01T01:18:24.733911
+2027-01-01,,bielsko-biała,Przez ścianę,Bielsko-Biała,18:40,2D,original,regular,2027-01-01T01:18:24.733920
+2027-01-01,,bielsko-biała,Ópi,Bielsko-Biała,19:00,2D,original,regular,2027-01-01T01:18:24.733929
+2027-01-01,,bielsko-biała,Jumanji: Wielka ucieczka,Bielsko-Biała,19:15,2D,,regular,2027-01-01T01:18:24.733938
+2027-01-01,,bielsko-biała,Natura miłości,Bielsko-Biała,19:50,2D,,regular,2027-01-01T01:18:24.733946
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,20:10,2D,,regular,2027-01-01T01:18:24.733955
+2027-01-01,,bielsko-biała,Debiut,Bielsko-Biała,20:30,2D,,regular,2027-01-01T01:18:24.733964
+2027-01-01,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,20:40,2D,,regular,2027-01-01T01:18:24.733974
+2027-01-01,,bielsko-biała,Avengers: Doomsday,Bielsko-Biała,21:15,2D,,regular,2027-01-01T01:18:24.733982
+2027-01-01,,bielsko-biała,Ópi,Bielsko-Biała,21:20,2D,original,regular,2027-01-01T01:18:24.733991
+2027-01-01,,bielsko-biała,Diuna: Część trzecia,Bielsko-Biała,21:20,2D,,regular,2027-01-01T01:18:24.734000
+2027-01-01,,bielsko-biała,Przez ścianę,Bielsko-Biała,21:30,2D,original,regular,2027-01-01T01:18:24.734009
+2027-01-01,,bielsko-biała,Kroniki lasu. Wildwood,Bielsko-Biała,21:45,2D,,regular,2027-01-01T01:18:24.734017
+2027-01-01,,bielsko-biała,Jumanji: Wielka ucieczka,Bielsko-Biała,22:00,2D,,regular,2027-01-01T01:18:24.734026
+2027-01-01,,bydgoszcz,Wanda i jej banda,Bydgoszcz,13:00,2D,,regular,2027-01-01T01:18:26.291147
+2027-01-01,,bydgoszcz,Ópi,Bydgoszcz,13:00,2D,original,regular,2027-01-01T01:18:26.291172
+2027-01-01,,bydgoszcz,Asteriks i Obeliks: Królestwo Nubii,Bydgoszcz,13:00,2D,,regular,2027-01-01T01:18:26.291186
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,13:00,2D,,regular,2027-01-01T01:18:26.291197
+2027-01-01,,bydgoszcz,Piesiul,Bydgoszcz,13:10,2D,,regular,2027-01-01T01:18:26.291207
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,13:15,4DX,,regular,2027-01-01T01:18:26.291214
+2027-01-01,,bydgoszcz,Kroniki lasu. Wildwood,Bydgoszcz,13:20,2D,,regular,2027-01-01T01:18:26.291254
+2027-01-01,,bydgoszcz,Angry Birds 3 Film,Bydgoszcz,13:50,2D,,regular,2027-01-01T01:18:26.291269
+2027-01-01,,bydgoszcz,Club Kid,Bydgoszcz,13:50,2D,,regular,2027-01-01T01:18:26.291279
+2027-01-01,,bydgoszcz,Przez ścianę,Bydgoszcz,13:50,2D,original,regular,2027-01-01T01:18:26.291290
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,14:00,2D,,regular,2027-01-01T01:18:26.291299
+2027-01-01,,bydgoszcz,Ebenezer Scrooge. Opowieść wigilijna,Bydgoszcz,14:30,2D,,regular,2027-01-01T01:18:26.291308
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,14:30,2D,,regular,2027-01-01T01:18:26.291319
+2027-01-01,,bydgoszcz,Król Królów,Bydgoszcz,14:45,2D,,regular,2027-01-01T01:18:26.291330
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,15:10,2D,,regular,2027-01-01T01:18:26.291340
+2027-01-01,,bydgoszcz,Natura miłości,Bydgoszcz,15:10,2D,,regular,2027-01-01T01:18:26.291349
+2027-01-01,,bydgoszcz,Debiut,Bydgoszcz,15:20,2D,,regular,2027-01-01T01:18:26.291357
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,16:00,2D,,regular,2027-01-01T01:18:26.291367
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,16:00,4DX,,regular,2027-01-01T01:18:26.291375
+2027-01-01,,bydgoszcz,Angry Birds 3 Film,Bydgoszcz,16:10,2D,,regular,2027-01-01T01:18:26.291384
+2027-01-01,,bydgoszcz,Kroniki lasu. Wildwood,Bydgoszcz,16:20,2D,,regular,2027-01-01T01:18:26.291394
+2027-01-01,,bydgoszcz,Ópi,Bydgoszcz,16:40,2D,original,regular,2027-01-01T01:18:26.291402
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,16:45,2D,,regular,2027-01-01T01:18:26.291411
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,16:50,2D,,regular,2027-01-01T01:18:26.291421
+2027-01-01,,bydgoszcz,Club Kid,Bydgoszcz,17:10,2D,,regular,2027-01-01T01:18:26.291430
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,17:10,2D,,regular,2027-01-01T01:18:26.291440
+2027-01-01,,bydgoszcz,Natura miłości,Bydgoszcz,17:45,2D,,regular,2027-01-01T01:18:26.291448
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,17:45,2D,,regular,2027-01-01T01:18:26.291458
+2027-01-01,,bydgoszcz,Adam,Bydgoszcz,18:00,2D,original,regular,2027-01-01T01:18:26.291466
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,18:20,2D,,regular,2027-01-01T01:18:26.291476
+2027-01-01,,bydgoszcz,Werwulf,Bydgoszcz,18:30,2D,,regular,2027-01-01T01:18:26.291485
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,19:00,2D,,regular,2027-01-01T01:18:26.291494
+2027-01-01,,bydgoszcz,Przez ścianę,Bydgoszcz,19:10,2D,original,regular,2027-01-01T01:18:26.291503
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,19:15,4DX,,regular,2027-01-01T01:18:26.291510
+2027-01-01,,bydgoszcz,Kroniki lasu. Wildwood,Bydgoszcz,19:20,2D,,regular,2027-01-01T01:18:26.291519
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,19:30,2D,,regular,2027-01-01T01:18:26.291528
+2027-01-01,,bydgoszcz,Ópi,Bydgoszcz,19:50,2D,original,regular,2027-01-01T01:18:26.291536
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,20:10,2D,,regular,2027-01-01T01:18:26.291546
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,20:30,2D,,regular,2027-01-01T01:18:26.291555
+2027-01-01,,bydgoszcz,Natura miłości,Bydgoszcz,20:30,2D,,regular,2027-01-01T01:18:26.291564
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,20:45,2D,,regular,2027-01-01T01:18:26.291572
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,21:00,2D,,regular,2027-01-01T01:18:26.291583
+2027-01-01,,bydgoszcz,Diuna: Część trzecia,Bydgoszcz,21:20,2D,,regular,2027-01-01T01:18:26.291592
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,21:30,2D,,regular,2027-01-01T01:18:26.291602
+2027-01-01,,bydgoszcz,Przez ścianę,Bydgoszcz,21:50,2D,original,regular,2027-01-01T01:18:26.291610
+2027-01-01,,bydgoszcz,Ópi,Bydgoszcz,22:10,2D,original,regular,2027-01-01T01:18:26.291618
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,22:15,2D,,regular,2027-01-01T01:18:26.291627
+2027-01-01,,bydgoszcz,Jumanji: Wielka ucieczka,Bydgoszcz,22:20,2D,,regular,2027-01-01T01:18:26.291635
+2027-01-01,,bydgoszcz,Kroniki lasu. Wildwood,Bydgoszcz,22:20,2D,,regular,2027-01-01T01:18:26.291644
+2027-01-01,,bydgoszcz,Avengers: Doomsday,Bydgoszcz,22:30,4DX,,regular,2027-01-01T01:18:26.291651
+2027-01-01,,bytom,Kroniki lasu. Wildwood,Bytom,13:00,2D,,regular,2027-01-01T01:18:27.580204
+2027-01-01,,bytom,Ebenezer Scrooge. Opowieść wigilijna,Bytom,13:00,2D,,regular,2027-01-01T01:18:27.580268
+2027-01-01,,bytom,Piesiul,Bytom,13:10,2D,,regular,2027-01-01T01:18:27.580282
+2027-01-01,,bytom,Avengers: Doomsday,Bytom,13:20,2D,,regular,2027-01-01T01:18:27.580293
+2027-01-01,,bytom,Wanda i jej banda,Bytom,13:20,2D,,regular,2027-01-01T01:18:27.580302
+2027-01-01,,bytom,Jumanji: Wielka ucieczka,Bytom,13:30,2D,,regular,2027-01-01T01:18:27.580312
+2027-01-01,,bytom,Diuna: Część trzecia,Bytom,13:40,2D,,regular,2027-01-01T01:18:27.580323
+2027-01-01,,bytom,Angry Birds 3 Film,Bytom,13:50,2D,,regular,2027-01-01T01:18:27.580334
+2027-01-01,,bytom,Asteriks i Obeliks: Królestwo Nubii,Bytom,15:00,2D,,regular,2027-01-01T01:18:27.580344
+2027-01-01,,bytom,Ebenezer Scrooge. Opowieść wigilijna,Bytom,15:20,2D,,regular,2027-01-01T01:18:27.580354
+2027-01-01,,bytom,Król Królów,Bytom,15:40,2D,,regular,2027-01-01T01:18:27.580363
+2027-01-01,,bytom,Kroniki lasu. Wildwood,Bytom,16:00,2D,,regular,2027-01-01T01:18:27.580372
+2027-01-01,,bytom,Angry Birds 3 Film,Bytom,16:10,2D,,regular,2027-01-01T01:18:27.580382
+2027-01-01,,bytom,Jumanji: Wielka ucieczka,Bytom,16:20,2D,,regular,2027-01-01T01:18:27.580390
+2027-01-01,,bytom,Avengers: Doomsday,Bytom,16:40,2D,,regular,2027-01-01T01:18:27.580400
+2027-01-01,,bytom,Diuna: Część trzecia,Bytom,17:00,2D,,regular,2027-01-01T01:18:27.580410
+2027-01-01,,bytom,Ópi,Bytom,17:10,2D,original,regular,2027-01-01T01:18:27.580419
+2027-01-01,,bytom,Adam,Bytom,18:00,2D,original,regular,2027-01-01T01:18:27.580428
+2027-01-01,,bytom,Przez ścianę,Bytom,18:00,2D,original,regular,2027-01-01T01:18:27.580438
+2027-01-01,,bytom,Werwulf,Bytom,18:30,2D,,regular,2027-01-01T01:18:27.580446
+2027-01-01,,bytom,Kroniki lasu. Wildwood,Bytom,19:00,2D,,regular,2027-01-01T01:18:27.580456
+2027-01-01,,bytom,Jumanji: Wielka ucieczka,Bytom,19:10,2D,,regular,2027-01-01T01:18:27.580465
+2027-01-01,,bytom,Ópi,Bytom,19:30,2D,original,regular,2027-01-01T01:18:27.580473
+2027-01-01,,bytom,Avengers: Doomsday,Bytom,20:00,2D,,regular,2027-01-01T01:18:27.580482
+2027-01-01,,bytom,Diuna: Część trzecia,Bytom,20:20,2D,,regular,2027-01-01T01:18:27.580492
+2027-01-01,,bytom,Natura miłości,Bytom,20:40,2D,,regular,2027-01-01T01:18:27.580502
+2027-01-01,,bytom,Przez ścianę,Bytom,20:50,2D,original,regular,2027-01-01T01:18:27.580511
+2027-01-01,,bytom,Debiut,Bytom,21:10,2D,,regular,2027-01-01T01:18:27.580520
+2027-01-01,,bytom,Ópi,Bytom,21:50,2D,original,regular,2027-01-01T01:18:27.580528
+2027-01-01,,bytom,Buddy,Bytom,22:00,2D,,regular,2027-01-01T01:18:27.580537
+2027-01-01,,bytom,Jumanji: Wielka ucieczka,Bytom,22:00,2D,,regular,2027-01-01T01:18:27.580546
+2027-01-01,,cieszyn,Wanda i jej banda,Cieszyn,13:30,2D,,regular,2027-01-01T01:18:29.517620
+2027-01-01,,cieszyn,Angry Birds 3 Film,Cieszyn,13:50,2D,,regular,2027-01-01T01:18:29.517648
+2027-01-01,,cieszyn,Diuna: Część trzecia,Cieszyn,13:50,2D,,regular,2027-01-01T01:18:29.517665
+2027-01-01,,cieszyn,Jumanji: Wielka ucieczka,Cieszyn,14:40,2D,,regular,2027-01-01T01:18:29.517678
+2027-01-01,,cieszyn,Avengers: Doomsday,Cieszyn,15:00,2D,,regular,2027-01-01T01:18:29.517691
+2027-01-01,,cieszyn,Angry Birds 3 Film,Cieszyn,16:10,2D,,regular,2027-01-01T01:18:29.517704
+2027-01-01,,cieszyn,Natura miłości,Cieszyn,17:00,2D,,regular,2027-01-01T01:18:29.517716
+2027-01-01,,cieszyn,Kroniki lasu. Wildwood,Cieszyn,17:20,2D,,regular,2027-01-01T01:18:29.517729
+2027-01-01,,cieszyn,Adam,Cieszyn,18:10,2D,original,regular,2027-01-01T01:18:29.517741
+2027-01-01,,cieszyn,Werwulf,Cieszyn,18:30,2D,,regular,2027-01-01T01:18:29.517752
+2027-01-01,,cieszyn,Diuna: Część trzecia,Cieszyn,20:00,2D,,regular,2027-01-01T01:18:29.517766
+2027-01-01,,cieszyn,Przez ścianę,Cieszyn,20:30,2D,original,regular,2027-01-01T01:18:29.517778
+2027-01-01,,cieszyn,Avengers: Doomsday,Cieszyn,20:40,2D,,regular,2027-01-01T01:18:29.517790
+2027-01-01,,cieszyn,Ópi,Cieszyn,21:15,2D,original,regular,2027-01-01T01:18:29.517802
+2027-01-01,,częstochowa,Król Królów,Częstochowa - Galeria Jurajska,13:00,2D,,regular,2027-01-01T01:18:31.094824
+2027-01-01,,częstochowa,Asteriks i Obeliks: Królestwo Nubii,Częstochowa - Galeria Jurajska,13:10,2D,,regular,2027-01-01T01:18:31.094852
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,13:15,2D,,regular,2027-01-01T01:18:31.094869
+2027-01-01,,częstochowa,Angry Birds 3 Film,Częstochowa - Galeria Jurajska,13:20,2D,,regular,2027-01-01T01:18:31.094880
+2027-01-01,,częstochowa,Kroniki lasu. Wildwood,Częstochowa - Galeria Jurajska,13:20,2D,,regular,2027-01-01T01:18:31.094890
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Galeria Jurajska,13:30,2D,,regular,2027-01-01T01:18:31.094900
+2027-01-01,,częstochowa,Piesiul,Częstochowa - Galeria Jurajska,13:40,2D,,regular,2027-01-01T01:18:31.094910
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,15:00,3D,,regular,2027-01-01T01:18:31.094918
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,15:20,2D,,regular,2027-01-01T01:18:31.094930
+2027-01-01,,częstochowa,Ópi,Częstochowa - Galeria Jurajska,15:20,2D,original,regular,2027-01-01T01:18:31.094940
+2027-01-01,,częstochowa,Angry Birds 3 Film,Częstochowa - Galeria Jurajska,15:40,2D,,regular,2027-01-01T01:18:31.094950
+2027-01-01,,częstochowa,Przez ścianę,Częstochowa - Galeria Jurajska,15:45,2D,original,regular,2027-01-01T01:18:31.094959
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Galeria Jurajska,16:15,2D,,regular,2027-01-01T01:18:31.094968
+2027-01-01,,częstochowa,Kroniki lasu. Wildwood,Częstochowa - Galeria Jurajska,16:20,2D,,regular,2027-01-01T01:18:31.094977
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,16:30,2D,,regular,2027-01-01T01:18:31.094986
+2027-01-01,,częstochowa,Ópi,Częstochowa - Galeria Jurajska,17:40,2D,original,regular,2027-01-01T01:18:31.094995
+2027-01-01,,częstochowa,Werwulf,Częstochowa - Galeria Jurajska,18:00,2D,,regular,2027-01-01T01:18:31.095004
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,18:15,2D,,regular,2027-01-01T01:18:31.095013
+2027-01-01,,częstochowa,Adam,Częstochowa - Galeria Jurajska,18:30,2D,original,regular,2027-01-01T01:18:31.095022
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,18:30,2D,,regular,2027-01-01T01:18:31.095033
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Galeria Jurajska,19:00,2D,,regular,2027-01-01T01:18:31.095042
+2027-01-01,,częstochowa,Club Kid,Częstochowa - Galeria Jurajska,19:20,2D,,regular,2027-01-01T01:18:31.095051
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,19:45,2D,,regular,2027-01-01T01:18:31.095060
+2027-01-01,,częstochowa,Natura miłości,Częstochowa - Galeria Jurajska,20:00,2D,,regular,2027-01-01T01:18:31.095070
+2027-01-01,,częstochowa,Przez ścianę,Częstochowa - Galeria Jurajska,20:40,2D,original,regular,2027-01-01T01:18:31.095079
+2027-01-01,,częstochowa,Ópi,Częstochowa - Galeria Jurajska,21:00,2D,original,regular,2027-01-01T01:18:31.095087
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Galeria Jurajska,21:30,2D,,regular,2027-01-01T01:18:31.095097
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Galeria Jurajska,21:40,2D,,regular,2027-01-01T01:18:31.095108
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Galeria Jurajska,21:45,2D,,regular,2027-01-01T01:18:31.095117
+2027-01-01,,częstochowa,Debiut,Częstochowa - Galeria Jurajska,22:00,2D,,regular,2027-01-01T01:18:31.095126
+2027-01-01,,częstochowa,Kroniki lasu. Wildwood,Częstochowa - Wolność,13:00,2D,,regular,2027-01-01T01:18:33.184740
+2027-01-01,,częstochowa,Ebenezer Scrooge. Opowieść wigilijna,Częstochowa - Wolność,13:00,2D,,regular,2027-01-01T01:18:33.184769
+2027-01-01,,częstochowa,Piesiul,Częstochowa - Wolność,13:10,2D,,regular,2027-01-01T01:18:33.184784
+2027-01-01,,częstochowa,Wanda i jej banda,Częstochowa - Wolność,13:10,2D,,regular,2027-01-01T01:18:33.184796
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,13:20,2D,,regular,2027-01-01T01:18:33.184808
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Wolność,13:40,2D,,regular,2027-01-01T01:18:33.184820
+2027-01-01,,częstochowa,Angry Birds 3 Film,Częstochowa - Wolność,13:50,2D,,regular,2027-01-01T01:18:33.184833
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,14:20,2D,,regular,2027-01-01T01:18:33.184846
+2027-01-01,,częstochowa,Król Królów,Częstochowa - Wolność,14:40,2D,,regular,2027-01-01T01:18:33.184858
+2027-01-01,,częstochowa,Ebenezer Scrooge. Opowieść wigilijna,Częstochowa - Wolność,15:20,2D,,regular,2027-01-01T01:18:33.184869
+2027-01-01,,częstochowa,Asteriks i Obeliks: Królestwo Nubii,Częstochowa - Wolność,15:40,2D,,regular,2027-01-01T01:18:33.184881
+2027-01-01,,częstochowa,Kroniki lasu. Wildwood,Częstochowa - Wolność,16:00,2D,,regular,2027-01-01T01:18:33.184893
+2027-01-01,,częstochowa,Angry Birds 3 Film,Częstochowa - Wolność,16:10,2D,,regular,2027-01-01T01:18:33.184904
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Wolność,16:30,2D,,regular,2027-01-01T01:18:33.184914
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,16:40,2D,,regular,2027-01-01T01:18:33.184925
+2027-01-01,,częstochowa,Ópi,Częstochowa - Wolność,17:10,2D,original,regular,2027-01-01T01:18:33.184937
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,17:40,2D,,regular,2027-01-01T01:18:33.184949
+2027-01-01,,częstochowa,Adam,Częstochowa - Wolność,18:00,2D,original,regular,2027-01-01T01:18:33.184960
+2027-01-01,,częstochowa,Przez ścianę,Częstochowa - Wolność,18:00,2D,original,regular,2027-01-01T01:18:33.184972
+2027-01-01,,częstochowa,Werwulf,Częstochowa - Wolność,18:30,2D,,regular,2027-01-01T01:18:33.184983
+2027-01-01,,częstochowa,Kroniki lasu. Wildwood,Częstochowa - Wolność,19:00,2D,,regular,2027-01-01T01:18:33.184994
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Wolność,19:15,2D,,regular,2027-01-01T01:18:33.185005
+2027-01-01,,częstochowa,Ópi,Częstochowa - Wolność,19:30,2D,original,regular,2027-01-01T01:18:33.185015
+2027-01-01,,częstochowa,Avengers: Doomsday,Częstochowa - Wolność,20:00,2D,,regular,2027-01-01T01:18:33.185027
+2027-01-01,,częstochowa,Natura miłości,Częstochowa - Wolność,20:30,2D,,regular,2027-01-01T01:18:33.185038
+2027-01-01,,częstochowa,Przez ścianę,Częstochowa - Wolność,20:50,2D,original,regular,2027-01-01T01:18:33.185048
+2027-01-01,,częstochowa,Diuna: Część trzecia,Częstochowa - Wolność,21:00,2D,,regular,2027-01-01T01:18:33.185060
+2027-01-01,,częstochowa,Debiut,Częstochowa - Wolność,21:20,2D,,regular,2027-01-01T01:18:33.185071
+2027-01-01,,częstochowa,Ópi,Częstochowa - Wolność,21:50,2D,original,regular,2027-01-01T01:18:33.185086
+2027-01-01,,częstochowa,Jumanji: Wielka ucieczka,Częstochowa - Wolność,22:00,2D,,regular,2027-01-01T01:18:33.185097
+2027-01-01,,częstochowa,Poznaj swojego teścia,Częstochowa - Wolność,22:00,2D,,regular,2027-01-01T01:18:33.185108
+2027-01-01,,elbląg,Jumanji: Wielka ucieczka,Elbląg,13:00,2D,,regular,2027-01-01T01:18:34.584362
+2027-01-01,,elbląg,Wanda i jej banda,Elbląg,13:00,2D,,regular,2027-01-01T01:18:34.584390
+2027-01-01,,elbląg,Diuna: Część trzecia,Elbląg,13:30,2D,,regular,2027-01-01T01:18:34.584407
+2027-01-01,,elbląg,Angry Birds 3 Film,Elbląg,13:50,2D,,regular,2027-01-01T01:18:34.584421
+2027-01-01,,elbląg,Król Królów,Elbląg,13:50,2D,,regular,2027-01-01T01:18:34.584433
+2027-01-01,,elbląg,Avengers: Doomsday,Elbląg,14:15,2D,,regular,2027-01-01T01:18:34.584444
+2027-01-01,,elbląg,Kroniki lasu. Wildwood,Elbląg,14:30,2D,,regular,2027-01-01T01:18:34.584455
+2027-01-01,,elbląg,Jumanji: Wielka ucieczka,Elbląg,15:40,2D,,regular,2027-01-01T01:18:34.584467
+2027-01-01,,elbląg,Angry Birds 3 Film,Elbląg,16:10,2D,,regular,2027-01-01T01:18:34.584477
+2027-01-01,,elbląg,Natura miłości,Elbląg,16:10,2D,,regular,2027-01-01T01:18:34.584489
+2027-01-01,,elbląg,Diuna: Część trzecia,Elbląg,16:45,2D,,regular,2027-01-01T01:18:34.584502
+2027-01-01,,elbląg,Avengers: Doomsday,Elbląg,17:30,2D,,regular,2027-01-01T01:18:34.584513
+2027-01-01,,elbląg,Przez ścianę,Elbląg,17:30,2D,original,regular,2027-01-01T01:18:34.584524
+2027-01-01,,elbląg,Jumanji: Wielka ucieczka,Elbląg,18:20,2D,,regular,2027-01-01T01:18:34.584535
+2027-01-01,,elbląg,Werwulf,Elbląg,18:30,2D,,regular,2027-01-01T01:18:34.584546
+2027-01-01,,elbląg,Ópi,Elbląg,19:10,2D,original,regular,2027-01-01T01:18:34.584557
+2027-01-01,,elbląg,Diuna: Część trzecia,Elbląg,20:00,2D,,regular,2027-01-01T01:18:34.584569
+2027-01-01,,elbląg,Kroniki lasu. Wildwood,Elbląg,20:10,2D,,regular,2027-01-01T01:18:34.584580
+2027-01-01,,elbląg,Avengers: Doomsday,Elbląg,20:50,2D,,regular,2027-01-01T01:18:34.584592
+2027-01-01,,elbląg,Jumanji: Wielka ucieczka,Elbląg,21:10,2D,,regular,2027-01-01T01:18:34.584602
+2027-01-01,,elbląg,Debiut,Elbląg,21:20,2D,,regular,2027-01-01T01:18:34.584613
+2027-01-01,,elbląg,Ópi,Elbląg,21:30,2D,original,regular,2027-01-01T01:18:34.584623
+2027-01-01,,gliwice,Król Królów,Gliwice,13:00,2D,,regular,2027-01-01T01:18:35.784976
+2027-01-01,,gliwice,Debiut,Gliwice,13:00,2D,,regular,2027-01-01T01:18:35.784999
+2027-01-01,,gliwice,Wanda i jej banda,Gliwice,13:00,2D,,regular,2027-01-01T01:18:35.785010
+2027-01-01,,gliwice,Kroniki lasu. Wildwood,Gliwice,13:00,2D,,regular,2027-01-01T01:18:35.785021
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,13:05,2D,,regular,2027-01-01T01:18:35.785031
+2027-01-01,,gliwice,Piesiul,Gliwice,13:10,2D,,regular,2027-01-01T01:18:35.785041
+2027-01-01,,gliwice,Chmurka i Burza,Gliwice,13:15,2D,,regular,2027-01-01T01:18:35.785049
+2027-01-01,,gliwice,Ópi,Gliwice,13:20,2D,original,regular,2027-01-01T01:18:35.785059
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,13:30,2D,,regular,2027-01-01T01:18:35.785069
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,13:45,2D,,regular,2027-01-01T01:18:35.785078
+2027-01-01,,gliwice,Angry Birds 3 Film,Gliwice,13:50,2D,,regular,2027-01-01T01:18:35.785087
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,14:00,2D,,regular,2027-01-01T01:18:35.785099
+2027-01-01,,gliwice,Przez ścianę,Gliwice,14:15,2D,original,regular,2027-01-01T01:18:35.785108
+2027-01-01,,gliwice,Natura miłości,Gliwice,14:30,2D,,regular,2027-01-01T01:18:35.785117
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,14:45,2D,,regular,2027-01-01T01:18:35.785126
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,15:20,2D,,regular,2027-01-01T01:18:35.785138
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,15:20,2D,,regular,2027-01-01T01:18:35.785147
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,15:40,2D,,regular,2027-01-01T01:18:35.785166
+2027-01-01,,gliwice,Kroniki lasu. Wildwood,Gliwice,16:00,2D,,regular,2027-01-01T01:18:35.785175
+2027-01-01,,gliwice,Angry Birds 3 Film,Gliwice,16:10,2D,,regular,2027-01-01T01:18:35.785184
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,16:10,2D,,regular,2027-01-01T01:18:35.785193
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,16:30,2D,,regular,2027-01-01T01:18:35.785202
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,16:50,2D,,regular,2027-01-01T01:18:35.785210
+2027-01-01,,gliwice,Ópi,Gliwice,17:00,2D,original,regular,2027-01-01T01:18:35.785244
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,17:15,2D,,regular,2027-01-01T01:18:35.785262
+2027-01-01,,gliwice,Przez ścianę,Gliwice,17:30,2D,original,regular,2027-01-01T01:18:35.785272
+2027-01-01,,gliwice,Adam,Gliwice,18:00,2D,original,regular,2027-01-01T01:18:35.785281
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,18:00,2D,,regular,2027-01-01T01:18:35.785290
+2027-01-01,,gliwice,Werwulf,Gliwice,18:30,2D,,regular,2027-01-01T01:18:35.785299
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,18:30,2D,,regular,2027-01-01T01:18:35.785310
+2027-01-01,,gliwice,Kroniki lasu. Wildwood,Gliwice,19:00,2D,,regular,2027-01-01T01:18:35.785328
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,19:00,2D,,regular,2027-01-01T01:18:35.785337
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,19:15,2D,,regular,2027-01-01T01:18:35.785346
+2027-01-01,,gliwice,Ópi,Gliwice,19:20,2D,original,regular,2027-01-01T01:18:35.785354
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,19:20,2D,,regular,2027-01-01T01:18:35.785363
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,20:15,2D,,regular,2027-01-01T01:18:35.785372
+2027-01-01,,gliwice,Natura miłości,Gliwice,20:20,2D,,regular,2027-01-01T01:18:35.785380
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,20:30,2D,,regular,2027-01-01T01:18:35.785390
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,20:40,2D,,regular,2027-01-01T01:18:35.785398
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,21:15,2D,,regular,2027-01-01T01:18:35.785407
+2027-01-01,,gliwice,Przez ścianę,Gliwice,21:20,2D,original,regular,2027-01-01T01:18:35.785415
+2027-01-01,,gliwice,Ópi,Gliwice,21:40,2D,original,regular,2027-01-01T01:18:35.785423
+2027-01-01,,gliwice,Diuna: Część trzecia,Gliwice,21:45,2D,,regular,2027-01-01T01:18:35.785433
+2027-01-01,,gliwice,Jumanji: Wielka ucieczka,Gliwice,22:00,2D,,regular,2027-01-01T01:18:35.785450
+2027-01-01,,gliwice,Kroniki lasu. Wildwood,Gliwice,22:00,2D,,regular,2027-01-01T01:18:35.785459
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,22:15,2D,,regular,2027-01-01T01:18:35.785468
+2027-01-01,,gliwice,Avengers: Doomsday,Gliwice,22:30,2D,,regular,2027-01-01T01:18:35.785476
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,13:00,2D,,regular,2027-01-01T01:18:37.280665
+2027-01-01,,katowice,Natura miłości,Katowice - Punkt 44,13:00,2D,,regular,2027-01-01T01:18:37.280690
+2027-01-01,,katowice,Hokus: Królestwo magii,Katowice - Punkt 44,13:00,2D,,regular,2027-01-01T01:18:37.280702
+2027-01-01,,katowice,Wiklinowy mąż,Katowice - Punkt 44,13:00,2D,,regular,2027-01-01T01:18:37.280713
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Punkt 44,13:10,2D,,regular,2027-01-01T01:18:37.280723
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,13:15,IMAX,,regular,2027-01-01T01:18:37.280731
+2027-01-01,,katowice,Wanda i jej banda,Katowice - Punkt 44,13:20,2D,,regular,2027-01-01T01:18:37.280741
+2027-01-01,,katowice,Chmurka i Burza,Katowice - Punkt 44,13:40,2D,,regular,2027-01-01T01:18:37.280749
+2027-01-01,,katowice,Przez ścianę,Katowice - Punkt 44,13:40,2D,original,regular,2027-01-01T01:18:37.280759
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Punkt 44,13:45,2D,,regular,2027-01-01T01:18:37.280769
+2027-01-01,,katowice,Angry Birds 3 Film,Katowice - Punkt 44,13:50,2D,,regular,2027-01-01T01:18:37.280779
+2027-01-01,,katowice,Natura miłości,Katowice - Punkt 44,14:00,2D,,regular,2027-01-01T01:18:37.280788
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,14:10,2D,,regular,2027-01-01T01:18:37.280798
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,14:30,2D,,regular,2027-01-01T01:18:37.280808
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,14:50,2D,,regular,2027-01-01T01:18:37.280818
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,15:10,3D,,regular,2027-01-01T01:18:37.280827
+2027-01-01,,katowice,Ópi,Katowice - Punkt 44,15:20,2D,original,regular,2027-01-01T01:18:37.280836
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Punkt 44,15:30,2D,,regular,2027-01-01T01:18:37.280845
+2027-01-01,,katowice,Piesiul,Katowice - Punkt 44,15:50,2D,,regular,2027-01-01T01:18:37.280855
+2027-01-01,,katowice,Angry Birds 3 Film,Katowice - Punkt 44,16:10,2D,,regular,2027-01-01T01:18:37.280864
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Punkt 44,16:10,2D,,regular,2027-01-01T01:18:37.280873
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,16:20,2D,,regular,2027-01-01T01:18:37.280882
+2027-01-01,,katowice,Przez ścianę,Katowice - Punkt 44,16:20,2D,original,regular,2027-01-01T01:18:37.280891
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Punkt 44,16:30,2D,,regular,2027-01-01T01:18:37.280900
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,16:30,IMAX,,regular,2027-01-01T01:18:37.280907
+2027-01-01,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Punkt 44,17:00,2D,,regular,2027-01-01T01:18:37.280917
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,17:30,2D,,regular,2027-01-01T01:18:37.280927
+2027-01-01,,katowice,Ópi,Katowice - Punkt 44,17:40,2D,original,regular,2027-01-01T01:18:37.280935
+2027-01-01,,katowice,Asteriks i Obeliks: Królestwo Nubii,Katowice - Punkt 44,17:50,2D,,regular,2027-01-01T01:18:37.280945
+2027-01-01,,katowice,Adam,Katowice - Punkt 44,18:00,2D,original,regular,2027-01-01T01:18:37.280955
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,18:10,2D,,regular,2027-01-01T01:18:37.280965
+2027-01-01,,katowice,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Katowice - Punkt 44,18:10,2D,original,regular,2027-01-01T01:18:37.280975
+2027-01-01,,katowice,Werwulf,Katowice - Punkt 44,18:30,2D,,regular,2027-01-01T01:18:37.280983
+2027-01-01,,katowice,Club Kid,Katowice - Punkt 44,18:30,2D,,regular,2027-01-01T01:18:37.280993
+2027-01-01,,katowice,Przez ścianę,Katowice - Punkt 44,19:00,2D,original,regular,2027-01-01T01:18:37.281001
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Punkt 44,19:10,2D,,regular,2027-01-01T01:18:37.281010
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Punkt 44,19:15,2D,,regular,2027-01-01T01:18:37.281019
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,19:40,2D,,regular,2027-01-01T01:18:37.281028
+2027-01-01,,katowice,Natura miłości,Katowice - Punkt 44,19:40,2D,,regular,2027-01-01T01:18:37.281037
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,19:45,IMAX,,regular,2027-01-01T01:18:37.281044
+2027-01-01,,katowice,Ópi,Katowice - Punkt 44,20:00,2D,original,regular,2027-01-01T01:18:37.281053
+2027-01-01,,katowice,Igrzyska śmierci: Wschód słońca w dniu dożynek,Katowice - Punkt 44,20:10,2D,,regular,2027-01-01T01:18:37.281063
+2027-01-01,,katowice,Debiut,Katowice - Punkt 44,20:30,2D,,regular,2027-01-01T01:18:37.281071
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,20:40,2D,,regular,2027-01-01T01:18:37.281081
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,20:50,2D,,regular,2027-01-01T01:18:37.281091
+2027-01-01,,katowice,Club Kid,Katowice - Punkt 44,21:15,2D,,regular,2027-01-01T01:18:37.281100
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Punkt 44,21:20,2D,,regular,2027-01-01T01:18:37.281109
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,21:30,2D,,regular,2027-01-01T01:18:37.281118
+2027-01-01,,katowice,Przez ścianę,Katowice - Punkt 44,21:40,2D,original,regular,2027-01-01T01:18:37.281127
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Punkt 44,22:00,2D,,regular,2027-01-01T01:18:37.281136
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Punkt 44,22:10,2D,,regular,2027-01-01T01:18:37.281144
+2027-01-01,,katowice,Ópi,Katowice - Punkt 44,22:20,2D,original,regular,2027-01-01T01:18:37.281153
+2027-01-01,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Punkt 44,22:40,2D,,regular,2027-01-01T01:18:37.281162
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Punkt 44,23:00,IMAX,,regular,2027-01-01T01:18:37.281168
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Silesia,13:00,2D,,regular,2027-01-01T01:18:39.151998
+2027-01-01,,katowice,Chmurka i Burza,Katowice - Silesia,13:00,2D,,regular,2027-01-01T01:18:39.152020
+2027-01-01,,katowice,Hokus: Królestwo magii,Katowice - Silesia,13:00,2D,,regular,2027-01-01T01:18:39.152033
+2027-01-01,,katowice,Angry Birds 3 Film,Katowice - Silesia,13:20,2D,,regular,2027-01-01T01:18:39.152044
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,13:20,2D,,regular,2027-01-01T01:18:39.152056
+2027-01-01,,katowice,Piesiul,Katowice - Silesia,13:20,2D,,regular,2027-01-01T01:18:39.152067
+2027-01-01,,katowice,Król Królów,Katowice - Silesia,13:20,2D,,regular,2027-01-01T01:18:39.152077
+2027-01-01,,katowice,Debiut,Katowice - Silesia,13:30,2D,,regular,2027-01-01T01:18:39.152096
+2027-01-01,,katowice,Wanda i jej banda,Katowice - Silesia,13:30,2D,,regular,2027-01-01T01:18:39.152105
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Silesia,13:40,2D,,regular,2027-01-01T01:18:39.152116
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,14:00,2D,,regular,2027-01-01T01:18:39.152127
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Silesia,14:15,2D,,regular,2027-01-01T01:18:39.152136
+2027-01-01,,katowice,Ópi,Katowice - Silesia,14:30,2D,original,regular,2027-01-01T01:18:39.152146
+2027-01-01,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Silesia,15:00,2D,,regular,2027-01-01T01:18:39.152157
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,15:30,2D,,regular,2027-01-01T01:18:39.152168
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,15:30,2D,,regular,2027-01-01T01:18:39.152178
+2027-01-01,,katowice,Angry Birds 3 Film,Katowice - Silesia,15:40,2D,,regular,2027-01-01T01:18:39.152188
+2027-01-01,,katowice,Przez ścianę,Katowice - Silesia,15:40,2D,original,regular,2027-01-01T01:18:39.152198
+2027-01-01,,katowice,Natura miłości,Katowice - Silesia,16:00,2D,,regular,2027-01-01T01:18:39.152208
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Silesia,16:00,2D,,regular,2027-01-01T01:18:39.152217
+2027-01-01,,katowice,Piesiul,Katowice - Silesia,16:20,2D,,regular,2027-01-01T01:18:39.152261
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,16:30,2D,,regular,2027-01-01T01:18:39.152272
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,16:40,2D,,regular,2027-01-01T01:18:39.152283
+2027-01-01,,katowice,Ópi,Katowice - Silesia,16:45,2D,original,regular,2027-01-01T01:18:39.152292
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Silesia,17:00,2D,,regular,2027-01-01T01:18:39.152301
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,17:15,2D,,regular,2027-01-01T01:18:39.152312
+2027-01-01,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Silesia,17:40,2D,,regular,2027-01-01T01:18:39.152322
+2027-01-01,,katowice,Werwulf,Katowice - Silesia,18:00,2D,,regular,2027-01-01T01:18:39.152331
+2027-01-01,,katowice,Przez ścianę,Katowice - Silesia,18:20,2D,original,regular,2027-01-01T01:18:39.152340
+2027-01-01,,katowice,Adam,Katowice - Silesia,18:30,2D,original,regular,2027-01-01T01:18:39.152349
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,18:40,2D,,regular,2027-01-01T01:18:39.152359
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,18:45,2D,,regular,2027-01-01T01:18:39.152370
+2027-01-01,,katowice,Natura miłości,Katowice - Silesia,19:00,2D,,regular,2027-01-01T01:18:39.152379
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Silesia,19:00,2D,,regular,2027-01-01T01:18:39.152389
+2027-01-01,,katowice,Ópi,Katowice - Silesia,19:00,2D,original,regular,2027-01-01T01:18:39.152398
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Silesia,19:45,2D,,regular,2027-01-01T01:18:39.152407
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,19:50,2D,,regular,2027-01-01T01:18:39.152416
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,20:00,2D,,regular,2027-01-01T01:18:39.152427
+2027-01-01,,katowice,Ebenezer Scrooge. Opowieść wigilijna,Katowice - Silesia,20:20,2D,,regular,2027-01-01T01:18:39.152436
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,20:30,2D,,regular,2027-01-01T01:18:39.152446
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,20:40,2D,,regular,2027-01-01T01:18:39.152455
+2027-01-01,,katowice,Przez ścianę,Katowice - Silesia,21:00,2D,original,regular,2027-01-01T01:18:39.152464
+2027-01-01,,katowice,Buddy,Katowice - Silesia,21:10,2D,,regular,2027-01-01T01:18:39.152473
+2027-01-01,,katowice,Ópi,Katowice - Silesia,21:20,2D,original,regular,2027-01-01T01:18:39.152482
+2027-01-01,,katowice,Kroniki lasu. Wildwood,Katowice - Silesia,22:00,2D,,regular,2027-01-01T01:18:39.152491
+2027-01-01,,katowice,Diuna: Część trzecia,Katowice - Silesia,22:00,2D,,regular,2027-01-01T01:18:39.152502
+2027-01-01,,katowice,Avengers: Doomsday,Katowice - Silesia,22:00,2D,,regular,2027-01-01T01:18:39.152520
+2027-01-01,,katowice,Jumanji: Wielka ucieczka,Katowice - Silesia,22:30,2D,,regular,2027-01-01T01:18:39.152530
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,13:00,4DX,,regular,2027-01-01T01:18:41.098952
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,13:00,2D,,regular,2027-01-01T01:18:41.098976
+2027-01-01,,kraków,Ópi,Kraków - Bonarka,13:00,2D,original,regular,2027-01-01T01:18:41.098989
+2027-01-01,,kraków,Hokus: Królestwo magii,Kraków - Bonarka,13:00,2D,original,regular,2027-01-01T01:18:41.099000
+2027-01-01,,kraków,Buddy,Kraków - Bonarka,13:10,2D,,regular,2027-01-01T01:18:41.099010
+2027-01-01,,kraków,Król Królów,Kraków - Bonarka,13:10,2D,,regular,2027-01-01T01:18:41.099020
+2027-01-01,,kraków,Wanda i jej banda,Kraków - Bonarka,13:10,2D,,regular,2027-01-01T01:18:41.099029
+2027-01-01,,kraków,Przez ścianę,Kraków - Bonarka,13:10,2D,original,regular,2027-01-01T01:18:41.099039
+2027-01-01,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Bonarka,13:15,2D,,regular,2027-01-01T01:18:41.099049
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Bonarka,13:20,2D,,regular,2027-01-01T01:18:41.099060
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Bonarka,13:20,2D,,regular,2027-01-01T01:18:41.099070
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,13:20,2D,,regular,2027-01-01T01:18:41.099080
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,13:20,2D,,regular,2027-01-01T01:18:41.099090
+2027-01-01,,kraków,Debiut,Kraków - Bonarka,13:30,2D,,regular,2027-01-01T01:18:41.099099
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,14:10,2D,,regular,2027-01-01T01:18:41.099111
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,14:15,2D,,regular,2027-01-01T01:18:41.099120
+2027-01-01,,kraków,Avengers: Doomsday ukraiński dubbing,Kraków - Bonarka,14:20,2D,dubbing,regular,2027-01-01T01:18:41.099131
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,14:20,2D,,regular,2027-01-01T01:18:41.099141
+2027-01-01,,kraków,Natura miłości,Kraków - Bonarka,14:20,2D,,regular,2027-01-01T01:18:41.099151
+2027-01-01,,kraków,Lalka,Kraków - Bonarka,14:20,2D,original,regular,2027-01-01T01:18:41.099161
+2027-01-01,,kraków,Asteriks i Obeliks: Królestwo Nubii,Kraków - Bonarka,14:40,2D,,regular,2027-01-01T01:18:41.099172
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,15:20,2D,,regular,2027-01-01T01:18:41.099181
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,15:30,2D,,regular,2027-01-01T01:18:41.099192
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,15:30,2D,,regular,2027-01-01T01:18:41.099201
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Bonarka,15:40,2D,,regular,2027-01-01T01:18:41.099211
+2027-01-01,,kraków,Król Królów,Kraków - Bonarka,15:40,2D,,regular,2027-01-01T01:18:41.099234
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,15:45,4DX,,regular,2027-01-01T01:18:41.099243
+2027-01-01,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Bonarka,15:50,2D,,regular,2027-01-01T01:18:41.099253
+2027-01-01,,kraków,Przez ścianę,Kraków - Bonarka,15:50,2D,original,regular,2027-01-01T01:18:41.099262
+2027-01-01,,kraków,Jumanji: Wielka ucieczka ukraiński dubbi,Kraków - Bonarka,16:00,2D,,regular,2027-01-01T01:18:41.099272
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,16:10,2D,,regular,2027-01-01T01:18:41.099282
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,16:10,2D,,regular,2027-01-01T01:18:41.099293
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Bonarka,16:20,2D,,regular,2027-01-01T01:18:41.099302
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,16:40,2D,,regular,2027-01-01T01:18:41.099312
+2027-01-01,,kraków,Club Kid,Kraków - Bonarka,16:50,2D,,regular,2027-01-01T01:18:41.099321
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,17:00,2D,,regular,2027-01-01T01:18:41.099330
+2027-01-01,,kraków,Natura miłości,Kraków - Bonarka,17:20,2D,,regular,2027-01-01T01:18:41.099340
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,17:20,2D,,regular,2027-01-01T01:18:41.099350
+2027-01-01,,kraków,Avengers: Doomsday ukraiński dubbing,Kraków - Bonarka,17:30,2D,dubbing,regular,2027-01-01T01:18:41.099360
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,17:40,2D,,regular,2027-01-01T01:18:41.099370
+2027-01-01,,kraków,Ópi,Kraków - Bonarka,17:50,2D,original,regular,2027-01-01T01:18:41.099379
+2027-01-01,,kraków,Werwulf,Kraków - Bonarka,18:00,2D,,regular,2027-01-01T01:18:41.099388
+2027-01-01,,kraków,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Kraków - Bonarka,18:10,2D,original,regular,2027-01-01T01:18:41.099399
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,18:15,2D,,regular,2027-01-01T01:18:41.099409
+2027-01-01,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Bonarka,18:20,2D,dubbing,regular,2027-01-01T01:18:41.099420
+2027-01-01,,kraków,Adam,Kraków - Bonarka,18:30,2D,original,regular,2027-01-01T01:18:41.099429
+2027-01-01,,kraków,Przez ścianę,Kraków - Bonarka,18:30,2D,original,regular,2027-01-01T01:18:41.099438
+2027-01-01,,kraków,Fiord,Kraków - Bonarka,18:40,2D,,regular,2027-01-01T01:18:41.099447
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,18:45,2D,,regular,2027-01-01T01:18:41.099457
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:00,4DX,,regular,2027-01-01T01:18:41.099465
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,19:00,2D,,regular,2027-01-01T01:18:41.099476
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,19:20,2D,,regular,2027-01-01T01:18:41.099486
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Bonarka,19:20,2D,,regular,2027-01-01T01:18:41.099496
+2027-01-01,,kraków,Club Kid,Kraków - Bonarka,19:30,2D,,regular,2027-01-01T01:18:41.099505
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,19:45,2D,,regular,2027-01-01T01:18:41.099514
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,20:00,2D,,regular,2027-01-01T01:18:41.099524
+2027-01-01,,kraków,Ópi,Kraków - Bonarka,20:10,2D,original,regular,2027-01-01T01:18:41.099532
+2027-01-01,,kraków,Natura miłości,Kraków - Bonarka,20:20,2D,,regular,2027-01-01T01:18:41.099541
+2027-01-01,,kraków,Athimanoharam,Kraków - Bonarka,20:30,2D,,regular,2027-01-01T01:18:41.099551
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,20:40,2D,,regular,2027-01-01T01:18:41.099562
+2027-01-01,,kraków,Igrzyska śmierci: Wschód słońca w dniu dożynek,Kraków - Bonarka,20:40,2D,,regular,2027-01-01T01:18:41.099573
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,20:50,2D,,regular,2027-01-01T01:18:41.099582
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:00,2D,,regular,2027-01-01T01:18:41.099592
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,21:10,2D,,regular,2027-01-01T01:18:41.099602
+2027-01-01,,kraków,Przez ścianę,Kraków - Bonarka,21:10,2D,original,regular,2027-01-01T01:18:41.099610
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,21:30,2D,,regular,2027-01-01T01:18:41.099621
+2027-01-01,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Bonarka,21:30,2D,dubbing,regular,2027-01-01T01:18:41.099631
+2027-01-01,,kraków,Debiut,Kraków - Bonarka,21:50,2D,,regular,2027-01-01T01:18:41.099639
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,22:00,2D,,regular,2027-01-01T01:18:41.099649
+2027-01-01,,kraków,Club Kid,Kraków - Bonarka,22:10,2D,,regular,2027-01-01T01:18:41.099657
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Bonarka,22:15,4DX,,regular,2027-01-01T01:18:41.099665
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Bonarka,22:15,2D,,regular,2027-01-01T01:18:41.099675
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Bonarka,22:20,2D,,regular,2027-01-01T01:18:41.099683
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Bonarka,22:30,2D,,regular,2027-01-01T01:18:41.099693
+2027-01-01,,kraków,Ópi,Kraków - Bonarka,22:30,2D,original,regular,2027-01-01T01:18:41.099710
+2027-01-01,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Galeria Kazimierz,13:00,2D,,regular,2027-01-01T01:18:42.316979
+2027-01-01,,kraków,Piesiul,Kraków - Galeria Kazimierz,13:00,2D,,regular,2027-01-01T01:18:42.317002
+2027-01-01,,kraków,Wanda i jej banda,Kraków - Galeria Kazimierz,13:15,2D,,regular,2027-01-01T01:18:42.317013
+2027-01-01,,kraków,Król Królów,Kraków - Galeria Kazimierz,13:20,2D,,regular,2027-01-01T01:18:42.317023
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,13:30,2D,,regular,2027-01-01T01:18:42.317035
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Galeria Kazimierz,13:45,2D,,regular,2027-01-01T01:18:42.317044
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Galeria Kazimierz,13:50,2D,,regular,2027-01-01T01:18:42.317055
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Galeria Kazimierz,14:15,2D,,regular,2027-01-01T01:18:42.317064
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,14:20,2D,,regular,2027-01-01T01:18:42.317074
+2027-01-01,,kraków,Diuna: Część trzecia ukraiński dubbing,Kraków - Galeria Kazimierz,14:45,2D,dubbing,regular,2027-01-01T01:18:42.317085
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,15:10,2D,,regular,2027-01-01T01:18:42.317095
+2027-01-01,,kraków,Jumanji: Wielka ucieczka ukraiński dubbi,Kraków - Galeria Kazimierz,15:10,2D,,regular,2027-01-01T01:18:42.317105
+2027-01-01,,kraków,Natura miłości,Kraków - Galeria Kazimierz,15:40,2D,,regular,2027-01-01T01:18:42.317114
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,15:45,2D,,regular,2027-01-01T01:18:42.317124
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Galeria Kazimierz,16:10,2D,,regular,2027-01-01T01:18:42.317133
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Galeria Kazimierz,16:30,2D,,regular,2027-01-01T01:18:42.317142
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,16:45,2D,,regular,2027-01-01T01:18:42.317152
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Galeria Kazimierz,17:15,2D,,regular,2027-01-01T01:18:42.317161
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,17:30,2D,,regular,2027-01-01T01:18:42.317169
+2027-01-01,,kraków,Ópi,Kraków - Galeria Kazimierz,17:50,2D,original,regular,2027-01-01T01:18:42.317178
+2027-01-01,,kraków,Adam,Kraków - Galeria Kazimierz,18:00,2D,original,regular,2027-01-01T01:18:42.317187
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,18:20,2D,,regular,2027-01-01T01:18:42.317197
+2027-01-01,,kraków,Werwulf,Kraków - Galeria Kazimierz,18:30,2D,,regular,2027-01-01T01:18:42.317207
+2027-01-01,,kraków,Przez ścianę,Kraków - Galeria Kazimierz,18:40,2D,original,regular,2027-01-01T01:18:42.317216
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,19:00,2D,,regular,2027-01-01T01:18:42.317240
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Galeria Kazimierz,19:15,2D,,regular,2027-01-01T01:18:42.317250
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,20:00,2D,,regular,2027-01-01T01:18:42.317261
+2027-01-01,,kraków,Ópi,Kraków - Galeria Kazimierz,20:10,2D,original,regular,2027-01-01T01:18:42.317269
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Galeria Kazimierz,20:15,2D,,regular,2027-01-01T01:18:42.317278
+2027-01-01,,kraków,Natura miłości,Kraków - Galeria Kazimierz,20:30,2D,,regular,2027-01-01T01:18:42.317287
+2027-01-01,,kraków,Debiut,Kraków - Galeria Kazimierz,20:45,2D,,regular,2027-01-01T01:18:42.317295
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,21:10,2D,,regular,2027-01-01T01:18:42.317304
+2027-01-01,,kraków,Przez ścianę,Kraków - Galeria Kazimierz,21:20,2D,original,regular,2027-01-01T01:18:42.317313
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Galeria Kazimierz,21:30,2D,,regular,2027-01-01T01:18:42.317323
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Galeria Kazimierz,22:00,2D,,regular,2027-01-01T01:18:42.317331
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Galeria Kazimierz,22:05,2D,,regular,2027-01-01T01:18:42.317340
+2027-01-01,,kraków,Ópi,Kraków - Galeria Kazimierz,22:30,2D,original,regular,2027-01-01T01:18:42.317348
+2027-01-01,,kraków,Król Królów,Kraków - Zakopianka,13:00,2D,,regular,2027-01-01T01:18:43.666946
+2027-01-01,,kraków,Ebenezer Scrooge. Opowieść wigilijna,Kraków - Zakopianka,13:00,2D,,regular,2027-01-01T01:18:43.666974
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Zakopianka,13:15,2D,,regular,2027-01-01T01:18:43.666989
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,13:15,IMAX,,regular,2027-01-01T01:18:43.667000
+2027-01-01,,kraków,Asteriks i Obeliks: Królestwo Nubii,Kraków - Zakopianka,13:20,2D,,regular,2027-01-01T01:18:43.667014
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Zakopianka,13:30,2D,,regular,2027-01-01T01:18:43.667025
+2027-01-01,,kraków,Piesiul,Kraków - Zakopianka,13:40,2D,,regular,2027-01-01T01:18:43.667038
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Zakopianka,13:50,2D,,regular,2027-01-01T01:18:43.667050
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,14:00,2D,,regular,2027-01-01T01:18:43.667062
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,14:15,2D,,regular,2027-01-01T01:18:43.667075
+2027-01-01,,kraków,Debiut,Kraków - Zakopianka,15:20,2D,,regular,2027-01-01T01:18:43.667085
+2027-01-01,,kraków,Przez ścianę,Kraków - Zakopianka,15:30,2D,original,regular,2027-01-01T01:18:43.667097
+2027-01-01,,kraków,Ópi,Kraków - Zakopianka,15:40,2D,original,regular,2027-01-01T01:18:43.667108
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,15:45,2D,,regular,2027-01-01T01:18:43.667120
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Zakopianka,16:00,2D,,regular,2027-01-01T01:18:43.667131
+2027-01-01,,kraków,Angry Birds 3 Film,Kraków - Zakopianka,16:10,2D,,regular,2027-01-01T01:18:43.667142
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Zakopianka,16:30,2D,,regular,2027-01-01T01:18:43.667153
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,16:30,IMAX,,regular,2027-01-01T01:18:43.667162
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,17:15,2D,,regular,2027-01-01T01:18:43.667173
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,17:30,2D,,regular,2027-01-01T01:18:43.667186
+2027-01-01,,kraków,Natura miłości,Kraków - Zakopianka,17:50,2D,,regular,2027-01-01T01:18:43.667197
+2027-01-01,,kraków,Adam,Kraków - Zakopianka,18:00,2D,original,regular,2027-01-01T01:18:43.667208
+2027-01-01,,kraków,Przez ścianę,Kraków - Zakopianka,18:15,2D,original,regular,2027-01-01T01:18:43.667218
+2027-01-01,,kraków,Werwulf,Kraków - Zakopianka,18:30,2D,,regular,2027-01-01T01:18:43.667271
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Zakopianka,18:45,2D,,regular,2027-01-01T01:18:43.667284
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,19:00,2D,,regular,2027-01-01T01:18:43.667296
+2027-01-01,,kraków,Kroniki lasu. Wildwood,Kraków - Zakopianka,19:30,2D,,regular,2027-01-01T01:18:43.667307
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,19:45,IMAX,,regular,2027-01-01T01:18:43.667316
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,20:30,2D,,regular,2027-01-01T01:18:43.667328
+2027-01-01,,kraków,Ópi,Kraków - Zakopianka,20:40,2D,original,regular,2027-01-01T01:18:43.667338
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,20:45,2D,,regular,2027-01-01T01:18:43.667351
+2027-01-01,,kraków,Natura miłości,Kraków - Zakopianka,20:50,2D,,regular,2027-01-01T01:18:43.667362
+2027-01-01,,kraków,Przez ścianę,Kraków - Zakopianka,21:00,2D,original,regular,2027-01-01T01:18:43.667372
+2027-01-01,,kraków,Debiut,Kraków - Zakopianka,21:10,2D,,regular,2027-01-01T01:18:43.667383
+2027-01-01,,kraków,Jumanji: Wielka ucieczka,Kraków - Zakopianka,21:30,2D,,regular,2027-01-01T01:18:43.667394
+2027-01-01,,kraków,Avengers: Doomsday,Kraków - Zakopianka,22:15,2D,,regular,2027-01-01T01:18:43.667406
+2027-01-01,,kraków,Ópi,Kraków - Zakopianka,22:30,2D,original,regular,2027-01-01T01:18:43.667418
+2027-01-01,,kraków,Diuna: Część trzecia,Kraków - Zakopianka,23:00,IMAX,,regular,2027-01-01T01:18:43.667427
+2027-01-01,,lublin,Ópi,Lublin - Felicity,13:00,2D,original,regular,2027-01-01T01:18:45.764284
+2027-01-01,,lublin,Piesiul,Lublin - Felicity,13:00,2D,,regular,2027-01-01T01:18:45.764308
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Felicity,13:00,4DX,,regular,2027-01-01T01:18:45.764318
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Felicity,13:10,2D,,regular,2027-01-01T01:18:45.764329
+2027-01-01,,lublin,Wanda i jej banda,Lublin - Felicity,13:20,2D,,regular,2027-01-01T01:18:45.764339
+2027-01-01,,lublin,Król Królów,Lublin - Felicity,13:20,2D,,regular,2027-01-01T01:18:45.764349
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Felicity,13:45,2D,,regular,2027-01-01T01:18:45.764358
+2027-01-01,,lublin,Angry Birds 3 Film,Lublin - Felicity,13:50,2D,,regular,2027-01-01T01:18:45.764368
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Felicity,14:00,2D,,regular,2027-01-01T01:18:45.764379
+2027-01-01,,lublin,Przez ścianę,Lublin - Felicity,14:45,2D,original,regular,2027-01-01T01:18:45.764389
+2027-01-01,,lublin,Natura miłości,Lublin - Felicity,15:10,2D,,regular,2027-01-01T01:18:45.764398
+2027-01-01,,lublin,Debiut,Lublin - Felicity,15:15,2D,,regular,2027-01-01T01:18:45.764407
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,15:40,2D,,regular,2027-01-01T01:18:45.764417
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Felicity,15:45,4DX,,regular,2027-01-01T01:18:45.764425
+2027-01-01,,lublin,Angry Birds 3 Film,Lublin - Felicity,16:10,2D,,regular,2027-01-01T01:18:45.764435
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Felicity,16:10,2D,,regular,2027-01-01T01:18:45.764444
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Felicity,16:30,2D,,regular,2027-01-01T01:18:45.764453
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Felicity,17:15,2D,,regular,2027-01-01T01:18:45.764463
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,17:30,2D,,regular,2027-01-01T01:18:45.764472
+2027-01-01,,lublin,Club Kid,Lublin - Felicity,17:40,2D,,regular,2027-01-01T01:18:45.764481
+2027-01-01,,lublin,Adam,Lublin - Felicity,18:00,2D,original,regular,2027-01-01T01:18:45.764490
+2027-01-01,,lublin,Werwulf,Lublin - Felicity,18:30,2D,,regular,2027-01-01T01:18:45.764499
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,19:00,2D,,regular,2027-01-01T01:18:45.764508
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Felicity,19:10,2D,,regular,2027-01-01T01:18:45.764525
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Felicity,19:15,2D,,regular,2027-01-01T01:18:45.764534
+2027-01-01,,lublin,Ópi,Lublin - Felicity,20:20,2D,original,regular,2027-01-01T01:18:45.764543
+2027-01-01,,lublin,Natura miłości,Lublin - Felicity,20:30,2D,,regular,2027-01-01T01:18:45.764551
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Felicity,20:30,2D,,regular,2027-01-01T01:18:45.764561
+2027-01-01,,lublin,Przez ścianę,Lublin - Felicity,20:40,2D,original,regular,2027-01-01T01:18:45.764570
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,21:10,2D,,regular,2027-01-01T01:18:45.764579
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Felicity,22:00,2D,,regular,2027-01-01T01:18:45.764587
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Felicity,22:10,2D,,regular,2027-01-01T01:18:45.764596
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,22:15,4DX,,regular,2027-01-01T01:18:45.764604
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Felicity,22:20,2D,,regular,2027-01-01T01:18:45.764612
+2027-01-01,,lublin,Ópi,Lublin - Felicity,22:30,2D,original,regular,2027-01-01T01:18:45.764621
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Plaza,13:00,2D,,regular,2027-01-01T01:18:47.473822
+2027-01-01,,lublin,Wanda i jej banda,Lublin - Plaza,13:10,2D,,regular,2027-01-01T01:18:47.473844
+2027-01-01,,lublin,Angry Birds 3 Film,Lublin - Plaza,13:20,2D,,regular,2027-01-01T01:18:47.473856
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Plaza,13:20,2D,,regular,2027-01-01T01:18:47.473868
+2027-01-01,,lublin,Piesiul,Lublin - Plaza,13:30,2D,,regular,2027-01-01T01:18:47.473878
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Plaza,13:40,2D,,regular,2027-01-01T01:18:47.473887
+2027-01-01,,lublin,Jumanji: Wielka ucieczka ukraiński dubbi,Lublin - Plaza,14:10,2D,,regular,2027-01-01T01:18:47.473898
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Plaza,14:20,2D,,regular,2027-01-01T01:18:47.473910
+2027-01-01,,lublin,Król Królów,Lublin - Plaza,14:50,2D,,regular,2027-01-01T01:18:47.473920
+2027-01-01,,lublin,Angry Birds 3 Film,Lublin - Plaza,15:40,2D,,regular,2027-01-01T01:18:47.473929
+2027-01-01,,lublin,Ebenezer Scrooge. Opowieść wigilijna,Lublin - Plaza,15:50,2D,,regular,2027-01-01T01:18:47.473939
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Plaza,16:00,2D,,regular,2027-01-01T01:18:47.473948
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Plaza,16:30,2D,,regular,2027-01-01T01:18:47.473957
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Plaza,16:40,2D,,regular,2027-01-01T01:18:47.473967
+2027-01-01,,lublin,Przez ścianę,Lublin - Plaza,17:00,2D,original,regular,2027-01-01T01:18:47.473976
+2027-01-01,,lublin,Ópi,Lublin - Plaza,17:10,2D,original,regular,2027-01-01T01:18:47.473985
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Plaza,17:40,2D,,regular,2027-01-01T01:18:47.473996
+2027-01-01,,lublin,Werwulf,Lublin - Plaza,18:00,2D,,regular,2027-01-01T01:18:47.474005
+2027-01-01,,lublin,Adam,Lublin - Plaza,18:30,2D,original,regular,2027-01-01T01:18:47.474014
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Plaza,19:00,2D,,regular,2027-01-01T01:18:47.474023
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Plaza,19:15,2D,,regular,2027-01-01T01:18:47.474033
+2027-01-01,,lublin,Ópi,Lublin - Plaza,19:30,2D,original,regular,2027-01-01T01:18:47.474041
+2027-01-01,,lublin,Natura miłości,Lublin - Plaza,19:50,2D,,regular,2027-01-01T01:18:47.474051
+2027-01-01,,lublin,Avengers: Doomsday,Lublin - Plaza,20:00,2D,,regular,2027-01-01T01:18:47.474061
+2027-01-01,,lublin,Debiut,Lublin - Plaza,20:50,2D,,regular,2027-01-01T01:18:47.474070
+2027-01-01,,lublin,Diuna: Część trzecia,Lublin - Plaza,21:00,2D,,regular,2027-01-01T01:18:47.474080
+2027-01-01,,lublin,Przez ścianę,Lublin - Plaza,21:10,2D,original,regular,2027-01-01T01:18:47.474089
+2027-01-01,,lublin,Ópi,Lublin - Plaza,21:50,2D,original,regular,2027-01-01T01:18:47.474097
+2027-01-01,,lublin,Jumanji: Wielka ucieczka,Lublin - Plaza,22:00,2D,,regular,2027-01-01T01:18:47.474106
+2027-01-01,,lublin,Kroniki lasu. Wildwood,Lublin - Plaza,22:00,2D,,regular,2027-01-01T01:18:47.474115
+2027-01-01,,łódź,Kroniki lasu. Wildwood,Łódź Manufaktura,13:15,2D,,regular,2027-01-01T01:18:48.990328
+2027-01-01,,łódź,Król Królów,Łódź Manufaktura,13:15,2D,,regular,2027-01-01T01:18:48.990357
+2027-01-01,,łódź,Ópi,Łódź Manufaktura,13:15,2D,original,regular,2027-01-01T01:18:48.990372
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,13:15,IMAX,,regular,2027-01-01T01:18:48.990384
+2027-01-01,,łódź,Wanda i jej banda,Łódź Manufaktura,13:30,2D,,regular,2027-01-01T01:18:48.990397
+2027-01-01,,łódź,Jumanji: Wielka ucieczka,Łódź Manufaktura,13:30,4DX,,regular,2027-01-01T01:18:48.990407
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,13:40,2D,,regular,2027-01-01T01:18:48.990418
+2027-01-01,,łódź,Piesiul,Łódź Manufaktura,13:40,2D,,regular,2027-01-01T01:18:48.990429
+2027-01-01,,łódź,Przez ścianę,Łódź Manufaktura,13:45,2D,original,regular,2027-01-01T01:18:48.990438
+2027-01-01,,łódź,Jumanji: Wielka ucieczka,Łódź Manufaktura,13:45,2D,,regular,2027-01-01T01:18:48.990448
+2027-01-01,,łódź,Angry Birds 3 Film,Łódź Manufaktura,13:50,2D,,regular,2027-01-01T01:18:48.990459
+2027-01-01,,łódź,Club Kid,Łódź Manufaktura,13:50,2D,,regular,2027-01-01T01:18:48.990468
+2027-01-01,,łódź,Diuna: Część trzecia ukraiński dubbing,Łódź Manufaktura,14:15,2D,dubbing,regular,2027-01-01T01:18:48.990480
+2027-01-01,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,14:20,2D,dubbing,regular,2027-01-01T01:18:48.990490
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,14:40,2D,,regular,2027-01-01T01:18:48.990500
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,15:00,2D,,regular,2027-01-01T01:18:48.990511
+2027-01-01,,łódź,Jumanji: Wielka ucieczka ukraiński dubbi,Łódź Manufaktura,15:30,2D,,regular,2027-01-01T01:18:48.990522
+2027-01-01,,łódź,Król Królów,Łódź Manufaktura,15:30,2D,,regular,2027-01-01T01:18:48.990532
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,15:50,2D,,regular,2027-01-01T01:18:48.990541
+2027-01-01,,łódź,Angry Birds 3 Film,Łódź Manufaktura,16:10,2D,,regular,2027-01-01T01:18:48.990551
+2027-01-01,,łódź,Kroniki lasu. Wildwood,Łódź Manufaktura,16:15,2D,,regular,2027-01-01T01:18:48.990561
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,16:15,4DX,,regular,2027-01-01T01:18:48.990569
+2027-01-01,,łódź,Debiut,Łódź Manufaktura,16:30,2D,,regular,2027-01-01T01:18:48.990578
+2027-01-01,,łódź,Jumanji: Wielka ucieczka,Łódź Manufaktura,16:30,2D,,regular,2027-01-01T01:18:48.990588
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,16:30,IMAX,,regular,2027-01-01T01:18:48.990595
+2027-01-01,,łódź,Przez ścianę,Łódź Manufaktura,16:40,2D,original,regular,2027-01-01T01:18:48.990604
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,17:00,2D,,regular,2027-01-01T01:18:48.990614
+2027-01-01,,łódź,Avengers: Doomsday ukraiński dubbing,Łódź Manufaktura,17:30,2D,dubbing,regular,2027-01-01T01:18:48.990623
+2027-01-01,,łódź,Natura miłości,Łódź Manufaktura,17:30,2D,,regular,2027-01-01T01:18:48.990633
+2027-01-01,,łódź,Ópi,Łódź Manufaktura,17:50,2D,original,regular,2027-01-01T01:18:48.990642
+2027-01-01,,łódź,Adam,Łódź Manufaktura,18:00,2D,original,regular,2027-01-01T01:18:48.990651
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,18:15,2D,,regular,2027-01-01T01:18:48.990662
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,18:20,2D,,regular,2027-01-01T01:18:48.990671
+2027-01-01,,łódź,Werwulf,Łódź Manufaktura,18:30,2D,,regular,2027-01-01T01:18:48.990681
+2027-01-01,,łódź,Club Kid,Łódź Manufaktura,19:00,2D,,regular,2027-01-01T01:18:48.990690
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,19:00,2D,,regular,2027-01-01T01:18:48.990699
+2027-01-01,,łódź,Kroniki lasu. Wildwood,Łódź Manufaktura,19:15,2D,,regular,2027-01-01T01:18:48.990709
+2027-01-01,,łódź,Jumanji: Wielka ucieczka,Łódź Manufaktura,19:15,2D,,regular,2027-01-01T01:18:48.990719
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,19:20,4DX,,regular,2027-01-01T01:18:48.990727
+2027-01-01,,łódź,Przez ścianę,Łódź Manufaktura,19:30,2D,original,regular,2027-01-01T01:18:48.990737
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,19:45,IMAX,,regular,2027-01-01T01:18:48.990744
+2027-01-01,,łódź,Ópi,Łódź Manufaktura,20:10,2D,original,regular,2027-01-01T01:18:48.990753
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,20:20,2D,,regular,2027-01-01T01:18:48.990762
+2027-01-01,,łódź,Natura miłości,Łódź Manufaktura,20:30,2D,,regular,2027-01-01T01:18:48.990773
+2027-01-01,,łódź,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Łódź Manufaktura,20:40,2D,original,regular,2027-01-01T01:18:48.990786
+2027-01-01,,łódź,KING,Łódź Manufaktura,20:40,2D,,regular,2027-01-01T01:18:48.990796
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:15,2D,,regular,2027-01-01T01:18:48.990806
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,21:30,2D,,regular,2027-01-01T01:18:48.990816
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,21:40,2D,,regular,2027-01-01T01:18:48.990826
+2027-01-01,,łódź,Natura miłości,Łódź Manufaktura,21:45,2D,,regular,2027-01-01T01:18:48.990834
+2027-01-01,,łódź,Jumanji: Wielka ucieczka,Łódź Manufaktura,22:00,2D,,regular,2027-01-01T01:18:48.990844
+2027-01-01,,łódź,Przez ścianę,Łódź Manufaktura,22:10,2D,original,regular,2027-01-01T01:18:48.990852
+2027-01-01,,łódź,Kroniki lasu. Wildwood,Łódź Manufaktura,22:15,2D,,regular,2027-01-01T01:18:48.990862
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,22:15,2D,,regular,2027-01-01T01:18:48.990871
+2027-01-01,,łódź,Ópi,Łódź Manufaktura,22:25,2D,original,regular,2027-01-01T01:18:48.990880
+2027-01-01,,łódź,Avengers: Doomsday,Łódź Manufaktura,22:30,4DX,,regular,2027-01-01T01:18:48.990888
+2027-01-01,,łódź,Diuna: Część trzecia,Łódź Manufaktura,23:00,IMAX,,regular,2027-01-01T01:18:48.990894
+2027-01-01,,poznań,Wanda i jej banda,Poznań - Kinepolis,13:00,2D,,regular,2027-01-01T01:18:50.407910
+2027-01-01,,poznań,Król Królów,Poznań - Kinepolis,13:00,2D,,regular,2027-01-01T01:18:50.407934
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Kinepolis,13:00,2D,,regular,2027-01-01T01:18:50.407946
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,13:00,2D,,regular,2027-01-01T01:18:50.407958
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,13:00,2D,,regular,2027-01-01T01:18:50.407969
+2027-01-01,,poznań,Chmurka i Burza,Poznań - Kinepolis,13:10,2D,,regular,2027-01-01T01:18:50.407978
+2027-01-01,,poznań,Wanda i jej banda,Poznań - Kinepolis,13:10,2D,,regular,2027-01-01T01:18:50.407988
+2027-01-01,,poznań,Piesiul,Poznań - Kinepolis,13:15,2D,,regular,2027-01-01T01:18:50.407998
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,13:20,2D,,regular,2027-01-01T01:18:50.408009
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,13:30,2D,,regular,2027-01-01T01:18:50.408019
+2027-01-01,,poznań,Asteriks i Obeliks: Królestwo Nubii,Poznań - Kinepolis,13:30,2D,,regular,2027-01-01T01:18:50.408031
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,13:30,2D,,regular,2027-01-01T01:18:50.408043
+2027-01-01,,poznań,Przez ścianę,Poznań - Kinepolis,13:40,2D,original,regular,2027-01-01T01:18:50.408053
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,13:45,2D,,regular,2027-01-01T01:18:50.408064
+2027-01-01,,poznań,Angry Birds 3 Film,Poznań - Kinepolis,13:50,2D,,regular,2027-01-01T01:18:50.408074
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,14:00,2D,,regular,2027-01-01T01:18:50.408086
+2027-01-01,,poznań,Ópi,Poznań - Kinepolis,14:20,2D,original,regular,2027-01-01T01:18:50.408095
+2027-01-01,,poznań,Natura miłości,Poznań - Kinepolis,14:25,2D,,regular,2027-01-01T01:18:50.408105
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Kinepolis,14:40,2D,,regular,2027-01-01T01:18:50.408116
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,14:45,2D,,regular,2027-01-01T01:18:50.408126
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,15:00,2D,,regular,2027-01-01T01:18:50.408136
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,15:20,2D,,regular,2027-01-01T01:18:50.408147
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,15:30,2D,,regular,2027-01-01T01:18:50.408158
+2027-01-01,,poznań,Król Królów,Poznań - Kinepolis,15:40,2D,,regular,2027-01-01T01:18:50.408166
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,15:40,2D,,regular,2027-01-01T01:18:50.408176
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Kinepolis,16:00,2D,,regular,2027-01-01T01:18:50.408186
+2027-01-01,,poznań,Angry Birds 3 Film,Poznań - Kinepolis,16:10,2D,,regular,2027-01-01T01:18:50.408196
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,16:10,2D,,regular,2027-01-01T01:18:50.408206
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,16:15,2D,,regular,2027-01-01T01:18:50.408216
+2027-01-01,,poznań,Ebenezer Scrooge. Opowieść wigilijna,Poznań - Kinepolis,16:30,2D,,regular,2027-01-01T01:18:50.408239
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,16:30,2D,,regular,2027-01-01T01:18:50.408249
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,16:40,2D,,regular,2027-01-01T01:18:50.408259
+2027-01-01,,poznań,Debiut,Poznań - Kinepolis,16:40,2D,,regular,2027-01-01T01:18:50.408268
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,16:45,2D,,regular,2027-01-01T01:18:50.408279
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,17:15,2D,,regular,2027-01-01T01:18:50.408290
+2027-01-01,,poznań,Natura miłości,Poznań - Kinepolis,17:20,2D,,regular,2027-01-01T01:18:50.408299
+2027-01-01,,poznań,Przez ścianę,Poznań - Kinepolis,17:40,2D,original,regular,2027-01-01T01:18:50.408309
+2027-01-01,,poznań,Adam,Poznań - Kinepolis,18:00,2D,original,regular,2027-01-01T01:18:50.408318
+2027-01-01,,poznań,Club Kid,Poznań - Kinepolis,18:00,2D,,regular,2027-01-01T01:18:50.408327
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,18:20,2D,,regular,2027-01-01T01:18:50.408338
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,18:20,2D,,regular,2027-01-01T01:18:50.408347
+2027-01-01,,poznań,Werwulf,Poznań - Kinepolis,18:30,2D,,regular,2027-01-01T01:18:50.408357
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,18:40,2D,,regular,2027-01-01T01:18:50.408367
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,18:45,2D,,regular,2027-01-01T01:18:50.408378
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,19:00,2D,,regular,2027-01-01T01:18:50.408388
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Kinepolis,19:00,2D,,regular,2027-01-01T01:18:50.408398
+2027-01-01,,poznań,Przez ścianę,Poznań - Kinepolis,19:10,2D,original,regular,2027-01-01T01:18:50.408407
+2027-01-01,,poznań,Ópi,Poznań - Kinepolis,19:10,2D,original,regular,2027-01-01T01:18:50.408415
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,19:15,2D,,regular,2027-01-01T01:18:50.408424
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,19:30,2D,,regular,2027-01-01T01:18:50.408435
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,20:00,2D,,regular,2027-01-01T01:18:50.408446
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,20:00,2D,,regular,2027-01-01T01:18:50.408456
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Kinepolis,20:20,2D,,regular,2027-01-01T01:18:50.408467
+2027-01-01,,poznań,Natura miłości,Poznań - Kinepolis,20:30,2D,,regular,2027-01-01T01:18:50.408476
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,20:30,2D,,regular,2027-01-01T01:18:50.408486
+2027-01-01,,poznań,Athimanoharam,Poznań - Kinepolis,20:40,2D,,regular,2027-01-01T01:18:50.408495
+2027-01-01,,poznań,Club Kid,Poznań - Kinepolis,20:40,2D,,regular,2027-01-01T01:18:50.408504
+2027-01-01,,poznań,Ópi,Poznań - Kinepolis,21:10,2D,original,regular,2027-01-01T01:18:50.408514
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,21:20,2D,,regular,2027-01-01T01:18:50.408524
+2027-01-01,,poznań,Ópi,Poznań - Kinepolis,21:30,2D,original,regular,2027-01-01T01:18:50.408532
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,21:40,2D,,regular,2027-01-01T01:18:50.408542
+2027-01-01,,poznań,Igrzyska śmierci: Wschód słońca w dniu dożynek,Poznań - Kinepolis,21:50,2D,,regular,2027-01-01T01:18:50.408552
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Kinepolis,22:00,2D,,regular,2027-01-01T01:18:50.408562
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Kinepolis,22:00,2D,,regular,2027-01-01T01:18:50.408572
+2027-01-01,,poznań,Buddy,Poznań - Kinepolis,22:00,2D,,regular,2027-01-01T01:18:50.408581
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Kinepolis,22:00,2D,,regular,2027-01-01T01:18:50.408591
+2027-01-01,,poznań,Dzika noc 2,Poznań - Kinepolis,22:15,2D,,regular,2027-01-01T01:18:50.408601
+2027-01-01,,poznań,Ópi,Poznań - Plaza,13:00,2D,original,regular,2027-01-01T01:18:52.361438
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,13:15,IMAX,,regular,2027-01-01T01:18:52.361464
+2027-01-01,,poznań,Angry Birds 3 Film,Poznań - Plaza,13:20,2D,,regular,2027-01-01T01:18:52.361480
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,13:20,2D,,regular,2027-01-01T01:18:52.361494
+2027-01-01,,poznań,Król Królów,Poznań - Plaza,13:20,2D,,regular,2027-01-01T01:18:52.361506
+2027-01-01,,poznań,Wanda i jej banda,Poznań - Plaza,13:30,2D,,regular,2027-01-01T01:18:52.361517
+2027-01-01,,poznań,Debiut,Poznań - Plaza,13:40,2D,,regular,2027-01-01T01:18:52.361529
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Plaza,14:00,2D,,regular,2027-01-01T01:18:52.361541
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,14:00,2D,,regular,2027-01-01T01:18:52.361554
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Plaza,14:15,2D,,regular,2027-01-01T01:18:52.361566
+2027-01-01,,poznań,André Rieu. Pada śnieg!,Poznań - Plaza,15:00,2D,original,regular,2027-01-01T01:18:52.361579
+2027-01-01,,poznań,Natura miłości,Poznań - Plaza,15:20,2D,,regular,2027-01-01T01:18:52.361591
+2027-01-01,,poznań,Angry Birds 3 Film,Poznań - Plaza,15:40,2D,,regular,2027-01-01T01:18:52.361603
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,15:40,2D,,regular,2027-01-01T01:18:52.361614
+2027-01-01,,poznań,Ópi,Poznań - Plaza,16:10,2D,original,regular,2027-01-01T01:18:52.361625
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,16:30,IMAX,,regular,2027-01-01T01:18:52.361634
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,16:50,2D,,regular,2027-01-01T01:18:52.361647
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Plaza,17:00,2D,,regular,2027-01-01T01:18:52.361659
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Plaza,17:00,2D,,regular,2027-01-01T01:18:52.361671
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,17:20,2D,,regular,2027-01-01T01:18:52.361682
+2027-01-01,,poznań,Werwulf,Poznań - Plaza,18:00,2D,,regular,2027-01-01T01:18:52.361692
+2027-01-01,,poznań,Natura miłości,Poznań - Plaza,18:20,2D,,regular,2027-01-01T01:18:52.361701
+2027-01-01,,poznań,Adam,Poznań - Plaza,18:30,2D,original,regular,2027-01-01T01:18:52.361710
+2027-01-01,,poznań,Przez ścianę,Poznań - Plaza,18:30,2D,original,regular,2027-01-01T01:18:52.361719
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,19:00,2D,,regular,2027-01-01T01:18:52.361729
+2027-01-01,,poznań,Jumanji: Wielka ucieczka,Poznań - Plaza,19:45,2D,,regular,2027-01-01T01:18:52.361738
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,19:45,IMAX,,regular,2027-01-01T01:18:52.361745
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Plaza,20:00,2D,,regular,2027-01-01T01:18:52.361754
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,20:10,2D,,regular,2027-01-01T01:18:52.361764
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,20:40,2D,,regular,2027-01-01T01:18:52.361774
+2027-01-01,,poznań,Kroniki lasu. Wildwood,Poznań - Plaza,20:50,2D,,regular,2027-01-01T01:18:52.361783
+2027-01-01,,poznań,Ópi,Poznań - Plaza,21:00,2D,original,regular,2027-01-01T01:18:52.361791
+2027-01-01,,poznań,Przez ścianę,Poznań - Plaza,21:10,2D,original,regular,2027-01-01T01:18:52.361800
+2027-01-01,,poznań,Jumanji: Wielka ucieczka ukraiński dubbi,Poznań - Plaza,21:15,2D,,regular,2027-01-01T01:18:52.361810
+2027-01-01,,poznań,Avengers: Doomsday,Poznań - Plaza,22:10,2D,,regular,2027-01-01T01:18:52.361819
+2027-01-01,,poznań,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Poznań - Plaza,22:30,2D,original,regular,2027-01-01T01:18:52.361829
+2027-01-01,,poznań,Diuna: Część trzecia,Poznań - Plaza,23:00,IMAX,,regular,2027-01-01T01:18:52.361839
+2027-01-01,,ruda-śląska,Wanda i jej banda,Ruda Śląska,13:00,2D,,regular,2027-01-01T01:18:54.217421
+2027-01-01,,ruda-śląska,Kroniki lasu. Wildwood,Ruda Śląska,13:00,2D,,regular,2027-01-01T01:18:54.217444
+2027-01-01,,ruda-śląska,Piesiul,Ruda Śląska,13:10,2D,,regular,2027-01-01T01:18:54.217457
+2027-01-01,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,13:20,2D,,regular,2027-01-01T01:18:54.217467
+2027-01-01,,ruda-śląska,Jumanji: Wielka ucieczka,Ruda Śląska,13:40,2D,,regular,2027-01-01T01:18:54.217478
+2027-01-01,,ruda-śląska,Angry Birds 3 Film,Ruda Śląska,13:50,2D,,regular,2027-01-01T01:18:54.217488
+2027-01-01,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,14:20,2D,,regular,2027-01-01T01:18:54.217501
+2027-01-01,,ruda-śląska,Asteriks i Obeliks: Królestwo Nubii,Ruda Śląska,14:30,2D,,regular,2027-01-01T01:18:54.217512
+2027-01-01,,ruda-śląska,Król Królów,Ruda Śląska,14:40,2D,,regular,2027-01-01T01:18:54.217522
+2027-01-01,,ruda-śląska,Ebenezer Scrooge. Opowieść wigilijna,Ruda Śląska,15:20,2D,,regular,2027-01-01T01:18:54.217532
+2027-01-01,,ruda-śląska,Kroniki lasu. Wildwood,Ruda Śląska,16:00,2D,,regular,2027-01-01T01:18:54.217541
+2027-01-01,,ruda-śląska,Angry Birds 3 Film,Ruda Śląska,16:10,2D,,regular,2027-01-01T01:18:54.217551
+2027-01-01,,ruda-śląska,Jumanji: Wielka ucieczka,Ruda Śląska,16:30,2D,,regular,2027-01-01T01:18:54.217560
+2027-01-01,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,16:40,2D,,regular,2027-01-01T01:18:54.217570
+2027-01-01,,ruda-śląska,Przez ścianę,Ruda Śląska,16:50,2D,original,regular,2027-01-01T01:18:54.217579
+2027-01-01,,ruda-śląska,Ópi,Ruda Śląska,17:10,2D,original,regular,2027-01-01T01:18:54.217588
+2027-01-01,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,17:40,2D,,regular,2027-01-01T01:18:54.217599
+2027-01-01,,ruda-śląska,Adam,Ruda Śląska,18:00,2D,original,regular,2027-01-01T01:18:54.217608
+2027-01-01,,ruda-śląska,Werwulf,Ruda Śląska,18:30,2D,,regular,2027-01-01T01:18:54.217617
+2027-01-01,,ruda-śląska,Kroniki lasu. Wildwood,Ruda Śląska,19:00,2D,,regular,2027-01-01T01:18:54.217627
+2027-01-01,,ruda-śląska,Jumanji: Wielka ucieczka,Ruda Śląska,19:15,2D,,regular,2027-01-01T01:18:54.217636
+2027-01-01,,ruda-śląska,Ópi,Ruda Śląska,19:30,2D,original,regular,2027-01-01T01:18:54.217644
+2027-01-01,,ruda-śląska,Natura miłości,Ruda Śląska,19:40,2D,,regular,2027-01-01T01:18:54.217654
+2027-01-01,,ruda-śląska,Avengers: Doomsday,Ruda Śląska,20:00,2D,,regular,2027-01-01T01:18:54.217663
+2027-01-01,,ruda-śląska,Przez ścianę,Ruda Śląska,20:50,2D,original,regular,2027-01-01T01:18:54.217672
+2027-01-01,,ruda-śląska,Diuna: Część trzecia,Ruda Śląska,21:00,2D,,regular,2027-01-01T01:18:54.217682
+2027-01-01,,ruda-śląska,Debiut,Ruda Śląska,21:20,2D,,regular,2027-01-01T01:18:54.217691
+2027-01-01,,rybnik,Kroniki lasu. Wildwood,Rybnik,13:00,2D,,regular,2027-01-01T01:18:55.555135
+2027-01-01,,rybnik,Ebenezer Scrooge. Opowieść wigilijna,Rybnik,13:00,2D,,regular,2027-01-01T01:18:55.555163
+2027-01-01,,rybnik,Wanda i jej banda,Rybnik,13:00,2D,,regular,2027-01-01T01:18:55.555177
+2027-01-01,,rybnik,Piesiul,Rybnik,13:10,2D,,regular,2027-01-01T01:18:55.555190
+2027-01-01,,rybnik,Avengers: Doomsday,Rybnik,13:20,2D,,regular,2027-01-01T01:18:55.555203
+2027-01-01,,rybnik,Jumanji: Wielka ucieczka,Rybnik,13:40,2D,,regular,2027-01-01T01:18:55.555215
+2027-01-01,,rybnik,Angry Birds 3 Film,Rybnik,13:50,2D,,regular,2027-01-01T01:18:55.555265
+2027-01-01,,rybnik,Diuna: Część trzecia,Rybnik,14:20,2D,,regular,2027-01-01T01:18:55.555283
+2027-01-01,,rybnik,Król Królów,Rybnik,14:40,2D,,regular,2027-01-01T01:18:55.555295
+2027-01-01,,rybnik,Ebenezer Scrooge. Opowieść wigilijna,Rybnik,15:20,2D,,regular,2027-01-01T01:18:55.555307
+2027-01-01,,rybnik,Asteriks i Obeliks: Królestwo Nubii,Rybnik,15:40,2D,,regular,2027-01-01T01:18:55.555319
+2027-01-01,,rybnik,Kroniki lasu. Wildwood,Rybnik,16:00,2D,,regular,2027-01-01T01:18:55.555330
+2027-01-01,,rybnik,Angry Birds 3 Film,Rybnik,16:10,2D,,regular,2027-01-01T01:18:55.555342
+2027-01-01,,rybnik,Jumanji: Wielka ucieczka,Rybnik,16:30,2D,,regular,2027-01-01T01:18:55.555353
+2027-01-01,,rybnik,Avengers: Doomsday,Rybnik,16:40,2D,,regular,2027-01-01T01:18:55.555364
+2027-01-01,,rybnik,Ópi,Rybnik,17:10,2D,original,regular,2027-01-01T01:18:55.555375
+2027-01-01,,rybnik,Diuna: Część trzecia,Rybnik,17:40,2D,,regular,2027-01-01T01:18:55.555388
+2027-01-01,,rybnik,Adam,Rybnik,18:00,2D,original,regular,2027-01-01T01:18:55.555399
+2027-01-01,,rybnik,Przez ścianę,Rybnik,18:00,2D,original,regular,2027-01-01T01:18:55.555410
+2027-01-01,,rybnik,Werwulf,Rybnik,18:30,2D,,regular,2027-01-01T01:18:55.555421
+2027-01-01,,rybnik,Kroniki lasu. Wildwood,Rybnik,19:00,2D,,regular,2027-01-01T01:18:55.555432
+2027-01-01,,rybnik,Jumanji: Wielka ucieczka,Rybnik,19:15,2D,,regular,2027-01-01T01:18:55.555443
+2027-01-01,,rybnik,Ópi,Rybnik,19:30,2D,original,regular,2027-01-01T01:18:55.555454
+2027-01-01,,rybnik,Natura miłości,Rybnik,20:00,2D,,regular,2027-01-01T01:18:55.555465
+2027-01-01,,rybnik,Avengers: Doomsday,Rybnik,20:40,2D,,regular,2027-01-01T01:18:55.555476
+2027-01-01,,rybnik,Przez ścianę,Rybnik,20:50,2D,original,regular,2027-01-01T01:18:55.555486
+2027-01-01,,rybnik,Diuna: Część trzecia,Rybnik,21:00,2D,,regular,2027-01-01T01:18:55.555499
+2027-01-01,,rybnik,Debiut,Rybnik,21:20,2D,,regular,2027-01-01T01:18:55.555510
+2027-01-01,,rybnik,Ópi,Rybnik,21:50,2D,original,regular,2027-01-01T01:18:55.555520
+2027-01-01,,rybnik,Kroniki lasu. Wildwood,Rybnik,22:00,2D,,regular,2027-01-01T01:18:55.555531
+2027-01-01,,rybnik,Jumanji: Wielka ucieczka,Rybnik,22:00,2D,,regular,2027-01-01T01:18:55.555542
+2027-01-01,,sosnowiec,Wanda i jej banda,Sosnowiec,13:00,2D,,regular,2027-01-01T01:18:57.056637
+2027-01-01,,sosnowiec,Król Królów,Sosnowiec,13:15,2D,,regular,2027-01-01T01:18:57.056660
+2027-01-01,,sosnowiec,Diuna: Część trzecia,Sosnowiec,13:30,2D,,regular,2027-01-01T01:18:57.056674
+2027-01-01,,sosnowiec,Debiut,Sosnowiec,13:40,2D,,regular,2027-01-01T01:18:57.056685
+2027-01-01,,sosnowiec,Angry Birds 3 Film,Sosnowiec,13:50,2D,,regular,2027-01-01T01:18:57.056695
+2027-01-01,,sosnowiec,Avengers: Doomsday,Sosnowiec,14:15,2D,,regular,2027-01-01T01:18:57.056706
+2027-01-01,,sosnowiec,Kroniki lasu. Wildwood,Sosnowiec,14:30,2D,,regular,2027-01-01T01:18:57.056715
+2027-01-01,,sosnowiec,Jumanji: Wielka ucieczka,Sosnowiec,15:40,2D,,regular,2027-01-01T01:18:57.056725
+2027-01-01,,sosnowiec,Angry Birds 3 Film,Sosnowiec,16:10,2D,,regular,2027-01-01T01:18:57.056735
+2027-01-01,,sosnowiec,Natura miłości,Sosnowiec,16:20,2D,,regular,2027-01-01T01:18:57.056745
+2027-01-01,,sosnowiec,Diuna: Część trzecia,Sosnowiec,16:45,2D,,regular,2027-01-01T01:18:57.056756
+2027-01-01,,sosnowiec,Przez ścianę,Sosnowiec,17:30,2D,original,regular,2027-01-01T01:18:57.056766
+2027-01-01,,sosnowiec,Avengers: Doomsday,Sosnowiec,17:30,2D,,regular,2027-01-01T01:18:57.056776
+2027-01-01,,sosnowiec,Jumanji: Wielka ucieczka,Sosnowiec,18:20,2D,,regular,2027-01-01T01:18:57.056786
+2027-01-01,,sosnowiec,Werwulf,Sosnowiec,18:30,2D,,regular,2027-01-01T01:18:57.056795
+2027-01-01,,sosnowiec,Ópi,Sosnowiec,19:20,2D,original,regular,2027-01-01T01:18:57.056804
+2027-01-01,,sosnowiec,Diuna: Część trzecia,Sosnowiec,20:00,2D,,regular,2027-01-01T01:18:57.056815
+2027-01-01,,sosnowiec,Kroniki lasu. Wildwood,Sosnowiec,20:10,2D,,regular,2027-01-01T01:18:57.056825
+2027-01-01,,sosnowiec,Avengers: Doomsday,Sosnowiec,20:50,2D,,regular,2027-01-01T01:18:57.056834
+2027-01-01,,sosnowiec,Jumanji: Wielka ucieczka,Sosnowiec,21:10,2D,,regular,2027-01-01T01:18:57.056843
+2027-01-01,,sosnowiec,Debiut,Sosnowiec,21:20,2D,,regular,2027-01-01T01:18:57.056852
+2027-01-01,,sosnowiec,Ópi,Sosnowiec,21:40,2D,original,regular,2027-01-01T01:18:57.056861
+2027-01-01,,gdańsk,Król Królów,Starogard Gdański,13:00,2D,,regular,2027-01-01T01:18:58.380685
+2027-01-01,,gdańsk,Jumanji: Wielka ucieczka,Starogard Gdański,13:00,2D,,regular,2027-01-01T01:18:58.380708
+2027-01-01,,gdańsk,Kroniki lasu. Wildwood,Starogard Gdański,13:20,2D,,regular,2027-01-01T01:18:58.380719
+2027-01-01,,gdańsk,Avengers: Doomsday,Starogard Gdański,13:30,2D,,regular,2027-01-01T01:18:58.380730
+2027-01-01,,gdańsk,Diuna: Część trzecia,Starogard Gdański,13:45,2D,,regular,2027-01-01T01:18:58.380741
+2027-01-01,,gdańsk,Angry Birds 3 Film,Starogard Gdański,13:50,2D,,regular,2027-01-01T01:18:58.380752
+2027-01-01,,gdańsk,Kroniki lasu. Wildwood,Starogard Gdański,15:20,2D,,regular,2027-01-01T01:18:58.380761
+2027-01-01,,gdańsk,Avengers: Doomsday,Starogard Gdański,15:40,2D,,regular,2027-01-01T01:18:58.380771
+2027-01-01,,gdańsk,Angry Birds 3 Film,Starogard Gdański,16:10,2D,,regular,2027-01-01T01:18:58.380780
+2027-01-01,,gdańsk,Avengers: Doomsday,Starogard Gdański,16:30,2D,,regular,2027-01-01T01:18:58.380789
+2027-01-01,,gdańsk,Jumanji: Wielka ucieczka,Starogard Gdański,16:45,2D,,regular,2027-01-01T01:18:58.380798
+2027-01-01,,gdańsk,Diuna: Część trzecia,Starogard Gdański,17:00,2D,,regular,2027-01-01T01:18:58.380809
+2027-01-01,,gdańsk,Ópi,Starogard Gdański,18:15,2D,original,regular,2027-01-01T01:18:58.380818
+2027-01-01,,gdańsk,Werwulf,Starogard Gdański,18:30,2D,,regular,2027-01-01T01:18:58.380828
+2027-01-01,,gdańsk,Avengers: Doomsday,Starogard Gdański,18:50,2D,,regular,2027-01-01T01:18:58.380837
+2027-01-01,,gdańsk,Jumanji: Wielka ucieczka,Starogard Gdański,19:30,2D,,regular,2027-01-01T01:18:58.380847
+2027-01-01,,gdańsk,Przez ścianę,Starogard Gdański,19:40,2D,original,regular,2027-01-01T01:18:58.380856
+2027-01-01,,gdańsk,Diuna: Część trzecia,Starogard Gdański,20:15,2D,,regular,2027-01-01T01:18:58.380866
+2027-01-01,,gdańsk,Natura miłości,Starogard Gdański,20:30,2D,,regular,2027-01-01T01:18:58.380875
+2027-01-01,,gdańsk,Ópi,Starogard Gdański,21:10,2D,original,regular,2027-01-01T01:18:58.380885
+2027-01-01,,gdańsk,Avengers: Doomsday,Starogard Gdański,22:00,2D,,regular,2027-01-01T01:18:58.380894
+2027-01-01,,gdańsk,Jumanji: Wielka ucieczka,Starogard Gdański,22:15,2D,,regular,2027-01-01T01:18:58.380903
+2027-01-01,,gdańsk,Debiut,Starogard Gdański,22:20,2D,,regular,2027-01-01T01:18:58.380911
+2027-01-01,,toruń,Piesiul,Toruń - Czerwona Droga,13:00,2D,,regular,2027-01-01T01:19:00.059120
+2027-01-01,,toruń,Król Królów,Toruń - Czerwona Droga,13:10,2D,,regular,2027-01-01T01:19:00.059146
+2027-01-01,,toruń,Hokus: Królestwo magii,Toruń - Czerwona Droga,13:15,2D,,regular,2027-01-01T01:19:00.059158
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Czerwona Droga,13:20,2D,,regular,2027-01-01T01:19:00.059170
+2027-01-01,,toruń,Ópi,Toruń - Czerwona Droga,13:30,2D,original,regular,2027-01-01T01:19:00.059181
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,13:30,2D,,regular,2027-01-01T01:19:00.059193
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Czerwona Droga,13:40,2D,,regular,2027-01-01T01:19:00.059204
+2027-01-01,,toruń,Angry Birds 3 Film,Toruń - Czerwona Droga,13:50,2D,,regular,2027-01-01T01:19:00.059216
+2027-01-01,,toruń,Asteriks i Obeliks: Królestwo Nubii,Toruń - Czerwona Droga,13:50,2D,,regular,2027-01-01T01:19:00.059259
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,14:00,2D,,regular,2027-01-01T01:19:00.059275
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,14:15,3D,,regular,2027-01-01T01:19:00.059286
+2027-01-01,,toruń,Przez ścianę,Toruń - Czerwona Droga,14:30,2D,original,regular,2027-01-01T01:19:00.059297
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,15:00,2D,,regular,2027-01-01T01:19:00.059308
+2027-01-01,,toruń,Natura miłości,Toruń - Czerwona Droga,15:30,2D,,regular,2027-01-01T01:19:00.059319
+2027-01-01,,toruń,Ópi,Toruń - Czerwona Droga,15:45,2D,original,regular,2027-01-01T01:19:00.059329
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,15:45,2D,,regular,2027-01-01T01:19:00.059341
+2027-01-01,,toruń,Ebenezer Scrooge. Opowieść wigilijna,Toruń - Czerwona Droga,16:00,2D,,regular,2027-01-01T01:19:00.059352
+2027-01-01,,toruń,Angry Birds 3 Film,Toruń - Czerwona Droga,16:10,2D,,regular,2027-01-01T01:19:00.059363
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Czerwona Droga,16:20,2D,,regular,2027-01-01T01:19:00.059373
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Czerwona Droga,16:30,2D,,regular,2027-01-01T01:19:00.059383
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,16:45,2D,,regular,2027-01-01T01:19:00.059395
+2027-01-01,,toruń,Debiut,Toruń - Czerwona Droga,17:15,2D,,regular,2027-01-01T01:19:00.059405
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,17:15,2D,,regular,2027-01-01T01:19:00.059416
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,17:30,2D,,regular,2027-01-01T01:19:00.059427
+2027-01-01,,toruń,Adam,Toruń - Czerwona Droga,18:00,2D,original,regular,2027-01-01T01:19:00.059437
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,18:15,2D,,regular,2027-01-01T01:19:00.059448
+2027-01-01,,toruń,Werwulf,Toruń - Czerwona Droga,18:30,2D,,regular,2027-01-01T01:19:00.059458
+2027-01-01,,toruń,Przez ścianę,Toruń - Czerwona Droga,18:30,2D,original,regular,2027-01-01T01:19:00.059468
+2027-01-01,,toruń,Club Kid,Toruń - Czerwona Droga,18:40,2D,,regular,2027-01-01T01:19:00.059479
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,19:00,2D,,regular,2027-01-01T01:19:00.059490
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Czerwona Droga,19:15,2D,,regular,2027-01-01T01:19:00.059500
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Czerwona Droga,19:20,2D,,regular,2027-01-01T01:19:00.059511
+2027-01-01,,toruń,Ópi,Toruń - Czerwona Droga,19:45,2D,original,regular,2027-01-01T01:19:00.059520
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,20:00,2D,,regular,2027-01-01T01:19:00.059532
+2027-01-01,,toruń,Natura miłości,Toruń - Czerwona Droga,20:30,2D,,regular,2027-01-01T01:19:00.059542
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,20:30,2D,,regular,2027-01-01T01:19:00.059553
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Czerwona Droga,20:45,2D,,regular,2027-01-01T01:19:00.059563
+2027-01-01,,toruń,Przez ścianę,Toruń - Czerwona Droga,21:10,2D,original,regular,2027-01-01T01:19:00.059573
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,21:15,2D,,regular,2027-01-01T01:19:00.059583
+2027-01-01,,toruń,Club Kid,Toruń - Czerwona Droga,21:20,2D,,regular,2027-01-01T01:19:00.059593
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Czerwona Droga,21:30,2D,,regular,2027-01-01T01:19:00.059604
+2027-01-01,,toruń,Ópi,Toruń - Czerwona Droga,22:00,2D,original,regular,2027-01-01T01:19:00.059614
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Czerwona Droga,22:00,2D,,regular,2027-01-01T01:19:00.059624
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Czerwona Droga,22:15,2D,,regular,2027-01-01T01:19:00.059635
+2027-01-01,,toruń,Debiut,Toruń - Czerwona Droga,22:20,2D,,regular,2027-01-01T01:19:00.059645
+2027-01-01,,toruń,Asteriks i Obeliks: Królestwo Nubii,Toruń - Plaza,13:00,2D,,regular,2027-01-01T01:19:01.151181
+2027-01-01,,toruń,Król Królów,Toruń - Plaza,13:10,2D,,regular,2027-01-01T01:19:01.151205
+2027-01-01,,toruń,Angry Birds 3 Film,Toruń - Plaza,13:20,2D,,regular,2027-01-01T01:19:01.151217
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Plaza,13:30,2D,,regular,2027-01-01T01:19:01.151264
+2027-01-01,,toruń,Wanda i jej banda,Toruń - Plaza,13:30,2D,,regular,2027-01-01T01:19:01.151276
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Plaza,13:30,2D,,regular,2027-01-01T01:19:01.151286
+2027-01-01,,toruń,Piesiul,Toruń - Plaza,13:40,2D,,regular,2027-01-01T01:19:01.151296
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,14:00,2D,,regular,2027-01-01T01:19:01.151306
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,15:00,2D,,regular,2027-01-01T01:19:01.151315
+2027-01-01,,toruń,Przez ścianę,Toruń - Plaza,15:10,2D,original,regular,2027-01-01T01:19:01.151325
+2027-01-01,,toruń,Angry Birds 3 Film,Toruń - Plaza,15:40,2D,,regular,2027-01-01T01:19:01.151334
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Plaza,15:40,2D,,regular,2027-01-01T01:19:01.151344
+2027-01-01,,toruń,Ebenezer Scrooge. Opowieść wigilijna,Toruń - Plaza,15:50,2D,,regular,2027-01-01T01:19:01.151353
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Plaza,16:15,2D,,regular,2027-01-01T01:19:01.151362
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Plaza,16:45,2D,,regular,2027-01-01T01:19:01.151372
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,17:10,2D,,regular,2027-01-01T01:19:01.151382
+2027-01-01,,toruń,Kroniki lasu. Wildwood,Toruń - Plaza,17:50,2D,,regular,2027-01-01T01:19:01.151391
+2027-01-01,,toruń,Werwulf,Toruń - Plaza,18:00,2D,,regular,2027-01-01T01:19:01.151400
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,18:15,2D,,regular,2027-01-01T01:19:01.151409
+2027-01-01,,toruń,Adam,Toruń - Plaza,18:30,2D,original,regular,2027-01-01T01:19:01.151418
+2027-01-01,,toruń,Ópi,Toruń - Plaza,18:40,2D,original,regular,2027-01-01T01:19:01.151427
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Plaza,19:00,2D,,regular,2027-01-01T01:19:01.151436
+2027-01-01,,toruń,Diuna: Część trzecia,Toruń - Plaza,20:00,2D,,regular,2027-01-01T01:19:01.151446
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,20:20,2D,,regular,2027-01-01T01:19:01.151456
+2027-01-01,,toruń,Przez ścianę,Toruń - Plaza,20:45,2D,original,regular,2027-01-01T01:19:01.151465
+2027-01-01,,toruń,Natura miłości,Toruń - Plaza,20:50,2D,,regular,2027-01-01T01:19:01.151474
+2027-01-01,,toruń,Ópi,Toruń - Plaza,21:00,2D,original,regular,2027-01-01T01:19:01.151482
+2027-01-01,,toruń,Debiut,Toruń - Plaza,21:10,2D,,regular,2027-01-01T01:19:01.151491
+2027-01-01,,toruń,Avengers: Doomsday,Toruń - Plaza,21:30,2D,,regular,2027-01-01T01:19:01.151500
+2027-01-01,,toruń,Jumanji: Wielka ucieczka,Toruń - Plaza,21:40,2D,,regular,2027-01-01T01:19:01.151509
+2027-01-01,,wałbrzych,Piesiul,Wałbrzych,13:00,2D,,regular,2027-01-01T01:19:02.900322
+2027-01-01,,wałbrzych,Asteriks i Obeliks: Królestwo Nubii,Wałbrzych,13:15,2D,,regular,2027-01-01T01:19:02.900350
+2027-01-01,,wałbrzych,Wanda i jej banda,Wałbrzych,13:30,2D,,regular,2027-01-01T01:19:02.900363
+2027-01-01,,wałbrzych,Jumanji: Wielka ucieczka,Wałbrzych,13:45,2D,,regular,2027-01-01T01:19:02.900376
+2027-01-01,,wałbrzych,Angry Birds 3 Film,Wałbrzych,13:50,2D,,regular,2027-01-01T01:19:02.900388
+2027-01-01,,wałbrzych,Diuna: Część trzecia,Wałbrzych,13:50,2D,,regular,2027-01-01T01:19:02.900401
+2027-01-01,,wałbrzych,Avengers: Doomsday,Wałbrzych,14:15,2D,,regular,2027-01-01T01:19:02.900413
+2027-01-01,,wałbrzych,Król Królów,Wałbrzych,15:00,2D,,regular,2027-01-01T01:19:02.900425
+2027-01-01,,wałbrzych,Avengers: Doomsday,Wałbrzych,15:10,2D,,regular,2027-01-01T01:19:02.900436
+2027-01-01,,wałbrzych,Kroniki lasu. Wildwood,Wałbrzych,15:20,2D,,regular,2027-01-01T01:19:02.900448
+2027-01-01,,wałbrzych,Angry Birds 3 Film,Wałbrzych,16:10,2D,,regular,2027-01-01T01:19:02.900459
+2027-01-01,,wałbrzych,Jumanji: Wielka ucieczka,Wałbrzych,16:30,2D,,regular,2027-01-01T01:19:02.900470
+2027-01-01,,wałbrzych,Diuna: Część trzecia,Wałbrzych,17:10,2D,,regular,2027-01-01T01:19:02.900483
+2027-01-01,,wałbrzych,Debiut,Wałbrzych,17:15,2D,,regular,2027-01-01T01:19:02.900492
+2027-01-01,,wałbrzych,Przez ścianę,Wałbrzych,17:30,2D,original,regular,2027-01-01T01:19:02.900502
+2027-01-01,,wałbrzych,Werwulf,Wałbrzych,18:30,2D,,regular,2027-01-01T01:19:02.900511
+2027-01-01,,wałbrzych,Avengers: Doomsday,Wałbrzych,18:30,2D,,regular,2027-01-01T01:19:02.900520
+2027-01-01,,wałbrzych,Kroniki lasu. Wildwood,Wałbrzych,18:30,2D,,regular,2027-01-01T01:19:02.900529
+2027-01-01,,wałbrzych,Jumanji: Wielka ucieczka,Wałbrzych,19:15,2D,,regular,2027-01-01T01:19:02.900538
+2027-01-01,,wałbrzych,Ópi,Wałbrzych,19:45,2D,original,regular,2027-01-01T01:19:02.900547
+2027-01-01,,wałbrzych,Natura miłości,Wałbrzych,20:15,2D,,regular,2027-01-01T01:19:02.900556
+2027-01-01,,wałbrzych,Diuna: Część trzecia,Wałbrzych,20:30,2D,,regular,2027-01-01T01:19:02.900566
+2027-01-01,,wałbrzych,Diuna: Część trzecia,Wałbrzych,21:20,2D,,regular,2027-01-01T01:19:02.900575
+2027-01-01,,wałbrzych,Kroniki lasu. Wildwood,Wałbrzych,21:30,2D,,regular,2027-01-01T01:19:02.900584
+2027-01-01,,wałbrzych,Avengers: Doomsday,Wałbrzych,21:45,2D,,regular,2027-01-01T01:19:02.900593
+2027-01-01,,wałbrzych,Jumanji: Wielka ucieczka,Wałbrzych,22:00,2D,,regular,2027-01-01T01:19:02.900601
+2027-01-01,,wałbrzych,Ópi,Wałbrzych,22:00,2D,original,regular,2027-01-01T01:19:02.900609
+2027-01-01,,warszawa,Piesiul,Warszawa -  Arkadia,13:00,2D,,regular,2027-01-01T01:19:04.402344
+2027-01-01,,warszawa,Król Królów,Warszawa -  Arkadia,13:00,2D,,regular,2027-01-01T01:19:04.402366
+2027-01-01,,warszawa,Hokus: Królestwo magii,Warszawa -  Arkadia,13:00,2D,,regular,2027-01-01T01:19:04.402377
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,13:00,4DX,,regular,2027-01-01T01:19:04.402386
+2027-01-01,,warszawa,Ópi,Warszawa -  Arkadia,13:00,2D,original,regular,2027-01-01T01:19:04.402395
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka ukraiński dubbi,Warszawa -  Arkadia,13:10,2D,,regular,2027-01-01T01:19:04.402406
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa -  Arkadia,13:20,2D,,regular,2027-01-01T01:19:04.402417
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa -  Arkadia,13:20,2D,,regular,2027-01-01T01:19:04.402426
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa -  Arkadia,13:40,2D,,regular,2027-01-01T01:19:04.402434
+2027-01-01,,warszawa,Przez ścianę,Warszawa -  Arkadia,13:40,2D,original,regular,2027-01-01T01:19:04.402443
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,13:45,2D,,regular,2027-01-01T01:19:04.402453
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,13:50,2D,,regular,2027-01-01T01:19:04.402464
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,14:00,2D,,regular,2027-01-01T01:19:04.402474
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,14:15,2D,,regular,2027-01-01T01:19:04.402482
+2027-01-01,,warszawa,Natura miłości,Warszawa -  Arkadia,14:50,2D,,regular,2027-01-01T01:19:04.402491
+2027-01-01,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa -  Arkadia,15:00,2D,dubbing,regular,2027-01-01T01:19:04.402501
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,15:10,2D,,regular,2027-01-01T01:19:04.402511
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,15:10,2D,,regular,2027-01-01T01:19:04.402520
+2027-01-01,,warszawa,Król Królów,Warszawa -  Arkadia,15:20,2D,,regular,2027-01-01T01:19:04.402528
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,15:30,2D,,regular,2027-01-01T01:19:04.402538
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa -  Arkadia,15:40,2D,,regular,2027-01-01T01:19:04.402546
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,15:45,4DX,,regular,2027-01-01T01:19:04.402554
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka ukraiński dubbi,Warszawa -  Arkadia,15:50,2D,,regular,2027-01-01T01:19:04.402564
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa -  Arkadia,16:20,2D,,regular,2027-01-01T01:19:04.402572
+2027-01-01,,warszawa,Przez ścianę,Warszawa -  Arkadia,16:30,2D,original,regular,2027-01-01T01:19:04.402581
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,17:00,2D,,regular,2027-01-01T01:19:04.402590
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,17:00,2D,,regular,2027-01-01T01:19:04.402599
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,17:10,2D,,regular,2027-01-01T01:19:04.402609
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,17:15,2D,,regular,2027-01-01T01:19:04.402619
+2027-01-01,,warszawa,Club Kid,Warszawa -  Arkadia,17:30,2D,,regular,2027-01-01T01:19:04.402627
+2027-01-01,,warszawa,Natura miłości,Warszawa -  Arkadia,17:50,2D,,regular,2027-01-01T01:19:04.402636
+2027-01-01,,warszawa,Ópi,Warszawa -  Arkadia,17:50,2D,original,regular,2027-01-01T01:19:04.402644
+2027-01-01,,warszawa,Werwulf,Warszawa -  Arkadia,18:00,2D,,regular,2027-01-01T01:19:04.402652
+2027-01-01,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa -  Arkadia,18:15,2D,dubbing,regular,2027-01-01T01:19:04.402661
+2027-01-01,,warszawa,Adam,Warszawa -  Arkadia,18:30,2D,original,regular,2027-01-01T01:19:04.402670
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,18:30,2D,,regular,2027-01-01T01:19:04.402680
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,18:45,2D,,regular,2027-01-01T01:19:04.402689
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,19:00,4DX,,regular,2027-01-01T01:19:04.402697
+2027-01-01,,warszawa,Debiut,Warszawa -  Arkadia,19:10,2D,,regular,2027-01-01T01:19:04.402705
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa -  Arkadia,19:20,2D,,regular,2027-01-01T01:19:04.402714
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,19:45,2D,,regular,2027-01-01T01:19:04.402722
+2027-01-01,,warszawa,Club Kid,Warszawa -  Arkadia,20:10,2D,,regular,2027-01-01T01:19:04.402730
+2027-01-01,,warszawa,Ópi,Warszawa -  Arkadia,20:10,2D,original,regular,2027-01-01T01:19:04.402738
+2027-01-01,,warszawa,Diuna: Część trzecia ukraiński dubbing,Warszawa -  Arkadia,20:20,2D,dubbing,regular,2027-01-01T01:19:04.402748
+2027-01-01,,warszawa,Przez ścianę,Warszawa -  Arkadia,20:30,2D,original,regular,2027-01-01T01:19:04.402756
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,20:30,2D,,regular,2027-01-01T01:19:04.402766
+2027-01-01,,warszawa,Natura miłości,Warszawa -  Arkadia,20:50,2D,,regular,2027-01-01T01:19:04.402774
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,20:50,2D,,regular,2027-01-01T01:19:04.402783
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa -  Arkadia,21:00,2D,,regular,2027-01-01T01:19:04.402792
+2027-01-01,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa -  Arkadia,21:30,2D,dubbing,regular,2027-01-01T01:19:04.402801
+2027-01-01,,warszawa,Debiut,Warszawa -  Arkadia,21:40,2D,,regular,2027-01-01T01:19:04.402809
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,21:50,2D,,regular,2027-01-01T01:19:04.402818
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa -  Arkadia,22:00,2D,,regular,2027-01-01T01:19:04.402827
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa -  Arkadia,22:15,4DX,,regular,2027-01-01T01:19:04.402835
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa -  Arkadia,22:20,2D,,regular,2027-01-01T01:19:04.402843
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa -  Arkadia,22:30,2D,,regular,2027-01-01T01:19:04.402852
+2027-01-01,,warszawa,Ópi,Warszawa -  Arkadia,22:30,2D,original,regular,2027-01-01T01:19:04.402859
+2027-01-01,,warszawa,Piesiul,Warszawa - Bemowo,13:00,2D,,regular,2027-01-01T01:19:05.997603
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Bemowo,13:00,2D,,regular,2027-01-01T01:19:05.997627
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Bemowo,13:10,2D,original,regular,2027-01-01T01:19:05.997640
+2027-01-01,,warszawa,Król Królów,Warszawa - Bemowo,13:10,2D,,regular,2027-01-01T01:19:05.997651
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,13:15,2D,,regular,2027-01-01T01:19:05.997662
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Bemowo,13:30,2D,,regular,2027-01-01T01:19:05.997671
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Bemowo,13:40,2D,,regular,2027-01-01T01:19:05.997681
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,13:45,2D,,regular,2027-01-01T01:19:05.997692
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Bemowo,13:50,2D,,regular,2027-01-01T01:19:05.997703
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Bemowo,14:00,2D,,regular,2027-01-01T01:19:05.997713
+2027-01-01,,warszawa,Hokus: Królestwo magii,Warszawa - Bemowo,14:30,2D,,regular,2027-01-01T01:19:05.997723
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,15:00,2D,,regular,2027-01-01T01:19:05.997734
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Bemowo,15:10,2D,,regular,2027-01-01T01:19:05.997743
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,15:30,2D,,regular,2027-01-01T01:19:05.997752
+2027-01-01,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Bemowo,15:50,2D,,regular,2027-01-01T01:19:05.997762
+2027-01-01,,warszawa,Ópi,Warszawa - Bemowo,16:00,2D,original,regular,2027-01-01T01:19:05.997771
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Bemowo,16:10,2D,,regular,2027-01-01T01:19:05.997781
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Bemowo,16:15,2D,original,regular,2027-01-01T01:19:05.997790
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,16:30,2D,,regular,2027-01-01T01:19:05.997800
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Bemowo,16:45,2D,,regular,2027-01-01T01:19:05.997809
+2027-01-01,,warszawa,Natura miłości,Warszawa - Bemowo,17:00,2D,,regular,2027-01-01T01:19:05.997818
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,17:00,2D,,regular,2027-01-01T01:19:05.997829
+2027-01-01,,warszawa,Adam,Warszawa - Bemowo,18:00,2D,original,regular,2027-01-01T01:19:05.997838
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Bemowo,18:10,2D,,regular,2027-01-01T01:19:05.997847
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,18:15,2D,,regular,2027-01-01T01:19:05.997857
+2027-01-01,,warszawa,Ópi,Warszawa - Bemowo,18:20,2D,original,regular,2027-01-01T01:19:05.997865
+2027-01-01,,warszawa,Werwulf,Warszawa - Bemowo,18:30,2D,,regular,2027-01-01T01:19:05.997875
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,18:45,2D,,regular,2027-01-01T01:19:05.997884
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Bemowo,19:00,2D,original,regular,2027-01-01T01:19:05.997893
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Bemowo,19:30,2D,,regular,2027-01-01T01:19:05.997902
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,19:45,2D,,regular,2027-01-01T01:19:05.997911
+2027-01-01,,warszawa,Natura miłości,Warszawa - Bemowo,20:00,2D,,regular,2027-01-01T01:19:05.997920
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,20:15,2D,,regular,2027-01-01T01:19:05.997930
+2027-01-01,,warszawa,Debiut,Warszawa - Bemowo,20:30,2D,,regular,2027-01-01T01:19:05.997939
+2027-01-01,,warszawa,Ópi,Warszawa - Bemowo,20:40,2D,original,regular,2027-01-01T01:19:05.997947
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Bemowo,21:10,2D,,regular,2027-01-01T01:19:05.997955
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Bemowo,21:15,2D,,regular,2027-01-01T01:19:05.997964
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Bemowo,21:30,2D,,regular,2027-01-01T01:19:05.997974
+2027-01-01,,warszawa,Debiut,Warszawa - Bemowo,21:45,2D,,regular,2027-01-01T01:19:05.997982
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Bemowo,22:00,2D,,regular,2027-01-01T01:19:05.997991
+2027-01-01,,warszawa,Wiklinowy mąż,Warszawa - Bemowo,22:15,2D,,regular,2027-01-01T01:19:05.998001
+2027-01-01,,warszawa,Król Królów,Warszawa - Białołęka Galeria Północna,13:00,2D,,regular,2027-01-01T01:19:07.367519
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Białołęka Galeria Północna,13:00,2D,,regular,2027-01-01T01:19:07.367547
+2027-01-01,,warszawa,Ópi,Warszawa - Białołęka Galeria Północna,13:00,2D,original,regular,2027-01-01T01:19:07.367562
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,13:20,Dolby Atmos,,regular,2027-01-01T01:19:07.367578
+2027-01-01,,warszawa,Piesiul,Warszawa - Białołęka Galeria Północna,13:20,2D,,regular,2027-01-01T01:19:07.367591
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Białołęka Galeria Północna,13:30,2D,original,regular,2027-01-01T01:19:07.367604
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Białołęka Galeria Północna,13:45,2D,,regular,2027-01-01T01:19:07.367617
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Białołęka Galeria Północna,13:50,2D,,regular,2027-01-01T01:19:07.367630
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Białołęka Galeria Północna,13:50,2D,,regular,2027-01-01T01:19:07.367641
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,14:00,2D,,regular,2027-01-01T01:19:07.367655
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,14:10,2D,,regular,2027-01-01T01:19:07.367667
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka ukraiński dubbi,Warszawa - Białołęka Galeria Północna,15:20,2D,,regular,2027-01-01T01:19:07.367680
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,15:20,3D,,regular,2027-01-01T01:19:07.367691
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,15:30,2D,,regular,2027-01-01T01:19:07.367703
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Białołęka Galeria Północna,15:30,2D,,regular,2027-01-01T01:19:07.367716
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Białołęka Galeria Północna,16:00,2D,,regular,2027-01-01T01:19:07.367728
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Białołęka Galeria Północna,16:10,2D,,regular,2027-01-01T01:19:07.367739
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Białołęka Galeria Północna,16:15,2D,original,regular,2027-01-01T01:19:07.367750
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Białołęka Galeria Północna,16:30,2D,,regular,2027-01-01T01:19:07.367761
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,16:40,Dolby Atmos,,regular,2027-01-01T01:19:07.367775
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,17:15,2D,,regular,2027-01-01T01:19:07.367788
+2027-01-01,,warszawa,Natura miłości,Warszawa - Białołęka Galeria Północna,17:20,2D,,regular,2027-01-01T01:19:07.367799
+2027-01-01,,warszawa,Adam,Warszawa - Białołęka Galeria Północna,18:00,2D,original,regular,2027-01-01T01:19:07.367811
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Białołęka Galeria Północna,18:10,2D,,regular,2027-01-01T01:19:07.367821
+2027-01-01,,warszawa,Werwulf,Warszawa - Białołęka Galeria Północna,18:30,2D,,regular,2027-01-01T01:19:07.367830
+2027-01-01,,warszawa,Ópi,Warszawa - Białołęka Galeria Północna,18:30,2D,original,regular,2027-01-01T01:19:07.367838
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,18:45,2D,,regular,2027-01-01T01:19:07.367848
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Białołęka Galeria Północna,19:00,2D,,regular,2027-01-01T01:19:07.367857
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Białołęka Galeria Północna,19:00,2D,original,regular,2027-01-01T01:19:07.367866
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Białołęka Galeria Północna,19:15,2D,,regular,2027-01-01T01:19:07.367876
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,20:00,Dolby Atmos,,regular,2027-01-01T01:19:07.367887
+2027-01-01,,warszawa,Natura miłości,Warszawa - Białołęka Galeria Północna,20:20,2D,,regular,2027-01-01T01:19:07.367895
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,20:30,2D,,regular,2027-01-01T01:19:07.367905
+2027-01-01,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Białołęka Galeria Północna,20:40,2D,dubbing,regular,2027-01-01T01:19:07.367915
+2027-01-01,,warszawa,Debiut,Warszawa - Białołęka Galeria Północna,20:50,2D,,regular,2027-01-01T01:19:07.367924
+2027-01-01,,warszawa,Ópi,Warszawa - Białołęka Galeria Północna,20:50,2D,original,regular,2027-01-01T01:19:07.367932
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Białołęka Galeria Północna,21:20,2D,,regular,2027-01-01T01:19:07.367942
+2027-01-01,,warszawa,Ópi,Warszawa - Białołęka Galeria Północna,21:45,2D,original,regular,2027-01-01T01:19:07.367951
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Białołęka Galeria Północna,22:00,2D,,regular,2027-01-01T01:19:07.367961
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Białołęka Galeria Północna,22:00,2D,,regular,2027-01-01T01:19:07.367977
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Białołęka Galeria Północna,22:00,2D,,regular,2027-01-01T01:19:07.367986
+2027-01-01,,warszawa,Król Królów,Warszawa - Janki,13:00,2D,,regular,2027-01-01T01:19:08.806506
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Janki,13:00,2D,,regular,2027-01-01T01:19:08.806530
+2027-01-01,,warszawa,Hokus: Królestwo magii,Warszawa - Janki,13:00,2D,,regular,2027-01-01T01:19:08.806542
+2027-01-01,,warszawa,Piesiul,Warszawa - Janki,13:10,2D,,regular,2027-01-01T01:19:08.806553
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,13:30,2D,,regular,2027-01-01T01:19:08.806564
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Janki,13:30,2D,,regular,2027-01-01T01:19:08.806573
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,13:45,2D,,regular,2027-01-01T01:19:08.806584
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Janki,13:45,2D,,regular,2027-01-01T01:19:08.806594
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Janki,13:50,2D,,regular,2027-01-01T01:19:08.806604
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Janki,14:50,2D,,regular,2027-01-01T01:19:08.806613
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,15:00,2D,,regular,2027-01-01T01:19:08.806624
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,15:15,2D,,regular,2027-01-01T01:19:08.806633
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Janki,15:20,2D,original,regular,2027-01-01T01:19:08.806643
+2027-01-01,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Janki,15:30,2D,,regular,2027-01-01T01:19:08.806654
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Janki,16:00,2D,,regular,2027-01-01T01:19:08.806663
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Janki,16:10,2D,,regular,2027-01-01T01:19:08.806673
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Janki,16:30,2D,,regular,2027-01-01T01:19:08.806682
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,16:45,2D,,regular,2027-01-01T01:19:08.806691
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,17:00,2D,,regular,2027-01-01T01:19:08.806701
+2027-01-01,,warszawa,Ópi,Warszawa - Janki,17:40,2D,original,regular,2027-01-01T01:19:08.806710
+2027-01-01,,warszawa,Natura miłości,Warszawa - Janki,17:50,2D,,regular,2027-01-01T01:19:08.806720
+2027-01-01,,warszawa,Adam,Warszawa - Janki,18:00,2D,original,regular,2027-01-01T01:19:08.806729
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,18:15,2D,,regular,2027-01-01T01:19:08.806739
+2027-01-01,,warszawa,Werwulf,Warszawa - Janki,18:30,2D,,regular,2027-01-01T01:19:08.806748
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,18:30,2D,,regular,2027-01-01T01:19:08.806757
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Janki,18:40,2D,,regular,2027-01-01T01:19:08.806766
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Janki,19:15,2D,,regular,2027-01-01T01:19:08.806776
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,20:00,2D,,regular,2027-01-01T01:19:08.806785
+2027-01-01,,warszawa,Ópi,Warszawa - Janki,20:00,2D,original,regular,2027-01-01T01:19:08.806793
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,20:15,2D,,regular,2027-01-01T01:19:08.806803
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Janki,20:30,2D,original,regular,2027-01-01T01:19:08.806812
+2027-01-01,,warszawa,Natura miłości,Warszawa - Janki,20:50,2D,,regular,2027-01-01T01:19:08.806821
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Janki,21:10,2D,,regular,2027-01-01T01:19:08.806830
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Janki,21:30,2D,,regular,2027-01-01T01:19:08.806840
+2027-01-01,,warszawa,Debiut,Warszawa - Janki,21:40,2D,,regular,2027-01-01T01:19:08.806849
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Janki,21:45,2D,,regular,2027-01-01T01:19:08.806858
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Janki,22:00,2D,,regular,2027-01-01T01:19:08.806866
+2027-01-01,,warszawa,Ópi,Warszawa - Janki,22:20,2D,original,regular,2027-01-01T01:19:08.806875
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Mokotów,13:00,2D,,regular,2027-01-01T01:19:10.542801
+2027-01-01,,warszawa,Piesiul,Warszawa - Mokotów,13:00,2D,,regular,2027-01-01T01:19:10.542826
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,13:00,2D,,regular,2027-01-01T01:19:10.542839
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka ukraiński dubbi,Warszawa - Mokotów,13:00,2D,,regular,2027-01-01T01:19:10.542852
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Mokotów,13:10,2D,,regular,2027-01-01T01:19:10.542862
+2027-01-01,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Mokotów,13:20,2D,,regular,2027-01-01T01:19:10.542873
+2027-01-01,,warszawa,Król Królów,Warszawa - Mokotów,13:40,2D,,regular,2027-01-01T01:19:10.542882
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Mokotów,13:45,2D,,regular,2027-01-01T01:19:10.542892
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Mokotów,13:50,2D,,regular,2027-01-01T01:19:10.542903
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,13:50,2D,,regular,2027-01-01T01:19:10.542914
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,14:00,2D,,regular,2027-01-01T01:19:10.542925
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Mokotów,14:20,2D,original,regular,2027-01-01T01:19:10.542935
+2027-01-01,,warszawa,Natura miłości,Warszawa - Mokotów,14:30,2D,,regular,2027-01-01T01:19:10.542945
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Mokotów,14:40,ScreenX,,regular,2027-01-01T01:19:10.542953
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,14:45,2D,,regular,2027-01-01T01:19:10.542963
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Mokotów,15:20,2D,,regular,2027-01-01T01:19:10.542973
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,15:30,2D,,regular,2027-01-01T01:19:10.542983
+2027-01-01,,warszawa,Ópi,Warszawa - Mokotów,15:50,2D,original,regular,2027-01-01T01:19:10.542992
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Mokotów,16:00,2D,,regular,2027-01-01T01:19:10.543002
+2027-01-01,,warszawa,Król Królów,Warszawa - Mokotów,16:00,2D,,regular,2027-01-01T01:19:10.543011
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Mokotów,16:10,2D,,regular,2027-01-01T01:19:10.543020
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,16:15,2D,,regular,2027-01-01T01:19:10.543030
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Mokotów,16:30,2D,,regular,2027-01-01T01:19:10.543039
+2027-01-01,,warszawa,Debiut,Warszawa - Mokotów,17:00,2D,,regular,2027-01-01T01:19:10.543048
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,17:10,2D,,regular,2027-01-01T01:19:10.543058
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,17:15,2D,,regular,2027-01-01T01:19:10.543069
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,17:30,ScreenX,,regular,2027-01-01T01:19:10.543077
+2027-01-01,,warszawa,Ópi,Warszawa - Mokotów,17:30,2D,original,regular,2027-01-01T01:19:10.543086
+2027-01-01,,warszawa,Adam,Warszawa - Mokotów,18:00,2D,original,regular,2027-01-01T01:19:10.543095
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,18:00,2D,,regular,2027-01-01T01:19:10.543105
+2027-01-01,,warszawa,Club Kid,Warszawa - Mokotów,18:10,2D,,regular,2027-01-01T01:19:10.543115
+2027-01-01,,warszawa,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Warszawa - Mokotów,18:20,2D,original,regular,2027-01-01T01:19:10.543125
+2027-01-01,,warszawa,Werwulf,Warszawa - Mokotów,18:30,2D,,regular,2027-01-01T01:19:10.543134
+2027-01-01,,warszawa,Natura miłości,Warszawa - Mokotów,18:50,2D,,regular,2027-01-01T01:19:10.543143
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Mokotów,19:00,2D,,regular,2027-01-01T01:19:10.543153
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Mokotów,19:15,2D,,regular,2027-01-01T01:19:10.543163
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,19:30,2D,,regular,2027-01-01T01:19:10.543173
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Mokotów,19:30,2D,original,regular,2027-01-01T01:19:10.543182
+2027-01-01,,warszawa,Ópi,Warszawa - Mokotów,19:50,2D,original,regular,2027-01-01T01:19:10.543191
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Mokotów,20:30,2D,,regular,2027-01-01T01:19:10.543201
+2027-01-01,,warszawa,Athimanoharam,Warszawa - Mokotów,20:30,2D,,regular,2027-01-01T01:19:10.543211
+2027-01-01,,warszawa,Avengers: Doomsday ukraiński dubbing,Warszawa - Mokotów,20:35,2D,dubbing,regular,2027-01-01T01:19:10.543234
+2027-01-01,,warszawa,Athimanoharam,Warszawa - Mokotów,20:40,2D,,regular,2027-01-01T01:19:10.543245
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,20:45,ScreenX,,regular,2027-01-01T01:19:10.543254
+2027-01-01,,warszawa,Club Kid,Warszawa - Mokotów,21:00,2D,,regular,2027-01-01T01:19:10.543263
+2027-01-01,,warszawa,KING,Warszawa - Mokotów,21:10,2D,,regular,2027-01-01T01:19:10.543273
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,21:15,2D,,regular,2027-01-01T01:19:10.543282
+2027-01-01,,warszawa,Natura miłości,Warszawa - Mokotów,21:50,2D,,regular,2027-01-01T01:19:10.543291
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Mokotów,22:00,2D,,regular,2027-01-01T01:19:10.543300
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Mokotów,22:00,2D,,regular,2027-01-01T01:19:10.543309
+2027-01-01,,warszawa,Ópi,Warszawa - Mokotów,22:10,2D,original,regular,2027-01-01T01:19:10.543318
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Mokotów,22:10,2D,original,regular,2027-01-01T01:19:10.543327
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Mokotów,22:30,2D,,regular,2027-01-01T01:19:10.543336
+2027-01-01,,warszawa,Król Królów,Warszawa - Promenada,13:00,2D,,regular,2027-01-01T01:19:11.993940
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Promenada,13:10,2D,,regular,2027-01-01T01:19:11.993965
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Promenada,13:10,2D,,regular,2027-01-01T01:19:11.993978
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,13:15,2D,,regular,2027-01-01T01:19:11.993990
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Promenada,13:15,2D,,regular,2027-01-01T01:19:11.994000
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Promenada,13:30,2D,,regular,2027-01-01T01:19:11.994009
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,13:45,2D,,regular,2027-01-01T01:19:11.994021
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Promenada,13:50,2D,,regular,2027-01-01T01:19:11.994032
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,14:00,2D,,regular,2027-01-01T01:19:11.994042
+2027-01-01,,warszawa,Igrzyska śmierci: Wschód słońca w dniu dożynek,Warszawa - Promenada,14:10,2D,,regular,2027-01-01T01:19:11.994053
+2027-01-01,,warszawa,Piesiul,Warszawa - Promenada,14:10,2D,,regular,2027-01-01T01:19:11.994063
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,14:45,3D,,regular,2027-01-01T01:19:11.994072
+2027-01-01,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Promenada,15:00,2D,,regular,2027-01-01T01:19:11.994083
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Promenada,15:15,2D,original,regular,2027-01-01T01:19:11.994093
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,15:20,2D,,regular,2027-01-01T01:19:11.994104
+2027-01-01,,warszawa,Ópi,Warszawa - Promenada,15:45,2D,original,regular,2027-01-01T01:19:11.994113
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Promenada,16:00,2D,,regular,2027-01-01T01:19:11.994123
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Promenada,16:10,2D,,regular,2027-01-01T01:19:11.994133
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Promenada,16:10,2D,,regular,2027-01-01T01:19:11.994143
+2027-01-01,,warszawa,Club Kid,Warszawa - Promenada,16:15,2D,,regular,2027-01-01T01:19:11.994153
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,16:30,2D,,regular,2027-01-01T01:19:11.994163
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,17:00,2D,,regular,2027-01-01T01:19:11.994174
+2027-01-01,,warszawa,Natura miłości,Warszawa - Promenada,17:10,2D,,regular,2027-01-01T01:19:11.994183
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,17:15,2D,,regular,2027-01-01T01:19:11.994193
+2027-01-01,,warszawa,Debiut,Warszawa - Promenada,17:30,2D,,regular,2027-01-01T01:19:11.994202
+2027-01-01,,warszawa,Adam,Warszawa - Promenada,18:00,2D,original,regular,2027-01-01T01:19:11.994212
+2027-01-01,,warszawa,Ópi,Warszawa - Promenada,18:00,2D,original,regular,2027-01-01T01:19:11.994234
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,18:15,2D,,regular,2027-01-01T01:19:11.994246
+2027-01-01,,warszawa,Werwulf,Warszawa - Promenada,18:30,2D,,regular,2027-01-01T01:19:11.994255
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,18:30,2D,,regular,2027-01-01T01:19:11.994266
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Promenada,18:45,2D,,regular,2027-01-01T01:19:11.994275
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Promenada,19:00,2D,original,regular,2027-01-01T01:19:11.994285
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Promenada,19:10,2D,,regular,2027-01-01T01:19:11.994294
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,19:45,2D,,regular,2027-01-01T01:19:11.994305
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Promenada,20:00,2D,,regular,2027-01-01T01:19:11.994314
+2027-01-01,,warszawa,Club Kid,Warszawa - Promenada,20:10,2D,,regular,2027-01-01T01:19:11.994324
+2027-01-01,,warszawa,Ópi,Warszawa - Promenada,20:15,2D,original,regular,2027-01-01T01:19:11.994332
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,20:15,2D,,regular,2027-01-01T01:19:11.994343
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,20:30,2D,,regular,2027-01-01T01:19:11.994353
+2027-01-01,,warszawa,Natura miłości,Warszawa - Promenada,20:40,2D,,regular,2027-01-01T01:19:11.994362
+2027-01-01,,warszawa,Debiut,Warszawa - Promenada,21:15,2D,,regular,2027-01-01T01:19:11.994370
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Promenada,21:30,2D,,regular,2027-01-01T01:19:11.994380
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Promenada,21:30,2D,,regular,2027-01-01T01:19:11.994390
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Promenada,21:40,2D,,regular,2027-01-01T01:19:11.994400
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Promenada,21:45,2D,original,regular,2027-01-01T01:19:11.994409
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Promenada,22:10,2D,,regular,2027-01-01T01:19:11.994418
+2027-01-01,,warszawa,Ópi,Warszawa - Promenada,22:30,2D,original,regular,2027-01-01T01:19:11.994427
+2027-01-01,,warszawa,Ebenezer Scrooge. Opowieść wigilijna,Warszawa - Sadyba,13:00,2D,,regular,2027-01-01T01:19:13.218640
+2027-01-01,,warszawa,Wanda i jej banda,Warszawa - Sadyba,13:00,2D,,regular,2027-01-01T01:19:13.218668
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,13:10,2D,,regular,2027-01-01T01:19:13.218684
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,13:10,2D,,regular,2027-01-01T01:19:13.218698
+2027-01-01,,warszawa,Asteriks i Obeliks: Królestwo Nubii,Warszawa - Sadyba,13:15,2D,,regular,2027-01-01T01:19:13.218712
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,13:15,IMAX,,regular,2027-01-01T01:19:13.218721
+2027-01-01,,warszawa,Piesiul,Warszawa - Sadyba,13:30,2D,,regular,2027-01-01T01:19:13.218733
+2027-01-01,,warszawa,Król Królów,Warszawa - Sadyba,13:30,2D,,regular,2027-01-01T01:19:13.218745
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,13:45,2D,,regular,2027-01-01T01:19:13.218756
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Sadyba,13:50,2D,,regular,2027-01-01T01:19:13.218769
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Sadyba,13:50,2D,,regular,2027-01-01T01:19:13.218780
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,14:00,2D,,regular,2027-01-01T01:19:13.218794
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,14:20,2D,,regular,2027-01-01T01:19:13.218806
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,14:30,2D,,regular,2027-01-01T01:19:13.218815
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,15:30,2D,,regular,2027-01-01T01:19:13.218825
+2027-01-01,,warszawa,Debiut,Warszawa - Sadyba,15:40,2D,,regular,2027-01-01T01:19:13.218834
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,15:40,2D,,regular,2027-01-01T01:19:13.218843
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Sadyba,16:00,2D,original,regular,2027-01-01T01:19:13.218853
+2027-01-01,,warszawa,Angry Birds 3 Film,Warszawa - Sadyba,16:10,2D,,regular,2027-01-01T01:19:13.218863
+2027-01-01,,warszawa,Ópi,Warszawa - Sadyba,16:20,2D,original,regular,2027-01-01T01:19:13.218872
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,16:30,2D,,regular,2027-01-01T01:19:13.218881
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,16:30,2D,,regular,2027-01-01T01:19:13.218890
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,16:30,IMAX,,regular,2027-01-01T01:19:13.218897
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Sadyba,17:00,2D,,regular,2027-01-01T01:19:13.218907
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,17:20,2D,,regular,2027-01-01T01:19:13.218916
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,17:20,2D,,regular,2027-01-01T01:19:13.218926
+2027-01-01,,warszawa,Natura miłości,Warszawa - Sadyba,17:30,2D,,regular,2027-01-01T01:19:13.218936
+2027-01-01,,warszawa,Adam,Warszawa - Sadyba,18:00,2D,original,regular,2027-01-01T01:19:13.218945
+2027-01-01,,warszawa,Werwulf,Warszawa - Sadyba,18:30,2D,,regular,2027-01-01T01:19:13.218954
+2027-01-01,,warszawa,Ópi,Warszawa - Sadyba,18:40,2D,original,regular,2027-01-01T01:19:13.218962
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,18:45,2D,,regular,2027-01-01T01:19:13.218972
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Sadyba,18:50,2D,original,regular,2027-01-01T01:19:13.218981
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,19:00,2D,,regular,2027-01-01T01:19:13.218990
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,19:15,2D,,regular,2027-01-01T01:19:13.218998
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,19:45,IMAX,,regular,2027-01-01T01:19:13.219005
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,19:50,2D,,regular,2027-01-01T01:19:13.219015
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,20:10,2D,,regular,2027-01-01T01:19:13.219023
+2027-01-01,,warszawa,Kroniki lasu. Wildwood,Warszawa - Sadyba,20:10,2D,,regular,2027-01-01T01:19:13.219032
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,20:30,2D,,regular,2027-01-01T01:19:13.219041
+2027-01-01,,warszawa,Natura miłości,Warszawa - Sadyba,20:40,2D,,regular,2027-01-01T01:19:13.219050
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,20:40,2D,,regular,2027-01-01T01:19:13.219060
+2027-01-01,,warszawa,Ópi,Warszawa - Sadyba,21:00,2D,original,regular,2027-01-01T01:19:13.219069
+2027-01-01,,warszawa,Debiut,Warszawa - Sadyba,21:10,2D,,regular,2027-01-01T01:19:13.219077
+2027-01-01,,warszawa,Przez ścianę,Warszawa - Sadyba,21:40,2D,original,regular,2027-01-01T01:19:13.219085
+2027-01-01,,warszawa,Jumanji: Wielka ucieczka,Warszawa - Sadyba,22:00,2D,,regular,2027-01-01T01:19:13.219094
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,22:00,2D,,regular,2027-01-01T01:19:13.219104
+2027-01-01,,warszawa,Avengers: Doomsday,Warszawa - Sadyba,22:15,2D,,regular,2027-01-01T01:19:13.219113
+2027-01-01,,warszawa,Diuna: Część trzecia,Warszawa - Sadyba,23:00,IMAX,,regular,2027-01-01T01:19:13.219120
+2027-01-01,,wrocław,Piesiul,Wrocław - Korona,13:00,2D,,regular,2027-01-01T01:19:14.588385
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Korona,13:00,2D,,regular,2027-01-01T01:19:14.588408
+2027-01-01,,wrocław,Ebenezer Scrooge. Opowieść wigilijna,Wrocław - Korona,13:15,2D,,regular,2027-01-01T01:19:14.588423
+2027-01-01,,wrocław,Król Królów,Wrocław - Korona,13:15,2D,,regular,2027-01-01T01:19:14.588434
+2027-01-01,,wrocław,Wanda i jej banda,Wrocław - Korona,13:30,2D,,regular,2027-01-01T01:19:14.588443
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Korona,13:45,2D,,regular,2027-01-01T01:19:14.588453
+2027-01-01,,wrocław,Angry Birds 3 Film,Wrocław - Korona,13:50,2D,,regular,2027-01-01T01:19:14.588464
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Korona,14:00,Dolby Atmos,,regular,2027-01-01T01:19:14.588476
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Korona,14:30,2D,,regular,2027-01-01T01:19:14.588486
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Korona,15:00,ScreenX,,regular,2027-01-01T01:19:14.588494
+2027-01-01,,wrocław,Natura miłości,Wrocław - Korona,15:05,2D,,regular,2027-01-01T01:19:14.588504
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Korona,15:40,2D,,regular,2027-01-01T01:19:14.588516
+2027-01-01,,wrocław,Ópi,Wrocław - Korona,15:50,2D,original,regular,2027-01-01T01:19:14.588526
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Korona,16:00,2D,,regular,2027-01-01T01:19:14.588536
+2027-01-01,,wrocław,Angry Birds 3 Film,Wrocław - Korona,16:10,2D,,regular,2027-01-01T01:19:14.588546
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Korona,16:30,2D,,regular,2027-01-01T01:19:14.588556
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Korona,17:15,Dolby Atmos,,regular,2027-01-01T01:19:14.588567
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Korona,17:30,2D,,regular,2027-01-01T01:19:14.588577
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Korona,17:45,ScreenX,,regular,2027-01-01T01:19:14.588586
+2027-01-01,,wrocław,Adam,Wrocław - Korona,18:00,2D,original,regular,2027-01-01T01:19:14.588595
+2027-01-01,,wrocław,Przez ścianę,Wrocław - Korona,18:10,2D,original,regular,2027-01-01T01:19:14.588605
+2027-01-01,,wrocław,Werwulf,Wrocław - Korona,18:30,2D,,regular,2027-01-01T01:19:14.588615
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Korona,18:50,2D,,regular,2027-01-01T01:19:14.588625
+2027-01-01,,wrocław,Natura miłości,Wrocław - Korona,19:15,2D,,regular,2027-01-01T01:19:14.588634
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Korona,19:20,2D,,regular,2027-01-01T01:19:14.588644
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Korona,20:30,2D,,regular,2027-01-01T01:19:14.588654
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Korona,20:30,Dolby Atmos,,regular,2027-01-01T01:19:14.588665
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Korona,20:40,2D,,regular,2027-01-01T01:19:14.588674
+2027-01-01,,wrocław,Ópi,Wrocław - Korona,20:50,2D,original,regular,2027-01-01T01:19:14.588683
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Korona,21:00,ScreenX,,regular,2027-01-01T01:19:14.588692
+2027-01-01,,wrocław,Przez ścianę,Wrocław - Korona,21:15,2D,original,regular,2027-01-01T01:19:14.588701
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Korona,22:00,2D,,regular,2027-01-01T01:19:14.588712
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Korona,22:10,2D,,regular,2027-01-01T01:19:14.588721
+2027-01-01,,wrocław,Ópi,Wrocław - Korona,22:15,2D,original,regular,2027-01-01T01:19:14.588730
+2027-01-01,,wrocław,Przez ścianę,Wrocław - Wroclavia,13:15,2D,original,regular,2027-01-01T01:19:16.446430
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,13:15,2D,,regular,2027-01-01T01:19:16.446455
+2027-01-01,,wrocław,Król Królów,Wrocław - Wroclavia,13:15,2D,,regular,2027-01-01T01:19:16.446468
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Wroclavia,13:15,2D,,regular,2027-01-01T01:19:16.446480
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,13:15,4DX,,regular,2027-01-01T01:19:16.446489
+2027-01-01,,wrocław,Ebenezer Scrooge. Opowieść wigilijna,Wrocław - Wroclavia,13:20,2D,,regular,2027-01-01T01:19:16.446518
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,13:20,2D,,regular,2027-01-01T01:19:16.446529
+2027-01-01,,wrocław,Wanda i jej banda,Wrocław - Wroclavia,13:20,2D,,regular,2027-01-01T01:19:16.446538
+2027-01-01,,wrocław,Asteriks i Obeliks: Królestwo Nubii,Wrocław - Wroclavia,13:30,2D,,regular,2027-01-01T01:19:16.446549
+2027-01-01,,wrocław,Club Kid,Wrocław - Wroclavia,13:30,2D,,regular,2027-01-01T01:19:16.446559
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,13:40,Dolby Atmos,,regular,2027-01-01T01:19:16.446570
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,13:45,2D,,regular,2027-01-01T01:19:16.446590
+2027-01-01,,wrocław,Angry Birds 3 Film,Wrocław - Wroclavia,13:50,2D,,regular,2027-01-01T01:19:16.446600
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,14:00,2D,,regular,2027-01-01T01:19:16.446610
+2027-01-01,,wrocław,Wanda i jej banda,Wrocław - Wroclavia,14:00,2D,,regular,2027-01-01T01:19:16.446619
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,14:00,Dolby Atmos,,regular,2027-01-01T01:19:16.446630
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,15:00,2D,,regular,2027-01-01T01:19:16.446641
+2027-01-01,,wrocław,Natura miłości,Wrocław - Wroclavia,15:10,2D,,regular,2027-01-01T01:19:16.446651
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka ukraiński dubbi,Wrocław - Wroclavia,15:30,2D,,regular,2027-01-01T01:19:16.446661
+2027-01-01,,wrocław,Debiut,Wrocław - Wroclavia,15:30,2D,,regular,2027-01-01T01:19:16.446670
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,15:50,2D,,regular,2027-01-01T01:19:16.446680
+2027-01-01,,wrocław,Diuna: Część trzecia ukraiński dubbing,Wrocław - Wroclavia,15:50,2D,dubbing,regular,2027-01-01T01:19:16.446692
+2027-01-01,,wrocław,Ópi,Wrocław - Wroclavia,16:00,2D,original,regular,2027-01-01T01:19:16.446701
+2027-01-01,,wrocław,Angry Birds 3 Film,Wrocław - Wroclavia,16:10,2D,,regular,2027-01-01T01:19:16.446711
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:10,2D,,regular,2027-01-01T01:19:16.446721
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Wroclavia,16:15,2D,,regular,2027-01-01T01:19:16.446731
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,16:25,2D,,regular,2027-01-01T01:19:16.446742
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,16:25,2D,,regular,2027-01-01T01:19:16.446752
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,16:30,2D,,regular,2027-01-01T01:19:16.446761
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,16:30,IMAX,,regular,2027-01-01T01:19:16.446776
+2027-01-01,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,16:40,2D,dubbing,regular,2027-01-01T01:19:16.446786
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,16:50,2D,,regular,2027-01-01T01:19:16.446796
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,17:00,Dolby Atmos,,regular,2027-01-01T01:19:16.446807
+2027-01-01,,wrocław,Club Kid,Wrocław - Wroclavia,17:20,2D,,regular,2027-01-01T01:19:16.446816
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,17:20,Dolby Atmos,,regular,2027-01-01T01:19:16.446828
+2027-01-01,,wrocław,Adam,Wrocław - Wroclavia,18:00,2D,original,regular,2027-01-01T01:19:16.446838
+2027-01-01,,wrocław,Natura miłości,Wrocław - Wroclavia,18:10,2D,,regular,2027-01-01T01:19:16.446847
+2027-01-01,,wrocław,Ópi,Wrocław - Wroclavia,18:20,2D,original,regular,2027-01-01T01:19:16.446856
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,18:20,2D,,regular,2027-01-01T01:19:16.446866
+2027-01-01,,wrocław,Werwulf,Wrocław - Wroclavia,18:30,2D,,regular,2027-01-01T01:19:16.446875
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,18:30,2D,,regular,2027-01-01T01:19:16.446884
+2027-01-01,,wrocław,"ДВА РІЗДВА, ОДНА ЛЕСЯ",Wrocław - Wroclavia,18:50,2D,original,regular,2027-01-01T01:19:16.446895
+2027-01-01,,wrocław,Przez ścianę,Wrocław - Wroclavia,19:00,2D,original,regular,2027-01-01T01:19:16.446904
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Wroclavia,19:10,2D,,regular,2027-01-01T01:19:16.446913
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,19:15,2D,,regular,2027-01-01T01:19:16.446922
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:15,4DX,,regular,2027-01-01T01:19:16.446929
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:20,2D,,regular,2027-01-01T01:19:16.446938
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,19:30,2D,,regular,2027-01-01T01:19:16.446948
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,19:30,2D,,regular,2027-01-01T01:19:16.446958
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,19:35,2D,,regular,2027-01-01T01:19:16.446967
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,19:45,IMAX,,regular,2027-01-01T01:19:16.446974
+2027-01-01,,wrocław,Avengers: Doomsday ukraiński dubbing,Wrocław - Wroclavia,20:00,2D,dubbing,regular,2027-01-01T01:19:16.446983
+2027-01-01,,wrocław,Athimanoharam,Wrocław - Wroclavia,20:10,2D,,regular,2027-01-01T01:19:16.446993
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,20:20,Dolby Atmos,,regular,2027-01-01T01:19:16.447003
+2027-01-01,,wrocław,Debiut,Wrocław - Wroclavia,20:30,2D,,regular,2027-01-01T01:19:16.447012
+2027-01-01,,wrocław,Ópi,Wrocław - Wroclavia,20:40,2D,original,regular,2027-01-01T01:19:16.447020
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,20:40,Dolby Atmos,,regular,2027-01-01T01:19:16.447030
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,21:10,2D,,regular,2027-01-01T01:19:16.447040
+2027-01-01,,wrocław,Natura miłości,Wrocław - Wroclavia,21:10,2D,,regular,2027-01-01T01:19:16.447049
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:20,Dolby Atmos,,regular,2027-01-01T01:19:16.447059
+2027-01-01,,wrocław,Przez ścianę,Wrocław - Wroclavia,21:40,2D,original,regular,2027-01-01T01:19:16.447067
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,21:40,2D,,regular,2027-01-01T01:19:16.447077
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,21:50,2D,,regular,2027-01-01T01:19:16.447086
+2027-01-01,,wrocław,Jumanji: Wielka ucieczka,Wrocław - Wroclavia,22:00,2D,,regular,2027-01-01T01:19:16.447095
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:10,2D,,regular,2027-01-01T01:19:16.447105
+2027-01-01,,wrocław,Kroniki lasu. Wildwood,Wrocław - Wroclavia,22:10,2D,,regular,2027-01-01T01:19:16.447114
+2027-01-01,,wrocław,Ópi,Wrocław - Wroclavia,22:30,2D,original,regular,2027-01-01T01:19:16.447122
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:30,4DX,,regular,2027-01-01T01:19:16.447130
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:35,2D,,regular,2027-01-01T01:19:16.447139
+2027-01-01,,wrocław,Avengers: Doomsday,Wrocław - Wroclavia,22:45,2D,,regular,2027-01-01T01:19:16.447148
+2027-01-01,,wrocław,Diuna: Część trzecia,Wrocław - Wroclavia,23:00,IMAX,,regular,2027-01-01T01:19:16.447154
+2027-01-01,,zielona-góra,Diuna: Część trzecia,Zielona Góra,13:10,2D,,regular,2027-01-01T01:19:18.513976
+2027-01-01,,zielona-góra,Wanda i jej banda,Zielona Góra,13:10,2D,,regular,2027-01-01T01:19:18.513999
+2027-01-01,,zielona-góra,Kroniki lasu. Wildwood,Zielona Góra,13:20,2D,,regular,2027-01-01T01:19:18.514011
+2027-01-01,,zielona-góra,Piesiul,Zielona Góra,13:30,2D,,regular,2027-01-01T01:19:18.514022
+2027-01-01,,zielona-góra,Club Kid,Zielona Góra,13:30,2D,,regular,2027-01-01T01:19:18.514032
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,13:40,2D,,regular,2027-01-01T01:19:18.514042
+2027-01-01,,zielona-góra,Jumanji: Wielka ucieczka,Zielona Góra,13:45,2D,,regular,2027-01-01T01:19:18.514052
+2027-01-01,,zielona-góra,Angry Birds 3 Film,Zielona Góra,13:50,2D,,regular,2027-01-01T01:19:18.514062
+2027-01-01,,zielona-góra,Natura miłości,Zielona Góra,13:50,2D,,regular,2027-01-01T01:19:18.514072
+2027-01-01,,zielona-góra,Przez ścianę,Zielona Góra,14:40,2D,original,regular,2027-01-01T01:19:18.514082
+2027-01-01,,zielona-góra,Ópi,Zielona Góra,15:40,2D,original,regular,2027-01-01T01:19:18.514091
+2027-01-01,,zielona-góra,Angry Birds 3 Film,Zielona Góra,16:10,2D,,regular,2027-01-01T01:19:18.514101
+2027-01-01,,zielona-góra,Kroniki lasu. Wildwood,Zielona Góra,16:20,2D,,regular,2027-01-01T01:19:18.514110
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,16:20,2D,,regular,2027-01-01T01:19:18.514120
+2027-01-01,,zielona-góra,Diuna: Część trzecia,Zielona Góra,16:30,2D,,regular,2027-01-01T01:19:18.514130
+2027-01-01,,zielona-góra,Jumanji: Wielka ucieczka,Zielona Góra,16:30,2D,,regular,2027-01-01T01:19:18.514139
+2027-01-01,,zielona-góra,Debiut,Zielona Góra,16:50,2D,,regular,2027-01-01T01:19:18.514148
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,17:00,2D,,regular,2027-01-01T01:19:18.514158
+2027-01-01,,zielona-góra,Club Kid,Zielona Góra,17:20,2D,,regular,2027-01-01T01:19:18.514167
+2027-01-01,,zielona-góra,Adam,Zielona Góra,18:00,2D,original,regular,2027-01-01T01:19:18.514176
+2027-01-01,,zielona-góra,Werwulf,Zielona Góra,18:30,2D,,regular,2027-01-01T01:19:18.514185
+2027-01-01,,zielona-góra,Jumanji: Wielka ucieczka,Zielona Góra,19:15,2D,,regular,2027-01-01T01:19:18.514195
+2027-01-01,,zielona-góra,Natura miłości,Zielona Góra,19:15,2D,,regular,2027-01-01T01:19:18.514209
+2027-01-01,,zielona-góra,Kroniki lasu. Wildwood,Zielona Góra,19:30,2D,,regular,2027-01-01T01:19:18.514231
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,19:30,2D,,regular,2027-01-01T01:19:18.514242
+2027-01-01,,zielona-góra,Diuna: Część trzecia,Zielona Góra,19:40,2D,,regular,2027-01-01T01:19:18.514252
+2027-01-01,,zielona-góra,Przez ścianę,Zielona Góra,20:00,2D,original,regular,2027-01-01T01:19:18.514262
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,20:20,2D,,regular,2027-01-01T01:19:18.514271
+2027-01-01,,zielona-góra,Ópi,Zielona Góra,20:30,2D,original,regular,2027-01-01T01:19:18.514279
+2027-01-01,,zielona-góra,Avengers: Doomsday,Zielona Góra,21:20,2D,,regular,2027-01-01T01:19:18.514289
+2027-01-01,,zielona-góra,Jumanji: Wielka ucieczka,Zielona Góra,22:00,2D,,regular,2027-01-01T01:19:18.514298
+2027-01-01,,zielona-góra,Ópi,Zielona Góra,22:10,2D,original,regular,2027-01-01T01:19:18.514307
